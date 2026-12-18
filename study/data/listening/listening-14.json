@@ -1,0 +1,231 @@
+{
+  "id": "listening-14",
+  "questionsVerified": true,
+  "keyVerified": true,
+  "parts": [
+    {
+      "number": 1,
+      "startSeconds": 0,
+      "questions": [
+        {
+          "number": 41,
+          "statement": "Der Sprecher versucht Energie zu sparen.",
+          "answer": "r",
+          "en": "The man tries to save energy.",
+          "evidence": {
+            "de": "wenn ich z.B aus dem Zimmer gehe mache ich immer das Licht aus so verbrauchen wir weniger Strom"
+          }
+        },
+        {
+          "number": 42,
+          "statement": "Die Sprecherin ist für Mülltrennung.",
+          "answer": "r",
+          "en": "The woman supports separating household waste.",
+          "evidence": {
+            "de": "Papier und Glas werfe ich nur in spezialcontainer die stehen ja heute vor jedem Haus Alufolie und Kunststoffabfälle sammle ich auch getrennt"
+          }
+        },
+        {
+          "number": 43,
+          "statement": "Die Sprecherin fährt oft mit dem Bus.",
+          "answer": "f",
+          "en": "The woman often takes the bus.",
+          "evidence": {
+            "de": "so lasse ich mich aber lieber mit dem Auto bringen oder abholen"
+          }
+        },
+        {
+          "number": 44,
+          "statement": "Nur wenn man gezwungen wird, tut man etwas für die Umwelt.",
+          "answer": "r",
+          "en": "People do something for the environment only when they are forced to.",
+          "evidence": {
+            "de": "meiner Meinung nach darf man den Umweltschutz nicht dem Einzelnen überlassen es muss Gesetze geben"
+          }
+        },
+        {
+          "number": 45,
+          "statement": "Die Mitschüler der Sprecherin tun gar nichts für die Umwelt.",
+          "answer": "f",
+          "en": "The woman's classmates do nothing at all for the environment.",
+          "evidence": {
+            "de": "wir bringen aber Papier und Pappe zu Sammelstellen und dem Fotokopierer benutz man Recycling Papier"
+          }
+        }
+      ],
+      "endSeconds": 304.32,
+      "audio": "resources/listening/listening-14-teil-1.m4a",
+      "transcript": {
+        "de": "modelltest 14 Hörverstehen Teil 1 sie hören fünf kurze Texte sie hören diese Texte nur einmal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim Hören R gleich richtig wenn nein markieren Sie F g=ich falsch lesen Sie jetzt zuerst die Aufgaben Nummer 41 bis 45 sie haben dazu 30 Sekunden Zeit\n\nhören Sie nun die Interviews diesmal haben wir Schüler gefragt was tut ihr für eure Umwelt hören Sie hier einige repräsentative Aussagen der Umfrage Nummer 41 was wir für die Umwelt tun tja meine Eltern fahren auf der Autobahn langsamer sie sparen so Benzin eigentlich haben mich meine Eltern sehr umweltbewusst erzogen wenn ich z.B aus dem Zimmer gehe mache ich immer das Licht aus so verbrauchen wir weniger Strom oder im Winter drehe ich die Heizung ab wenn ich das Haus verlasse das sollten alle tun damit nicht so viel Energie verschleudert wird\n\nNummer 42 ich bade nicht in der Badewanne sondern Dusche dabei verbrauche ich nämlich weniger Wasser ja und dann achte ich sehr darauf nicht alles einfach so in den Mülleimer zu werfen Papier und Glas werfe ich nur in spezialcontainer die stehen ja heute vor jedem Haus Alufolie und Kunststoffabfälle sammle ich auch\n\ngetrennt Nummer 43 ich weiß dass die ab der Autos einen Großteil der Luftverschmutzung verursachen immer wieder höre ich auch dass man lieber mit dem Bus fahren soll wenn die öffentlichen Verkehrsmittel öfter kämen und billiger wären würde ich sie ja auch viel mehr benutzen so lasse ich mich aber lieber mit dem Auto bringen oder abholen ich weiß das ist nicht richtig aber wahrscheinlich bin ich einfach zu bequem um an der Haltestelle zu warten\n\nNummer 44 also beim Einkaufen denke ich selten an die Umwelt außerdem gibt es viele Produkte nur in Dosen und mit dem Auto oder mit dem Motorrad bin ich eben schneller als mit dem Bus oder mit der Straßenbahn meiner Meinung nach darf man den Umweltschutz nicht dem Einzelnen überlassen es muss Gesetze geben in Hamburg z.B dürfte man vor Weihnachten nicht mehr in die Innenstadt fahren ich glaube nur so kann man die Probleme\n\nlösen Nummer 45 wir haben versucht die osen in der Schule durch Glasflaschen zu ersetzen aber dies ist fü de deshalb blieb leider alles so wie es war wir bringen aber Papier und Pappe zu Sammelstellen und dem Fotokopierer benutz man Recycling Papier aber auf die wirklich wichtigen Dinge haben wir kein Einfluss die Zerstörung des Regenwaldes des Ozonloch und so weiter",
+        "en": "Model test 14 listening comprehension part 1 you hear five short texts you hear these texts only once you are supposed to solve five tasks for each task you are supposed to determine did I hear that in the text or not if yes mark R is correct while listening if no mark F g=I wrong now first read tasks number 41 to 45 you have 30 seconds to do this\n\nNow listen to the interviews, this time we asked students what do you do for your environment? Here you can hear some representative statements from survey number 41 about what we do for the environment. Well, my parents drive slower on the highway, so they save gas. Actually, my parents raised me to be very environmentally conscious. For example, when I leave the room, I always turn off the light so we use less electricity or in winter I turn off the heating when I leave the house. Everyone should do that so that not so much energy is wasted\n\nNumber 42 I don't bathe in the bathtub but take a shower. I use less water and then I'm very careful not to just throw everything into the trash can. I only throw paper and glass into special containers that are in front of every house. I also collect aluminum foil and plastic waste\n\nSeparate number 43 I know that cars cause a lot of air pollution. I also hear again and again that it would be better to take the bus if public transport came more often and was cheaper. I would use it a lot more, but I prefer to be dropped off or picked up by car. I know that's not right, but I'm probably just too comfortable to wait at the bus stop\n\nNumber 44 I rarely think about the environment when I'm shopping. Plus, many products are only available in cans and I'm faster by car or motorbike than by bus or tram. In my opinion, environmental protection shouldn't be left to the individual. There have to be laws in Hamburg, for example you're no longer allowed to drive into the city center before Christmas. I think that's the only way to solve the problems\n\nsolve number 45 we tried to replace the eyes at school with glass bottles but this is too bad so unfortunately everything stayed the way it was, but we take paper and cardboard to collection points and the photocopier we use recycled paper but we have no influence on the really important things, the destruction of the rainforest, the ozone hole and so on"
+      }
+    },
+    {
+      "number": 2,
+      "startSeconds": 304.32,
+      "questions": [
+        {
+          "number": 46,
+          "statement": "Sean Lennon gibt Konzerte in drei deutschen Städten.",
+          "answer": "r",
+          "en": "Sean Lennon is giving concerts in three German cities.",
+          "evidence": {
+            "de": "du befindest Dich zurzeit hier in Deutschland auf Tournee und wirst Konzerte in Berlin München und Hamburg geben"
+          }
+        },
+        {
+          "number": 47,
+          "statement": "Sean Lennon erinnert sich sehr gut an seinen Vater.",
+          "answer": "f",
+          "en": "Sean Lennon remembers his father very well.",
+          "evidence": {
+            "de": "ich habe nicht mehr viel Erinnerungen an ihn aber ich habe mengenweise Filme über meinen Vater gesehen ich glaube allmählich kann ich die Erinnerungen und seine Filme nicht mehr trenen"
+          }
+        },
+        {
+          "number": 48,
+          "statement": "John Lennon war ein Vorbild für seinen Sohn.",
+          "answer": "f",
+          "en": "John Lennon was a role model for his son.",
+          "evidence": {
+            "de": "meine Mutter hat mir erzählt dass er sehr streng und egoistisch war manchmal hat er ohne jeden rund mit mir rumgeschrienen aber sie hat mir auch gesagt dass er immer versucht hat sich zu bessern und mir ein vorbel zu sein"
+          }
+        },
+        {
+          "number": 49,
+          "statement": "Im Alter von zwölf Jahren hat Sean angefangen, Gitarre spielen zu lernen.",
+          "answer": "f",
+          "en": "Sean began learning to play the guitar at twelve.",
+          "evidence": {
+            "de": "ich habe mich damals schon für Musik interessiert habe gesungen und recht gut gitar und Klavier gespielt da war ich gerade mal 12"
+          }
+        },
+        {
+          "number": 50,
+          "statement": "Zu John Lennons 50. Geburtstag gab Sean zusammen mit seiner Freundin ein Konzert.",
+          "answer": "f",
+          "en": "Sean gave a concert with his girlfriend for John Lennon's fiftieth birthday.",
+          "evidence": {
+            "de": "1990 mein Vater wä da 50 Jahre alt geworden hat meine Mutter einen Konzert organisiert ich stand zum ersten Mal als Musiker auf der Bühne"
+          }
+        },
+        {
+          "number": 51,
+          "statement": "Sean möchte gern mal als Kellner arbeiten.",
+          "answer": "f",
+          "en": "Sean would like to try working as a waiter.",
+          "evidence": {
+            "de": "die Leute sagen ja man muss in seinem Leben wenigstens einmal als Kellner gearbeitet haben um das Leben überhaupt zu verstehen aber ich habe das nie gemacht"
+          }
+        },
+        {
+          "number": 52,
+          "statement": "Mit seinem Halbbruder Julian trifft sich Sean nicht regelmäßig.",
+          "answer": "r",
+          "en": "Sean does not meet his half-brother Julian regularly.",
+          "evidence": {
+            "de": "wir haben uns jetzt wegen meiner tnee schon länger nicht mehr getroffen"
+          }
+        },
+        {
+          "number": 53,
+          "statement": "Sean will eine Platte zusammen mit Julian machen.",
+          "answer": "f",
+          "en": "Sean wants to make a record with Julian.",
+          "evidence": {
+            "de": "wir haben schon ein paar mal zusammen Musik gemacht und Lieder gesungen aber nur für uns"
+          }
+        },
+        {
+          "number": 54,
+          "statement": "Bei den Konzerten trägt Sean immer T-Shirts seiner Eltern.",
+          "answer": "f",
+          "en": "Sean always wears his parents' T-shirts at concerts.",
+          "evidence": {
+            "de": "du bist vermutlich der einzige Musiker zu dessen Konzerten Leute mit T-Shirts seiner Eltern kommen"
+          }
+        },
+        {
+          "number": 55,
+          "statement": "Die Lieder von Seans Vater handelten von Liebe und Frieden.",
+          "answer": "r",
+          "en": "Sean's father's songs were about love and peace.",
+          "evidence": {
+            "de": "vor allem will ich wie mein Vater über Liebe und Frieden singen"
+          }
+        }
+      ],
+      "endSeconds": 901.16,
+      "audio": "resources/listening/listening-14-teil-2.m4a",
+      "transcript": {
+        "de": "modelltest 14 Hörverstehen Teil 2 sie hören nun ein Gespräch dazu sollen sie zehn Aufgaben lösen sie hören diesen Text zweimal bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren sie beim ersten Hören oder danach R g=ich richtig wenn nein markieren Sie f= falsch lesen Sie jetzt die Aufgaben\n\nNummer 46 bis 55 sie haben dazu eine Minute Zeit\n\nhören Sie jetzt das Gespräch heute haben wir hier im Studio den Sohn des weltberühmten Beatle Stars John Lennon und dessen japanisch Frau jokono zu Gast je lennen je du befindest Dich zurzeit hier in Deutschland auf Tournee und wirst Konzerte in Berlin München und Hamburg geben soviel ich weiß sind die Eintrittskarten schon alle ausverkauft wir wollen aber die Gelegenheit nutzen dich durch dieses Interview ein bisschen näher kennenzulernen und daher gleich die erste Frage kannst du dich eigentlich noch an deinen Vater erinnern ich war Jahre alt als er in New York 1980 kurz vor Weihnachten erschossen wurde das heißt ich habe nicht mehr viel Erinnerungen an ihn aber ich habe mengenweise Filme über meinen Vater gesehen ich glaube allmählich kann ich die Erinnerungen und seine Filme nicht mehr trenen wie war denn dein Verhältnis zu ihm na ja meine Mutter hat mir erzählt dass er sehr streng und egoistisch war manchmal hat er ohne jeden rund mit mir rumgeschrienen aber sie hat mir auch gesagt dass er immer versucht hat sich zu bessern und mir ein vorbel zu sein er fehlt mir jetzt auch manchmal ich erinnere mich wie er mich auf die Schulter nahm und mit mir am Strand spazieren ging und wo bist du aufgewachsen wo bist du zur Schule gegangen nach dem Tod meines Vaters bin ich in Japan in einen Kindergarten gegangen dann war ich in der Schweiz in einer Art ganstagsschule da hat es mir auch nicht so gut gefallen ich habe mich damals schon für Musik interessiert habe gesungen und recht gut gitar und Klavier gespielt da war ich gerade mal 12 ja und später bin ich nach New York an die Universität da bin ich aber nur ein Jahr geblieben dann hat's richtig mit Musik angefangen hast du in einer Band gespielt ja am Anfang meine japanische Freundin Yuka hat da auch gesungen dann habe ich meine Mutter dazu gebracht eine neue Platte zu machen und war mit ihr auf Tournee 1990 mein Vater wä da 50 Jahre alt geworden hat meine Mutter einen Konzert organisiert ich stand zum ersten Mal als Musiker auf der Bühne aber irgendwann wollte ich meine eigenen Lieder an die Öffentlichkeit bringen so erschien 1998 meine erste solopatte hast du nie richtig gearbeit die Leute sagen ja man muss in seinem Leben wenigstens einmal als Kellner gearbeitet haben um das Leben überhaupt zu verstehen aber ich habe das nie gemacht wie ist denn dein Verhältnis zu deinem Halbbruder Julian Lennon oh wir haben uns jetzt wegen meiner tnee schon länger nicht mehr getroffen aber wir haben ein ganz ausgezeichnetes Verhältnis zueinander er hat auch schon mehrere Platten gemacht ein Hit und auch mehrere Misserfolge gehabt ich konnte viel von ihm lernen und habt ihr gemeinsame musikalische Pläne wir haben schon ein paar mal zusammen Musik gemacht und Lieder gesungen aber nur für uns schon du bist vermutlich der einzige Musiker zu dessen Konzerten Leute mit T-Shirts seiner Eltern kommen mag schon sein das geht aber in Ordnung wer weiß vielleicht kaufen die Leute nach dem Konzert ein T-Shirt von mir noch eine letzte Frage schon was willst du mit deiner Musik ausdrücken vor allem will ich wie mein Vater über Liebe und Frieden singen das ist heute glaube ich ganz wichtig alle Menschen sollen sich durch meine Musik verbunden fühlen danke fürs Interview wir wünschen dir viel Erfolg bei deiner Tournee hören Sie nun das Gespräch noch einmal und überprüfen Sie Ihre Antworten lesen Sie jetzt die Aufgabe 59 hören Sie jetzt den Text heute haben wir hier im Studio den Sohn des weltberühmten bel Stars John Lennon und dessen japanischer Frau yokoono zu Gast Sean Lennon Jean du befindest Dich zurzeit hier in Deutschland auf Tournee und wirst Konzerte in Berlin München und Hamburg geben s viiel ich weiß sind die Eintrittskarten schon alle ausverkauft wir wollen aber die Gelegenheit nutzen die ich durch dieses Interview ein bisschen näher kennenzulernen und daher gleich die erste Frage kannst du dich eigentlich noch an deinen Vater erinnern ich war 5 Jahre alt als er in New York 1980 kurz vor Weihnachten erschossen wurde das heißt ich habe nicht mehr viel Erinnerungen an ihn aber ich habe mengenweise Filme über meinen Vater gesehen ich glaube allmählich kann ich die Erinnerungen und seine Filme nicht mehr trennen wie war denn dein Verhältnis zu ihm na ja meine Mutter hat mir erzählt dass er sehr streng und egoistisch war manchmal hat er ohne jeden Grund mit mir rumgeschrien aber sie hat mir auch gesagt dass er immer versucht hat sich zu bessern und mir ein Vorbild zu sein er fehlt mir jetzt auch manchmal ich erinnere mich wie er mich auf die Schulter nahm und mit mir am Strand spazieren ging und wo bist du aufgewachsen wo bist du zur Schule gegangen nach dem Tod meines Vaters bin ich in Japan in einen Kindergarten gegangen dann war ich in der Schweiz in einer Art ganstagsschule da hat es mir auch nicht so gut gefallen ich habe mich damals schon für Musik interessiert habe gesungen und recht gut gitar und Klavier gespielt da war ich gerade mal 12 ja und später bin ich nach New York an die Universität da bin ich aber nur ein Jahr geblieben dann hat's richtig mit Musik angefangen hast du in einer Band gespielt ja am Anfang meine japanische Freundin Yuka hat da auch gesungen dann habe ich meine Mutter dazu gebracht eine neue Platte zu machen und war mit ihr auf Tournee 1990 mein Vater wä da 50 Jahre alt geworden hat meine Mutter einen Konzert organisiert ich stand zum ersten Mal als Musiker auf der Bühne aber irgendwann wollte ich meine eigenen Lieder an die Öffentlichkeit bringen so erschien 1998 meine erste solopatte hast du nie richtig gearbeitet die Leute sagen ja man muss in seinem Leben wenigstens einmal als Kellner gearbeitet haben um das Leben überhaupt zu verstehen aber ich habe das nie gemacht wie ist denn dein Verhältnis zu deinem Halbbruder Julian Lennon oh wir haben uns jetzt wegen meiner tnee schon länger nicht mehr getroffen aber wir haben ein ganz ausgezeichnetes Verhältnis zueinander er hat auch schon mehrere Platten gemacht ein Hit und auch mehrere Misserfolge gehabt ich konnte viel von ihm lernen und habt ihr gemeinsame musikalische Pläne wir haben schon ein paar mal zusammen Musik gemacht und Lieder gesungen aber nur für uns schon du bist für vermutlich der einzige Musiker zu dessen Konzerten Leute mit T-Shirts seiner Eltern kommen mag schon sein das geht aber in Ordnung wer weiß vielleicht kaufen die Leute nach dem Konzert ein T-Shirt von mir noch eine letzte Frage sch was willst du mit deiner Musik ausdrücken vor allem will ich wie mein Vater über Liebe und Frieden singen das ist heute glaube ich ganz wichtig alle Menschen sollen sich durch meine Musik verbunden führen danke fürs Interview wir wünschen dir viel Erfolg bei deiner Tournee",
+        "en": "Model test 14 listening comprehension part 2 you now hear a conversation about it you have to solve ten tasks you hear this text twice in each task you have to determine did I hear that in the text or not if yes mark the first time you hear it or afterwards R g = I correct if no mark f = incorrect now read the tasks\n\nNumbers 46 to 55 you have one minute to do this\n\nNow listen to the conversation today we have the son of the world-famous Beatle star John Lennon and his Japanese wife Jokono as guests here in the studio. You are currently on tour here in Germany and will be giving concerts in Berlin, Munich and Hamburg. As far as I know, the tickets are already sold out He was shot shortly before Christmas in 1980, which means I don't have much memory of him anymore, but I've seen a lot of films about my father. I think I'm gradually no longer able to separate the memories and his films, what was your relationship with him like? Well, my mother told me that he was very strict and selfish. Sometimes he yelled at me without anyone, but she also told me that he always tried to improve himself and be an example to me. I miss him now too. Sometimes I remember how he took me on his shoulder and went for a walk with me on the beach and where did you grow up where did you go to school after my father's death I went to a kindergarten in Japan then I went to a kind of day school in Switzerland I didn't like it that much either I was already interested in music back then I sang and played the guitar and piano quite well then I was only 12 yes and later I went to New York to the university but I only stayed there for a year then music really started you played in a band yes at the beginning I did Japanese friend Yuka also sang there then I got my mother to make a new record and went on tour with her in 1990 my father when he turned 50 my mother organized a concert I was on stage as a musician for the first time but at some point I wanted to bring my own songs to the public so my first solo record was released in 1998 you never really worked at it people say yes you have to have worked as a waiter at least once in your life to understand life at all but I never did that how is it? your relationship with your half-brother Julian Lennon oh we haven't met for a while now because of my tnee but we have a very excellent relationship with each other he has also made several records a hit and also had several failures I was able to learn a lot from him and do you have common musical plans we have already made music and sung songs together a few times but only for us you are probably the only musician whose concerts people come to his concerts with his parents' T-shirts, maybe that's fine but who knows maybe people will shop after the concert One last t-shirt from me\n\nAsk yourself, what do you want to express with your music? Above all, I want to sing like my father about love and peace. I think that's very important today. All people should feel connected through my music. Thank you for the interview I'm currently on tour here in Germany and will be giving concerts in Berlin, Munich and Hamburg. I know the tickets are already sold out, but we want to take advantage of the opportunity that I can get to know a little better through this interview and so the first question, can you actually remember your father? I was 5 years old when he was shot in New York in 1980 just before Christmas, that means I don't have much memory of him anymore, but I've seen a lot of films about my father. I think gradually I can no longer separate the memories and his films Was your relationship with him? Well, my mother told me that he was very strict and selfish. Sometimes he yelled at me for no reason, but she also told me that he always tried to improve himself and be a role model for me. I miss him now too. Sometimes I remember how he took me on his shoulder and went for a walk with me on the beach and where did you grow up and where did you go to school? After my father's death I went to a kindergarten in Japan then I went to a kind of day school in Switzerland I didn't like it that much either. I was already interested in music back then. I sang and played the guitar and piano quite well. I was only 12. Yes, and later I went to university in New York. But I only stayed for a year. Then I really started with music. You played in a band. Yes, at the beginning my Japanese friend Yuka also sang there. Then I got my mother to make a new record and went on tour with her. In 1990 my father, when he was 50 years old, my mother organized a concert I was on stage for the first time as a musician but at some point I wanted to bring my own songs to the public so my first solo album was released in 1998. Have you never worked properly? People say yes, you have to have worked as a waiter at least once in your life to understand life at all but I have never done that. What is your relationship like with your half-brother Julian Lennon? Oh we haven't met for a long time because of my tnee but we have a very excellent relationship with each other. He has also made several records, one hit and also had several failures I was able to learn a lot from him and do you have common musical plans? We've already made music and sung songs together a few times, but it's just for us. You're probably the only musician whose concerts people come to with his parents' T-shirts. Maybe that's fine, but who knows, maybe people will buy one of my T-shirts after the concert\n\nOne last question What do you want to express with your music? Above all, I want to sing like my father about love and peace. I think that's very important today. All people should feel connected through my music. Thanks for the interview. We wish you much success on your tour"
+      }
+    },
+    {
+      "number": 3,
+      "startSeconds": 901.16,
+      "questions": [
+        {
+          "number": 56,
+          "statement": "Das Hotel bietet Sonderpreise. Kinder unter 12 Jahren zahlen nichts.",
+          "answer": "r",
+          "en": "The hotel offers special rates, and children under twelve stay free.",
+          "evidence": {
+            "de": "das Landhotel Burg im Spreewald bietet Ihnen zum Sonderpreis von nur 75 € pro Person für 3 Tage absolute Erholung wollen sie länger bleiben dann zahlen Sie für sieben Übernachtungen nur 219 € pro Person kinder bis 12 Jahre wohnen im Zimmer der Eltern frei"
+          }
+        },
+        {
+          "number": 57,
+          "statement": "Wegen eines Unfalls konnten zwischen München und Rosenheim zwei Stunden lang keine Züge fahren.",
+          "answer": "r",
+          "en": "An accident stopped trains running between Munich and Rosenheim for two hours.",
+          "evidence": {
+            "de": "die Bahnstrecke münchenrosenheim musste am Mittwoch naachmittag für 2wei Stunden gesperrt bleiben weil der Fahrer eines Güterzuges nicht mehr rechtzeitig bremsen konnte als er auf den Gleisen eine Herde von Schafen entdeckte"
+          }
+        },
+        {
+          "number": 58,
+          "statement": "Im Getränkemarkt gibt es nur Kästen mit 20 Flaschen.",
+          "answer": "f",
+          "en": "The drinks store sells only crates of twenty bottles.",
+          "evidence": {
+            "de": "Coca-Cola Kasten mit 10 Flaschen a 1,5 l jetzt nur 7,99 € vollfruchtapfelsaft Kasten mit 12 Flaschen a 0,7 l 6,99"
+          }
+        },
+        {
+          "number": 59,
+          "statement": "In den USA starben 44 deutsche Schüler bei einem Busunglück.",
+          "answer": "f",
+          "en": "Forty-four German pupils died in a bus accident in the United States.",
+          "evidence": {
+            "de": "deutsche Schüler mit Reisebus in den USA verunglückt nach Angaben der Polizei 44 verletzte"
+          }
+        },
+        {
+          "number": 60,
+          "statement": "Beim Lotto wurden folgende Zahlen gezogen: 6 - 8 - 15 - 37 - 24 - 44.",
+          "answer": "f",
+          "en": "The following lottery numbers were drawn: 6, 8, 15, 37, 24 and 44.",
+          "evidence": {
+            "de": "die Lottozahlen 6 aus 49 lauten 6 8 15 37 42 44 Zusatzzahl 17"
+          }
+        }
+      ],
+      "endSeconds": 1736.92,
+      "audio": "resources/listening/listening-14-teil-3.m4a",
+      "transcript": {
+        "de": "modelltest 14 Hörverstehen Teil 3 sie hören jetzt fünf kurze Texte sie hören diese Texte zweimal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten hör oder danach R gleich richtig wenn nein markieren Sie F G falsch lesen Sie jetzt die Aufgabe 56 hören Sie jetzt den Text sie wollen ihre Sommerreise planen und hören einen Tipp im Radio welches Angebot macht das Hotel machen sie dieses Jahr mal so Urlaub das Landhotel Burg im Spreewald bietet Ihnen zum Sonderpreis von nur 75 € pro Person für dre Tage absolute Erholung wollen sie länger bleiben dann zahlen Sie für sieben Übernachtungen nur 219 € pro Person kinder bis 12 Jahre wohnen im Zimmer der Eltern frei die Preise sind inklusive Frühstücksbuffet Sauna Fitness und Tischtennis ebenso vorhanden sind eine knanlegestelle in der Nähe und ein streichelzo für unsere kleinen ferienurlauber Landhotel Burg im sprewald ringchaussee 125 Telefon 03560 3646 Fax 6480 sie hören jetzt den Text noch einmal sieollen ihre Sommerreise planen und hören einen Tipp im Radio welches Angebot macht das Hotel machen sie dieses Jahr mal so richtig Urlaub das Landhotel Burg im Spreewald bietet Ihnen zum Sonderpreis von nur 75 € pro Person für 3 Tage absolute Erholung wollen sie länger bleiben dann zahlen Sie für sieben Übernachtungen nur 219 € pro Person kinder bis 12 Jahre wohnen im Zimmer der Eltern frei die Preise sind inklusive Frühstücksbuffet Sauna Fitness und Tischtennis ebenso vorhanden sind eine kahnanlegestelle in der Nähe und ein streichelzo für unsere kleinen ferienurlauber Landhotel Burg im Spreewald ringchasee 125 Telefon 03560 3646 Fax 6480 lesen Sie jetzt die Aufgabe 57 hören Sie jetzt den Text sie hören die neuesten Lokalnachrichten im Rundfunk was ist am Mittwochnachmittag passiert guten Tag meine Damen und Herren sie hören jetzt die letzten lokalen Nachrichten am Sonntag gegen 11:45 Uhr wurde ein zehnjähriger Junge verletzt der bei Rotlicht mit dem Fahrrad die gleiwitzstraße im Bereich der Kreuzung Flughafenstraße überqueren wollte der Linienbus der Grünlicht hatte konnte nicht mehr vollbremsen und fuhr das Kind an wieder einmal hat sich ein schweres Zugunglück ereignet die Bahnstrecke münchenrosenheim musste am Mittwoch naachmittag für Stunden gesperrt bleiben weil der Fahrer eines Güterzuges nicht mehr rechtzeitig bremsen konnte als er auf den Gleisen eine Herde von Schafen entdeckte mehrere Tiere waren auf der Stelle tot andere wurden so schwer verletzt dass sie notgeschlachtet werden mussten insgesamt kamen 13 Tiere bei dem Unfall um Menschen kamen zum Glück nicht zu schaden sie hören jetzt den Text noch einmal sie hören die neuesten Lokalnachrichten im Rundfunk was ist am Mittwochnachmittag passiert guten Tag meine Damen und Herren sie hören jetzt die letzten lokalen Nachrichten am Sonntag gegen 11:45 Uhr wurde ein zehnjähriger Junge verletzt der bei Rotlicht mit dem Fahrrad die gleiwitzstraße im Bereich der Kreuzung Flughafenstraße überqueren wollte der Linienbus der Grünlicht hatte konnte nicht mehr vollbremsen und fuhr das Kind an wieder einmal hat sich ein schweres Zugunglück ereignet die Bahnstrecke münchenrosenheim musste am Mittwoch naachmittag für 2wei Stunden gesperrt bleiben weil der Fahrer eines Güterzuges nicht mehr rechtzeitig bremsen konnte als er auf den Gleisen eine Herde von Schafen entdeckte mehrere Tiere waren auf der Stelle tot andere wurden so W verletzt dass sie notgeschlachtet werden mussten insgesamt kamen 13 Tiere bei dem Unfall um Menschen kamen zum Glück nicht zu schaden lesen Sie jetzt die Aufgabe 58 hören Sie jetzt den Text im Getränkemarkt hören Sie beim Einkaufen eine Durchsage wie viele Flaschen enthält jeder Kasten liebe Kunden kaufen Sie bei uns stressfrei und in aller Ruhe ihre Getränke unsere Schlager heute Weizenbier verschiedene Sorten Kasten mit 20 Flaschen a0,5 l nur 9,99 € Coca-Cola Kasten mit 10 Flaschen a 1,5 l jetzt nur 7,99 € vollfruchtapfelsaft Kasten mit 12 Flaschen a 0,7 l 6,99 seltine Mineralwasser Kasten mit 12 Flaschen a0,75 l 1,8 sie hören jetzt den Text noch einmal im Getränkemarkt hören Sie beim Einkaufen eine Durchsage wie viele flas enthält jeder Kasten liebe Kunden kaufen Sie bei uns stressfrei und in aller Ruhe ihre Getränke unsere Schlager heute Weizenbier verschiedene Sorten Kasten mit 20 Flaschen a0,5 l nur 9,99 € Coca-Cola Kasten mit 10 Flaschen a 1,5 l jetzt nur 7,99 € vollfruchtapfelsaft Kasten mit 12 Flaschen a 0,7 l 6,99 seltine Mineralwasser Kasten mit 12 Flaschen a0,75 l 1,8 lesen Sie jetzt die Aufgabe 59 hören Sie jetzt den Text um über die neuesten Ereignisse informiert zu sein rufen Sie den fernsprechnachrichtendienst an was ist in den USA\n\npassiert guten Tag meine Damen und Herren sie hören den fernsprechnachrichtendienst der Deutschen Presseagentur junger Mann bei Love Parade in Berlin erstochen fandet nach dem Täter deutsche Schüler mit Reisebus in den USA verunglückt nach Angaben der Polizei 44 verletzte Berlin Auswärtiges Amt will Lageberichte für Asylentscheidungen überprüfen wie von euszialministern festgestellt wurde Arbeiten Schweden Dänen und Briten am längsten sie hören jetzt den Text noch einmal um über die neuesten Ereignisse informiert zu sein rufen Sie den fernsprechnachrichtendienst an was ist in den USA\n\npassiert guten Tag meine Damen und Herren sie hören den fernsprechnachrichtendienst der Deutschen Presseagentur junge Mann bei Love Parade in Berlin erstochen Polizei fandet nach dem Täter deutsche Schüler mit Reisebus in den USA verunglückt nach Angaben der Polizei 44 verletzte Berlin Auswärtiges Amt will Lageberichte für Asylentscheidungen überprüfen wie von euszialministern festgestellt wurde Arbeiten Schweden Dänen und Briten am längsten lesen Sie jetzt die Aufgabe 60 hören Sie jetzt den Text sie wollen wissen ob sie im Lotto Glücksspiel gewonnen haben welche Zahlen wurden\n\ngezogen guten Tag meine Damen und Herren der deutsche lottoblog gibt folgende ergeb isse und Quoten des zahlenlottos sowie der Glücksspirale für die 27 Ausspielung vom 17 Juli bekannt die Lottozahlen 6 aus 49 lauten 6 8 15 37 42 44 Zusatzzahl 17 im Spiel 77 wurden folgende Zahlen gezogen 7 1 3 5 8 0 9 ich wiederhole 7 1 3 5 8 0 die Quoten der heutigen Ziehung werden am kommenden Mittwoch bekanntgegeben Gewinne können in allen lottogeschäftsstellen eingelöst werden die Ziehung der Zahlen fand wie immer unter rechtlicher Aufsicht statt alle angaben sind ohne Gewehr sie hören jetzt den Text noch einmal sie wollen wissen ob sie im Lotto Glücksspiel gewonnen haben welche Zahlen wurden\n\ngezogen guten Tag meine Damen und Herren der deutsche lottoblog gibt folgende Ergebnisse und Quoten des zahlenlottos sowie der Glücksspirale für die 27 Ausspielung vom 17 Juli bekannt die Lottozahlen 6 aus 49 lauten 6 8 15 37 42 44 Zusatzzahl 17 im Spiel 77 wurden folgende Zahlen gezogen 7 1 3 5 8 0 9 ich wiederhole 7 1 3 5 8 0 die Quoten der heutigen Ziehung werden am kommenden Mittwoch bekanntgegeben Gewinne können in allen lottogeschäftsstellen eingelöst werden die Ziehung der Zahlen fand wie immer unter rechtlicher Aufsicht statt alle angaben sind ohne Gewehr Ende des modelltests 14",
+        "en": "model test 14 listening comprehension part 3 you now hear five short texts you hear these texts twice you have to solve five tasks for each task you have to determine whether I heard that in the text or not if so mark R right the first time you listen or after that if no mark F G wrong now read task 56 now listen to the text you want to plan your summer trip and hear a tip on the radio what offer is the hotel making? go on holiday like that this year the Landhotel Burg in the Spreewald is offering you a special price of only 75 € per person for three days of absolute relaxation. If you want to stay longer then you only pay 219 € per person for seven nights. Children up to 12 years stay free in their parents' room. The prices include breakfast buffet, sauna, fitness and table tennis. There is also a boat dock nearby and a petting zoo for our little holidaymakers Text again to plan your summer trip and hear a tip on the radio What offer is the hotel making? Go on a real vacation this year. The Landhotel Burg in the Spreewald offers you absolute relaxation at a special price of only €75 per person for 3 days. If you want to stay longer then you only pay €219 per person for seven nights. Children up to 12 years stay free in their parents' room. The prices include breakfast buffet, sauna, fitness and table tennis petting for our little vacationers Landhotel Burg im Spreewald ringchasee 125 Telephone 03560 3646 Fax 6480 now read the task 57 listen to the text now you are listening to the latest local news on the radio what happened on Wednesday afternoon good day ladies and gentlemen you are now listening to the latest local news on Sunday around 11:45 a.m. a ten-year-old boy was injured while riding his bicycle at a red light on Gleiwitzstrasse in the area of the Flughafenstrasse intersection The bus that had the green light was trying to cross was unable to fully brake and hit the child. Once again a serious train accident has occurred. The Munich Rosenheim railway line had to remain closed for hours on Wednesday afternoon because the driver of a freight train was no longer able to brake in time when he discovered a herd of sheep on the tracks. Several animals were dead on the spot. Others were so seriously injured that they had to be slaughtered. A total of 13 animals died in the accident. Fortunately, no people were harmed now listen to the text again you are listening to the latest local news on the radio what happened on Wednesday afternoon good afternoon ladies and gentlemen you are now listening to the last local news on Sunday around 11:45 a.m. a ten-year-old boy was injured who wanted to cross gleiwitzstrasse on his bicycle at the red light in the area of the Flughafenstrasse intersection the bus that had the green light could no longer fully brake and hit the child once again a serious train accident occurred on the münchenrosenheim railway line had to be on Wednesday afternoon for It was closed for two hours because the driver of a freight train was unable to brake in time when he saw a herd of people on the tracks\n\nSheep were discovered, several animals were dead on the spot, others were so injured that they had to be slaughtered. A total of 13 animals died in the accident. Fortunately, people were not harmed. Now read task 58. Now listen to the text in the beverage market. When you go shopping, you will hear an announcement about how many bottles each box contains. Dear customers, buy your drinks from us stress-free and in peace and quiet Box with 10 bottles of 1.5 l now only €7.99 full fruit apple juice Box of 12 bottles of 0.7 l 6.99 seltine mineral water Box of 12 bottles of 0.75 l 1.8 you now hear the text again in the drinks market you hear an announcement when shopping how many bottles each box contains dear customers buy your drinks from us stress-free and in peace and quiet our hits today wheat beer different types box with 20 bottles of 0.5 l only 9.99 € Coca-Cola box with 10 bottles of 1.5 l now only 7.99 € full fruit apple juice box with 12 bottles of 0.7 l 6.99 seltine mineral water box with 12 bottles of 0.75 l 1.8 now read task 59 now listen to the text to be informed about the latest events call the telephone message service what is happening in the USA\n\nGood day, ladies and gentlemen, you are listening to the telephone message service of the German Press Agency, a young man was stabbed at the Love Parade in Berlin, found after the perpetrator, German students had an accident on a coach in the USA, according to the police, 44 were injured in Berlin. The Foreign Office wants to review situation reports for asylum decisions, as was determined by the ministers of the European Union. Swedes, Danes and Brits work the longest, they are now listening to the text again to be informed about the latest events, call the telephone message service, what is happening in the USA\n\nGood day, ladies and gentlemen, you are listening to the telephone message service of the German Press Agency. Young man stabbed at Love Parade in Berlin. Police find the perpetrator. German students had an accident on a coach in the USA. According to the police, 44 were injured\n\ndrawn good afternoon ladies and gentlemen the German lottery blog announces the following results and odds of the number lottery and the lucky spiral for the 27th draw on July 17th the lottery numbers 6 out of 49 are 6 8 15 37 42 44 additional number 17 in the game 77 the following numbers were drawn 7 1 3 5 8 0 9 I repeat 7 1 3 5 8 0 the odds for today's drawing will be announced next Wednesday. Winnings can be redeemed at all lottery offices. As always, the drawing of the numbers took place under legal supervision. All information is without a gun. You now hear the text again. You want to know whether you won the lottery and which numbers were\n\ndrawn good afternoon ladies and gentlemen the German lottery blog announces the following results and odds of the number lottery and the lucky spiral for the 27th draw on July 17th the lottery numbers 6 out of 49 are 6 8 15 37 42 44 additional number 17 in the game 77 the following numbers were drawn 7 1 3 5 8 0 9 I repeat 7 1 3 5 8 0 the odds Today's drawing will be announced next Wednesday. Winnings can be redeemed at all lottery offices. As always, the drawing of the numbers took place under legal supervision. All information is without a gun. End of the model test 14"
+      }
+    }
+  ],
+  "transcriptSource": {
+    "file": "resources/listening/captions/listening-14.de.vtt",
+    "sha256": "d0e1842e49279157a7f73cdef2af4b82f5db897e828e15dfe788bd519df3dda8",
+    "format": "vtt",
+    "language": "de",
+    "autoGenerated": true,
+    "cueCount": 545
+  }
+}

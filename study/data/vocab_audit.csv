@@ -1,0 +1,401 @@
+list,group,headword,numbered_sets_with_exact_form,exact_uses_in_numbered_sets,supplemental_pdfs_with_exact_form,exact_uses_in_supplemental_pdfs
+words,Connectors and logic,weil,25,78,14,76
+words,Connectors and logic,denn,19,51,9,52
+words,Connectors and logic,deshalb,22,40,13,41
+words,Connectors and logic,deswegen,2,2,1,1
+words,Connectors and logic,obwohl,14,17,6,7
+words,Connectors and logic,trotzdem,12,12,6,11
+words,Connectors and logic,während,19,29,5,24
+words,Connectors and logic,bevor,16,17,7,9
+words,Connectors and logic,nachdem,6,7,8,18
+words,Connectors and logic,wenn,30,132,14,170
+words,Connectors and logic,falls,5,5,11,12
+words,Connectors and logic,damit,25,51,14,45
+words,Connectors and logic,dass,29,225,14,264
+words,Connectors and logic,ob,30,114,14,51
+words,Connectors and logic,außerdem,16,23,12,33
+words,Connectors and logic,allerdings,5,8,1,1
+words,Connectors and logic,jedoch,8,10,1,3
+words,Connectors and logic,sondern,16,26,8,17
+words,Connectors and logic,entweder,4,4,4,5
+words,Connectors and logic,weder,2,2,2,2
+words,Connectors and logic,sowohl,4,5,5,9
+words,Connectors and logic,sonst,15,18,8,15
+words,Connectors and logic,oder,30,301,14,329
+words,Connectors and logic,also,12,17,10,101
+words,Connectors and logic,zuerst,11,18,9,18
+words,Connectors and logic,danach,13,24,8,25
+words,Connectors and logic,stattdessen,0,0,1,1
+words,Connectors and logic,aber,30,142,14,169
+words,Connectors and logic,als,29,211,13,204
+words,Connectors and logic,auch,30,325,14,325
+words,Answer-changing clues,nicht,29,304,13,292
+words,Answer-changing clues,kein,13,16,9,23
+words,Answer-changing clues,niemand,4,4,2,3
+words,Answer-changing clues,nichts,18,38,12,38
+words,Answer-changing clues,jemand,3,3,4,6
+words,Answer-changing clues,etwas,29,94,14,110
+words,Answer-changing clues,alle,27,76,13,88
+words,Answer-changing clues,jeder,13,17,10,26
+words,Answer-changing clues,beide,11,13,6,11
+words,Answer-changing clues,jeweils,26,53,11,31
+words,Answer-changing clues,insgesamt,9,15,7,16
+words,Answer-changing clues,ausschließlich,1,1,3,6
+words,Answer-changing clues,sogar,16,25,9,22
+words,Answer-changing clues,selbst,25,43,10,22
+words,Answer-changing clues,genau,10,14,6,18
+words,Answer-changing clues,weniger,14,24,6,11
+words,Answer-changing clues,mehr,29,153,14,97
+words,Answer-changing clues,anders,5,5,5,5
+words,Answer-changing clues,unterschiedlich,1,1,1,1
+words,Answer-changing clues,zusätzlich,3,3,4,4
+words,Time and amount,heute,25,63,12,51
+words,Time and amount,morgen,13,15,5,9
+words,Time and amount,gestern,7,12,6,16
+words,Time and amount,jetzt,29,145,12,109
+words,Time and amount,bald,26,49,13,37
+words,Time and amount,später,18,36,10,48
+words,Time and amount,früher,14,19,5,10
+words,Time and amount,inzwischen,4,6,5,7
+words,Time and amount,zurzeit,10,12,6,29
+words,Time and amount,sofort,10,16,9,22
+words,Time and amount,bereits,20,34,10,16
+words,Time and amount,noch,29,159,13,168
+words,Time and amount,erst,21,45,11,28
+words,Time and amount,schon,29,133,14,148
+words,Time and amount,immer,29,85,14,89
+words,Time and amount,oft,23,47,12,36
+words,Time and amount,selten,1,1,1,1
+words,Time and amount,manchmal,16,22,12,27
+words,Time and amount,nie,15,19,10,14
+words,Time and amount,pünktlich,2,2,3,3
+words,Time and amount,ungefähr,4,4,6,7
+words,Time and amount,mindestens,11,19,5,21
+words,Time and amount,mehrere,4,6,6,9
+words,Time and amount,einige,22,40,13,56
+words,Time and amount,kaum,11,12,9,20
+words,Time and amount,fast,16,23,9,17
+words,Time and amount,höchstens,2,2,4,4
+words,Time and amount,nur,30,288,12,199
+words,Time and amount,wieder,28,72,12,61
+words,Time and amount,meistens,9,11,5,7
+words,Time limits and frequency,spätestens,5,5,2,2
+words,Time limits and frequency,frühestens,0,0,0,0
+words,Time limits and frequency,vorher,7,7,8,10
+words,Time limits and frequency,dann,26,86,13,144
+words,Time limits and frequency,bisher,4,4,3,3
+words,Time limits and frequency,seitdem,2,2,1,1
+words,Time limits and frequency,sobald,1,1,0,0
+words,Time limits and frequency,solange,0,0,2,2
+words,Time limits and frequency,innerhalb,2,2,1,1
+words,Time limits and frequency,außerhalb,3,3,2,4
+words,Time limits and frequency,täglich,14,18,8,15
+words,Time limits and frequency,wöchentlich,1,1,2,2
+words,Time limits and frequency,monatlich,3,4,0,0
+words,Time limits and frequency,werktags,1,1,0,0
+words,Time limits and frequency,Wochenende,15,24,9,29
+words,Time limits and frequency,Feiertag,1,1,0,0
+words,Time limits and frequency,vormittags,2,2,1,1
+words,Time limits and frequency,nachmittags,6,6,2,2
+words,Time limits and frequency,abends,14,19,6,7
+words,Time limits and frequency,rechtzeitig,0,0,0,0
+words,Grammar and reference,für,30,888,15,597
+words,Grammar and reference,mit,29,644,15,561
+words,Grammar and reference,ohne,22,49,11,29
+words,Grammar and reference,wegen,17,20,7,11
+words,Grammar and reference,trotz,9,12,5,7
+words,Grammar and reference,seit,26,60,13,44
+words,Grammar and reference,ab,27,86,11,196
+words,Grammar and reference,bis,28,143,12,108
+words,Grammar and reference,gegen,12,19,6,16
+words,Grammar and reference,durch,24,53,10,64
+words,Grammar and reference,bei,30,287,15,222
+words,Grammar and reference,nach,30,185,15,181
+words,Grammar and reference,vor,30,168,13,145
+words,Grammar and reference,über,28,147,13,233
+words,Grammar and reference,zu,30,519,15,488
+words,Grammar and reference,aus,29,179,14,197
+words,Grammar and reference,von,30,369,13,387
+words,Grammar and reference,an,30,281,13,247
+words,Grammar and reference,in,30,899,15,913
+words,Grammar and reference,auf,30,587,14,459
+words,Grammar and reference,um,30,134,12,157
+words,Grammar and reference,dazu,29,161,13,94
+words,Grammar and reference,dafür,18,25,9,18
+words,Grammar and reference,darauf,8,11,6,16
+words,Grammar and reference,darüber,15,21,11,42
+words,Exam instructions and writing,Text,29,132,11,65
+words,Exam instructions and writing,Wort,28,30,9,11
+words,Exam instructions and writing,wie,30,210,14,226
+words,Exam instructions and writing,Lücke,0,0,0,0
+words,Exam instructions and writing,Reihenfolge,26,27,10,11
+words,Exam instructions and writing,Einleitung,26,26,11,11
+words,Exam instructions and writing,Schluss,26,31,12,12
+words,Exam instructions and writing,Anrede,26,26,12,13
+words,Exam instructions and writing,Betreff,21,21,8,8
+words,Exam instructions and writing,Leitpunkt,0,0,2,5
+words,Exam instructions and writing,Antwortbogen,29,280,11,127
+words,Exam instructions and writing,Inhalt,0,0,1,1
+words,Exam instructions and writing,Beispiel,12,18,11,33
+words,Exam instructions and writing,welche,27,85,13,69
+words,Exam instructions and writing,Unterschied,2,2,0,0
+words,Exam instructions and writing,Gespräch,28,65,11,65
+words,Exam instructions and writing,Ausdruck,27,45,11,180
+words,Exam instructions and writing,Thema,13,21,10,111
+words,Exam instructions and writing,mündlich,1,1,3,5
+words,Exam instructions and writing,schriftlich,0,0,2,2
+words,Exam and notices,Überschrift,27,53,10,19
+words,Exam and notices,Anzeige,27,101,11,34
+words,Exam and notices,Aussage,2,2,2,2
+words,Exam and notices,Lösung,26,40,10,23
+words,Exam and notices,Antwort,9,11,4,7
+words,Exam and notices,Aufgabe,6,6,9,37
+words,Exam and notices,Auswahl,5,7,6,6
+words,Exam and notices,Frage,8,8,7,11
+words,Exam and notices,Hinweis,3,3,0,0
+words,Exam and notices,Information,4,5,8,10
+words,Exam and notices,Nachricht,4,4,5,8
+words,Exam and notices,Brief,16,38,7,15
+words,Exam and notices,Angebot,15,21,7,26
+words,Exam and notices,Bedingung,0,0,0,0
+words,Exam and notices,Voraussetzung,2,2,3,4
+words,Exam and notices,Ausnahme,0,0,0,0
+words,Exam and notices,Anmeldung,9,12,3,6
+words,Exam and notices,Bewerbung,5,10,3,7
+words,Exam and notices,Bestätigung,0,0,1,4
+words,Exam and notices,Absage,0,0,1,1
+words,Exam and notices,kostenlos,3,4,7,7
+words,Exam and notices,günstig,2,2,3,3
+words,Exam and notices,richtig,28,220,11,118
+words,Exam and notices,falsch,28,154,11,88
+words,Exam and notices,passend,0,0,0,0
+words,Offers and conditions,Gebühr,3,3,0,0
+words,Offers and conditions,Ermäßigung,1,1,0,0
+words,Offers and conditions,Rabatt,1,1,0,0
+words,Offers and conditions,inklusive,0,0,0,0
+words,Offers and conditions,ausgenommen,0,0,0,0
+words,Offers and conditions,frei,8,9,6,19
+words,Offers and conditions,verfügbar,0,0,0,0
+words,Offers and conditions,ausgebucht,1,1,2,2
+words,Offers and conditions,Rückgabe,1,1,1,1
+words,Offers and conditions,statt,17,26,8,17
+words,Offers and conditions,Lieferung,1,1,0,0
+words,Offers and conditions,Abholung,3,3,3,3
+words,Offers and conditions,vielleicht,20,32,12,28
+words,Offers and conditions,zwar,21,24,10,24
+words,Offers and conditions,pro,17,35,12,32
+words,Offers and conditions,bar,1,1,3,3
+words,Offers and conditions,doch,22,50,9,54
+words,Offers and conditions,leider,16,21,9,17
+words,Offers and conditions,direkt,9,11,8,17
+words,Offers and conditions,unter,18,45,9,68
+words,"Work, study and people",Beruf,14,25,11,49
+words,"Work, study and people",Stelle,15,35,10,26
+words,"Work, study and people",Arbeitsplatz,7,18,4,4
+words,"Work, study and people",Kollege,1,1,2,3
+words,"Work, study and people",Chef,9,10,2,2
+words,"Work, study and people",Ausbildung,12,18,7,9
+words,"Work, study and people",Erfahrung,12,15,8,22
+words,"Work, study and people",Fähigkeit,3,3,1,1
+words,"Work, study and people",Gehalt,2,2,1,1
+words,"Work, study and people",Arbeitszeit,1,1,2,2
+words,"Work, study and people",Vertrag,0,0,0,0
+words,"Work, study and people",Urlaub,23,61,11,33
+words,"Work, study and people",Kurs,15,40,9,20
+words,"Work, study and people",Unterricht,7,12,8,14
+words,"Work, study and people",Prüfung,5,6,9,135
+words,"Work, study and people",Ergebnis,2,2,3,4
+words,"Work, study and people",Note,4,4,4,4
+words,"Work, study and people",Fortschritt,2,2,1,1
+words,"Work, study and people",Schule,22,116,11,63
+words,"Work, study and people",Studium,11,20,11,31
+words,"Work, study and people",Schüler,19,85,8,39
+words,"Work, study and people",Familie,22,40,14,65
+words,"Work, study and people",Eltern,22,68,10,28
+words,"Work, study and people",Kind,15,23,8,14
+words,"Work, study and people",Freund,17,30,11,30
+words,"Work, study and people",Nachbar,1,1,1,1
+words,"Work, study and people",Gruppe,12,25,8,15
+words,"Work, study and people",Teilnehmer,13,19,10,75
+words,"Work, study and people",Lehrer,8,19,3,15
+words,"Work, study and people",Firma,15,26,8,24
+words,Travel and services,Reise,10,22,9,16
+words,Travel and services,Fahrt,4,5,1,1
+words,Travel and services,Fahrkarte,1,1,0,0
+words,Travel and services,Fahrplan,1,2,0,0
+words,Travel and services,Abfahrt,0,0,0,0
+words,Travel and services,Ankunft,2,2,0,0
+words,Travel and services,Anschluss,2,2,4,9
+words,Travel and services,Verspätung,1,1,1,2
+words,Travel and services,Verkehr,2,2,3,4
+words,Travel and services,Haltestelle,1,1,2,3
+words,Travel and services,Bahnhof,3,3,4,6
+words,Travel and services,Flughafen,3,19,2,2
+words,Travel and services,Strecke,2,2,2,2
+words,Travel and services,Richtung,2,4,6,6
+words,Travel and services,Unterkunft,4,5,0,0
+words,Travel and services,geöffnet,8,17,4,6
+words,Travel and services,Reservierung,1,1,1,1
+words,Travel and services,Termin,8,11,3,5
+words,Travel and services,Öffnungszeiten,5,5,4,4
+words,Travel and services,Eintritt,3,3,0,0
+words,Travel and services,Preis,13,16,2,2
+words,Travel and services,Kosten,9,14,4,4
+words,Travel and services,Rechnung,3,3,2,2
+words,Travel and services,zwischen,17,26,6,14
+words,Travel and services,gültig,0,0,0,0
+words,Travel and services,Adresse,5,6,3,7
+words,Travel and services,Weg,13,23,10,13
+words,Travel and services,weit,10,11,7,10
+words,Travel and services,erreichbar,2,2,2,2
+words,Travel and services,geschlossen,3,4,2,4
+words,Recurring everyday subjects,Arbeit,19,78,13,60
+words,Recurring everyday subjects,Geld,17,37,12,35
+words,Recurring everyday subjects,Woche,23,40,11,26
+words,Recurring everyday subjects,Menschen,22,79,12,65
+words,Recurring everyday subjects,Platz,11,14,9,13
+words,Recurring everyday subjects,Veranstaltung,8,11,3,4
+words,Recurring everyday subjects,Mitglied,0,0,8,11
+words,Recurring everyday subjects,Verein,10,33,6,28
+words,Recurring everyday subjects,Ausflug,5,8,3,5
+words,Recurring everyday subjects,Treffpunkt,4,4,4,7
+words,Recurring everyday subjects,Aufenthalt,2,3,3,3
+words,Recurring everyday subjects,Gepäck,5,7,3,3
+words,Recurring everyday subjects,dort,19,37,13,46
+words,Recurring everyday subjects,wann,11,20,7,10
+words,Recurring everyday subjects,warum,18,24,11,30
+words,Recurring everyday subjects,Zimmer,9,18,10,19
+words,Recurring everyday subjects,Nähe,13,15,8,12
+words,Recurring everyday subjects,Praktikum,10,19,4,6
+words,Recurring everyday subjects,Vollzeit,1,1,2,2
+words,Recurring everyday subjects,Teilzeit,1,1,2,2
+words,Daily life and expression,Wohnung,16,36,11,32
+words,Daily life and expression,Miete,5,6,4,4
+words,Daily life and expression,wo,18,42,10,61
+words,Daily life and expression,man,28,165,14,161
+words,Daily life and expression,Möbel,8,17,6,19
+words,Daily life and expression,Garten,8,20,10,27
+words,Daily life and expression,Lebensmittel,5,7,1,5
+words,Daily life and expression,Gesundheit,5,7,7,21
+words,Daily life and expression,Krankheit,1,1,0,0
+words,Daily life and expression,Arzt,4,4,0,0
+words,Daily life and expression,Praxis,5,5,8,12
+words,Daily life and expression,Schmerzen,1,1,1,1
+words,Daily life and expression,genug,10,11,7,12
+words,Daily life and expression,Hilfe,9,14,8,17
+words,Daily life and expression,Unterstützung,4,8,4,5
+words,Daily life and expression,Problem,11,11,3,4
+words,Daily life and expression,Vorteil,0,0,0,0
+words,Daily life and expression,Nachteil,0,0,0,0
+words,Daily life and expression,Meinung,11,12,12,49
+words,Daily life and expression,Wunsch,4,4,3,4
+words,Daily life and expression,Vorschlag,9,9,5,7
+words,Daily life and expression,Plan,3,4,2,2
+words,Daily life and expression,Einladung,7,7,6,12
+words,Daily life and expression,Gelegenheit,4,5,6,9
+words,Daily life and expression,Grund,9,11,5,6
+words,Daily life and expression,Ziel,7,11,8,13
+words,Daily life and expression,wichtig,18,25,13,36
+words,Daily life and expression,möglich,11,19,7,11
+words,Daily life and expression,freundlich,5,5,6,6
+words,Daily life and expression,zufrieden,8,8,2,5
+verbs,Core verbs and modals,sein,28,82,12,63
+verbs,Core verbs and modals,haben,29,311,14,351
+verbs,Core verbs and modals,werden,30,165,13,183
+verbs,Core verbs and modals,können,28,193,13,124
+verbs,Core verbs and modals,müssen,23,54,12,43
+verbs,Core verbs and modals,wollen,25,90,10,58
+verbs,Core verbs and modals,sollen,28,103,12,71
+verbs,Core verbs and modals,dürfen,6,11,4,17
+verbs,Core verbs and modals,mögen,6,6,0,0
+verbs,Core verbs and modals,machen,28,107,15,133
+verbs,Core verbs and modals,geben,17,31,10,38
+verbs,Core verbs and modals,nehmen,14,23,10,19
+verbs,Core verbs and modals,kommen,24,49,13,56
+verbs,Core verbs and modals,gehen,24,63,11,42
+verbs,Core verbs and modals,bleiben,7,7,9,11
+verbs,Core verbs and modals,finden,29,120,11,62
+verbs,Core verbs and modals,wissen,22,35,11,28
+verbs,Core verbs and modals,denken,8,11,6,9
+verbs,Core verbs and modals,brauchen,18,26,9,15
+verbs,Core verbs and modals,lassen,17,23,9,26
+verbs,Communication,sagen,10,13,12,45
+verbs,Communication,sprechen,16,29,10,37
+verbs,Communication,fragen,17,33,11,39
+verbs,Communication,antworten,24,37,12,23
+verbs,Communication,erzählen,10,11,8,22
+verbs,Communication,berichten,3,3,8,21
+verbs,Communication,erklären,3,4,7,10
+verbs,Communication,beschreiben,4,4,0,0
+verbs,Communication,meinen,10,16,9,43
+verbs,Communication,glauben,4,4,2,3
+verbs,Communication,hoffen,2,2,0,0
+verbs,Communication,wünschen,5,6,2,2
+verbs,Communication,empfehlen,8,8,8,8
+verbs,Communication,vorschlagen,1,1,0,0
+verbs,Communication,anbieten,3,3,0,0
+verbs,Communication,annehmen,2,2,5,5
+verbs,Communication,ablehnen,0,0,0,0
+verbs,Communication,zeigen,10,12,7,9
+verbs,Communication,danken,1,1,0,0
+verbs,Communication,sich entschuldigen,1,1,0,0
+verbs,Learning and choosing,hören,28,247,13,135
+verbs,Learning and choosing,lesen,28,204,13,91
+verbs,Learning and choosing,schreiben,28,90,13,79
+verbs,Learning and choosing,sehen,17,26,6,10
+verbs,Learning and choosing,verstehen,3,4,11,33
+verbs,Learning and choosing,lernen,26,85,14,66
+verbs,Learning and choosing,üben,3,3,9,11
+verbs,Learning and choosing,sich interessieren,11,22,3,3
+verbs,Learning and choosing,vergleichen,0,0,3,3
+verbs,Learning and choosing,entscheiden,26,78,11,38
+verbs,Learning and choosing,wählen,6,7,2,2
+verbs,Learning and choosing,benutzen,28,86,11,36
+verbs,Learning and choosing,markieren,28,301,11,127
+verbs,Learning and choosing,suchen,27,85,10,43
+verbs,Learning and choosing,sich erinnern,1,1,1,1
+verbs,Learning and choosing,vergessen,4,4,8,8
+verbs,Learning and choosing,versuchen,2,2,1,2
+verbs,Learning and choosing,freuen,15,21,10,16
+verbs,Learning and choosing,verbessern,8,9,3,3
+verbs,Learning and choosing,erfahren,7,10,3,3
+verbs,Plans and appointments,planen,10,12,11,33
+verbs,Plans and appointments,organisieren,6,6,9,12
+verbs,Plans and appointments,vorbereiten,5,6,1,1
+verbs,Plans and appointments,vereinbaren,2,2,1,1
+verbs,Plans and appointments,verschieben,0,0,0,0
+verbs,Plans and appointments,absagen,0,0,1,1
+verbs,Plans and appointments,stattfinden,4,5,0,0
+verbs,Plans and appointments,beginnen,12,13,4,12
+verbs,Plans and appointments,anfangen,2,2,1,1
+verbs,Plans and appointments,aufhören,0,0,0,0
+verbs,Plans and appointments,gelten,3,3,2,2
+verbs,Plans and appointments,dauern,5,5,1,1
+verbs,Plans and appointments,warten,6,12,5,8
+verbs,Plans and appointments,anmelden,2,2,2,2
+verbs,Plans and appointments,sich bewerben,6,6,1,1
+verbs,Plans and appointments,teilnehmen,8,10,7,7
+verbs,Plans and appointments,einladen,8,8,6,7
+verbs,Plans and appointments,treffen,15,29,10,32
+verbs,Plans and appointments,besuchen,22,31,13,34
+verbs,Plans and appointments,helfen,14,27,8,24
+verbs,Daily life and travel,arbeiten,23,60,12,64
+verbs,Daily life and travel,wohnen,14,19,8,35
+verbs,Daily life and travel,leben,20,60,11,51
+verbs,Daily life and travel,fahren,18,31,13,28
+verbs,Daily life and travel,reisen,13,26,10,34
+verbs,Daily life and travel,ankommen,1,1,0,0
+verbs,Daily life and travel,abfahren,0,0,0,0
+verbs,Daily life and travel,umsteigen,1,1,1,1
+verbs,Daily life and travel,erreichen,7,8,3,15
+verbs,Daily life and travel,kaufen,15,19,8,12
+verbs,Daily life and travel,bezahlen,14,22,8,17
+verbs,Daily life and travel,erhalten,20,36,9,26
+verbs,Daily life and travel,mieten,5,5,0,0
+verbs,Learning and choosing,überlegen,26,26,12,18
+verbs,Learning and choosing,lösen,26,78,10,37
+verbs,Daily life and travel,bekommen,22,35,11,32
+verbs,Daily life and travel,kosten,9,14,4,4
+verbs,Daily life and travel,passen,1,1,2,4
+verbs,Daily life and travel,gefallen,7,7,3,5
+verbs,Daily life and travel,sich kümmern,5,7,3,3

@@ -1,0 +1,231 @@
+{
+  "id": "listening-06",
+  "questionsVerified": true,
+  "keyVerified": true,
+  "parts": [
+    {
+      "number": 1,
+      "startSeconds": 0,
+      "questions": [
+        {
+          "number": 41,
+          "statement": "Die Sprecherin verbringt Weihnachten zu Hause.",
+          "answer": "r",
+          "en": "The woman spends Christmas at home.",
+          "evidence": {
+            "de": "deshalb feiern wir natürlich beide feste zu Hause"
+          }
+        },
+        {
+          "number": 42,
+          "statement": "Der Sprecher möchte Weihnachten gern auf Mallorca verbringen.",
+          "answer": "f",
+          "en": "The man would like to spend Christmas on Mallorca.",
+          "evidence": {
+            "de": "eine bunt behängte plastiktanne auf Mallorca kann doch kein Weihnachtsgefühl vermitteln"
+          }
+        },
+        {
+          "number": 43,
+          "statement": "Die Sprecherin findet Weihnachten in Österreich schön.",
+          "answer": "r",
+          "en": "The woman likes Christmas in Austria.",
+          "evidence": {
+            "de": "wir fahren in diesem Jahr wieder über Weihnachten nach Österreich da machen wir Skiurlaub wir gehen am 24 Dezember gemeinsam in die Christmette in der Dorfkirche machen Spaziergänge im Schnee und genießen die weihnachtliche Stille direkt am Fuße des Kitzsteinhorns dort ist es unbeschreiblich schön"
+          }
+        },
+        {
+          "number": 44,
+          "statement": "Die Sprecherin verbringt Weihnachten am liebsten in Tunesien.",
+          "answer": "f",
+          "en": "The woman prefers to spend Christmas in Tunisia.",
+          "evidence": {
+            "de": "wir verbringen das Weihnachtsfest immer zu Hause mit Weihnachtsbaum Festtagsbraten Fondue am Heiligabend Geschenken und Kirchgang"
+          }
+        },
+        {
+          "number": 45,
+          "statement": "Der Sprecher mag die Weihnachtseinkäufe überhaupt nicht.",
+          "answer": "r",
+          "en": "The man really dislikes Christmas shopping.",
+          "evidence": {
+            "de": "mir gehen die Weihnachtseinkäufe so auf den Nerven dass ich am liebsten schon am 15 Dezember wegfahren würde"
+          }
+        }
+      ],
+      "endSeconds": 334.8,
+      "audio": "resources/listening/listening-06-teil-1.m4a",
+      "transcript": {
+        "de": "modelltest 6 Hörverstehen Teil 1 sie hören fünf kurze Texte sie hören diese Texte nur einmal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim Hören R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt zuerst die Aufgaben\n\nNummer 41 bis 45 sie haben dazu 30 Sekunden Zeit\n\nhören Sie nun die Interviews wir befragten über 50 Familien ob sie Weihnachten lieber zu Hause oder im Ausland verbringen hören Sie dazu einige repräsentative Antworten\n\nNummer 41 wir sind eine fünfköpfige Familie und ich habe ausgerechnet am 23 Dezember Geburtstag deshalb feiern wir natürlich beide feste zu Hause klar das ist mit so vielen Leuten im Haus immer Hektik gibt aber das gefällt uns allen ich kann mir nicht vorstellen an Weihnachten nicht zu Hause zu sein es wurde kein Weihnachtsgefühl aufkommen auch wenn wir die Geschenke und einen kleinen Tannenbaum mitnehmen würden\n\nNummer 42 was bitte soll ich an Weihnachten im Ausland schon als Kind fand ich es immer toll diese gemütliche Weihnachtszeit wenn die Wohnung nach Bratäpfeln Plätzchen und Stollen duftet und dann der Heilige Abend wenn der Schnee fällt und der Baum leuchtet das ist Weihnachten warum sollten wir uns ausgerechnet in der Vorweihnachtszeit in ein Flugzeug zwingen eine bunt behängte plastiktanne auf Mallorca kann doch kein Weihnachtsgefühl vermitteln oder\n\nNummer 43 wir also mein Mann unsere Tochter und ich wir fahren in diesem Jahr wieder über Weihnachten nach Österreich da machen wir Skiurlaub wir gehen am 24 Dezember gemeinsam in die Christmette in der Dorfkirche machen Spaziergänge im Schnee und genießen die weihnachtliche Stille direkt am Fuße des Kitzsteinhorns dort ist es unbeschreiblich schön\n\nNummer 44 Weihnachten im Ausland nee für Familien mit Kindern finde ich es falsch über Weihnachten zu verreisen wir verbringen das Weihnachtsfest immer zu Hause mit Weihnachtsbaum Festtagsbraten Fondue am Heiligabend Geschenken und Kirchgang solange unsere beiden Töchter noch bei uns leben möchten wir alle diese Sitte unbedingt beibehalten nach dem Fest fahren wir weg diesmal nach Tunesien denn dann haben wir genug von Weihnachten und wollen uns in der Sonne ausruhen\n\nNummer 45 mir gehen die Weihnachtseinkäufe so auf den Nerven dass ich am liebsten schon am 15 Dezember wegfahren würde wohin man auch schaut Weihnachtsmärkte Nikoläuse Geschenkvorschläge und in allen Geschäften hunderte von Menschen das hat auch inzwischen schon amerikanische Dimensionen angenommen deshalb verbringen wir Weihnachten im Ausland allerdings wird es das haben wir letztes Jahr bereits festgestellt immer schwieriger ein schönes Urlaubsziel ohne typische touristenweihnacht zu finden",
+        "en": "Model test 6 listening comprehension part 1 you hear five short texts you hear these texts only once you have to solve five tasks for each task you have to determine did I hear that in the text or not if yes mark R as correct when listening if no mark F as incorrect now read the tasks first\n\nNumbers 41 to 45 you have 30 seconds to do this\n\nNow listen to the interviews, we asked over 50 families whether they prefer to spend Christmas at home or abroad. Hear some representative answers\n\nNumber 41 We are a family of five and my birthday is on December 23rd, so of course we both celebrate holidays at home. Of course, with so many people in the house there is always a hectic pace, but we all like that. I can't imagine not being at home at Christmas. There would be no Christmas feeling even if we took the presents and a small Christmas tree with us\n\nNumber 42, what should I do at Christmas abroad? Even as a child, I always loved this cozy Christmas time when the apartment smells of baked apples, cookies and stollen and then Christmas Eve when the snow falls and the tree lights up. That's Christmas. Why should we force ourselves onto a plane in the run-up to Christmas? A colorfully decorated plastic fir tree on Mallorca can't convey a Christmas feeling, can it?\n\nNumber 43, my husband, our daughter and I are going to Austria again for Christmas this year, we're going on a skiing holiday, we're going to Christmas mass together in the village church on December 24th, we're taking walks in the snow and enjoying the Christmas silence right at the foot of the Kitzsteinhorn. It's indescribably beautiful there\n\nNumber 44 Christmas abroad no for families with children I think it's wrong to travel over Christmas we always spend Christmas at home with a Christmas tree holiday roast fondue on Christmas Eve presents and going to church as long as our two daughters still live with us we all want to keep this custom after the festival we're going away this time to Tunisia because then we've had enough of Christmas and want to rest in the sun\n\nNumber 45 Christmas shopping is getting on my nerves so much that I would like to leave on December 15th wherever you look Christmas markets Santa Claus gift suggestions and hundreds of people in all the shops that has now taken on American dimensions that's why we're spending Christmas abroad but as we discovered last year it's becoming increasingly difficult to find a nice holiday destination without a typical tourist Christmas"
+      }
+    },
+    {
+      "number": 2,
+      "startSeconds": 334.8,
+      "questions": [
+        {
+          "number": 46,
+          "statement": "Der Journalist telefoniert mit Frau Böhme vom „infofon“-Büro.",
+          "answer": "f",
+          "en": "The journalist is speaking by phone to Ms Böhme at the infofon office.",
+          "evidence": {
+            "de": "heute melden wir uns aus Berlin wir sind hier zu Besuch im info-forumbüro"
+          }
+        },
+        {
+          "number": 47,
+          "statement": "Jugendliche können sich bei „infofon“ informieren.",
+          "answer": "r",
+          "en": "Young people can get information from infofon.",
+          "evidence": {
+            "de": "wie informieren Jugendliche darüber was hier los ist in Berlin"
+          }
+        },
+        {
+          "number": 48,
+          "statement": "Das „infofon“-Büro gibt Schulklassen Tipps für ihren Aufenthalt in Berlin.",
+          "answer": "r",
+          "en": "The infofon office gives school classes tips for their stay in Berlin.",
+          "evidence": {
+            "de": "Schulklassen die von weit her kommen wollen wissen wie Sie Ihren Aufenthalt planen können"
+          }
+        },
+        {
+          "number": 49,
+          "statement": "Zur Zeit ist ein Zirkus in Berlin.",
+          "answer": "f",
+          "en": "There is currently a circus in Berlin.",
+          "evidence": {
+            "de": "die können erfahren wo Jugendtheater gespielt wird ob ihr gerade ein Zirkus in der Stadt ist was für Konzerte und Feste gibt welche die besten Discos sind"
+          }
+        },
+        {
+          "number": 50,
+          "statement": "Am Sonntag kann man nicht im „infofon“-Büro anrufen.",
+          "answer": "r",
+          "en": "You cannot call the infofon office on Sundays.",
+          "evidence": {
+            "de": "wir sind wochentags 12 Stunden von 8 Uhr morgens bis 8 Uhr abends zu erreichen"
+          }
+        },
+        {
+          "number": 51,
+          "statement": "Informationen von „infofon“ bekommt man nur am Telefon.",
+          "answer": "f",
+          "en": "You can get information from infofon only by telephone.",
+          "evidence": {
+            "de": "wer möchte hat auch die Möglichkeit unsere Angebote im Internet unter www.spinnenberg.de kennenzulernen"
+          }
+        },
+        {
+          "number": 52,
+          "statement": "Manchmal muss man ein paar Tage warten, bis man die gewünschte Information bekommt.",
+          "answer": "r",
+          "en": "Sometimes you must wait a few days to receive the information you want.",
+          "evidence": {
+            "de": "einmal wollte jemand wissen wann und wo eine Skibörse stattfindet da musste ich erstmal selber herum telefonieren nach einem Tagen konnte ich dann den Skifahrer zurückrufen und ihm über meine Ergebnisse berichten"
+          }
+        },
+        {
+          "number": 53,
+          "statement": "„infofon“ sucht auch Ausbildungsstellen für Jugendliche, die eine Lehre machen wollen.",
+          "answer": "f",
+          "en": "Infofon also finds apprenticeship places for young people seeking vocational training.",
+          "evidence": {
+            "de": "das ist nicht unsere Aufgabe dafür gibt es andere Stellen in solchen Fällen können wir nur raten wo man Hilfe finden kann"
+          }
+        },
+        {
+          "number": 54,
+          "statement": "Ein normales Telefongespräch mit „infofon“ dauert eine Stunde.",
+          "answer": "f",
+          "en": "A normal phone call with infofon lasts an hour.",
+          "evidence": {
+            "de": "er dauert schon 10 bis 20 Minuten bis der Anrufer alle Angebote hier gehört hat"
+          }
+        },
+        {
+          "number": 55,
+          "statement": "Das „infofon“-Büro gibt auch Tipps, wo man Hilfe bei ernsten Problemen finden kann.",
+          "answer": "r",
+          "en": "The infofon office also advises where to get help with serious problems.",
+          "evidence": {
+            "de": "in besonders schwierigen Fällen sagen wir den Leuten sie sollen bei einem jugendnotdienst anrufen an den kann man sich besser mit persönlichen Angelegenheiten wenden"
+          }
+        }
+      ],
+      "endSeconds": 842.88,
+      "audio": "resources/listening/listening-06-teil-2.m4a",
+      "transcript": {
+        "de": "modelltest 6 Hörverstehen Teil 2 sie hören nun ein Gespräch dazu sollen sie 10 Aufgaben lösen sie hören diesen Text zweimal bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgaben Nummer 46 bis 55 sie haben dazu eine Minute Zeit\n\nhören Sie jetzt das Gespräch\n\nhallo Leute heute melden wir uns aus Berlin wir sind hier zu Besuch im info-forumbüro über das wir gerne ein bisschen mehr erfahren wollten Frau Böhme dürfen wir Ihnen dazu einige Fragen stellen ja gerne sie sind die Chefin dieses Büros können Sie uns bitte sagen was infofon genau macht also wie informieren Jugendliche darüber was hier los ist in Berlin das schaffe ich natürlich nicht alleine meine Mitarbeiterin helfen mir dabei denn in manchen Monaten rufen bei uns um die 600 Personen an und was wollen die genau wissen naja zum Beispiel wo man hier in der Großstadt einen Ausflug machen kann Schulklassen die von weit her kommen wollen wissen wie Sie Ihren Aufenthalt planen können wir sind schon aus Großbritannien und Norwegen angerufen worden und die Berliner selbst die können erfahren wo Jugendtheater gespielt wird ob ihr gerade ein Zirkus in der Stadt ist was für Konzerte und Feste gibt welche die besten Discos sind das Angebot ist groß dauert es lange bis man die gewünschte Information bekommt wir sind wochentags 12 Stunden von 8 Uhr morgens bis 8 Uhr abends zu erreichen er dauert schon 10 bis 20 Minuten bis der Anrufer alle Angebote hier gehört hat aber wer möchte hat auch die Möglichkeit unsere Angebote im Internet unter www.spinnenberg.de kennenzulernen werden noch Fragen gestellt die sie nicht beantworten können das kommt schon mal vor einmal wollte jemand wissen wann und wo eine Skibörse stattfindet da musste ich erstmal selber herum telefonieren nach einem Tagen konnte ich dann den Skifahrer zurückrufen und ihm über meine Ergebnisse berichten welche Angebote sind denn am meisten gefragt ich würde sagen alles was mit Sport zu tun hat aber gerade in diesem Bereich können wir nicht so viel anbieten weil die Sportvereine schon so viele Mitglieder haben die einzelnen Gruppen und Mannschaften sind meistens voll geht es bei den Fragen eigentlich nur um Unterhaltung na manchmal nicht ab und zu müssen wir uns auch um ernste Angelegenheiten kümmern neulich zum Beispiel hat ein Jugendlicher angerufen der zum zweiten Mal seine Lehre abgebrochen hat und nicht wusste was der beruflich machen sollte da kann er ein Gespräch schon mal eine Stunde dauern aber in besonders schwierigen Fällen sagen wir den Leuten sie sollen bei einem jugendnotdienst anrufen an den kann man sich besser mit persönlichen Angelegenheiten wenden das heißt dass sie sich nicht mit Problemen beschäftigen nein das ist nicht unsere Aufgabe dafür gibt es andere Stellen in solchen Fällen können wir nur raten wo man Hilfe finden kann ein Problem für uns ist manchmal dass wir nicht verstehen hat jemand von uns wissen will beispielsweise rief da neulich einen 17-Jähriger an und fragte nach Charlotte wir dachten zunächst alle an Mädchen dass der Junge sucht bis sich herausstellte dass er die Anschrift eines Theaters mit dem Namen Charlotten haben wollte das war wirklich ein interessantes Gespräch wir danken Ihnen ich habe zu danken hören Sie nun das Gespräch noch einmal und überprüfen Sie Ihre Antworten hallo Leute heute melden wir uns aus Berlin wir sind hier zu Besuch im Info-Büro über das wir gerne ein bisschen mehr erfahren wollten Frau Böhme dürfen wir Ihnen dazu einige Fragen stellen ja gerne sie sind die Chefin dieses Büros können Sie uns bitte sagen was infofon genau macht also wie informieren Jugendliche darüber was hier los ist in Berlin das schaffe ich natürlich nicht alleine meine Mitarbeiterin helfen mir dabei denn in manchen Monaten rufen bei uns um die 600 Personen an und was wollen die genau wissen naja zum Beispiel wo man hier in der Großstadt einen Ausflug machen kann Schulklassen die von weit her kommen wollen wissen wie Sie Ihren Aufenthalt planen können wir sind schon aus Großbritannien und Norwegen angerufen worden und die Berliner selbst die können erfahren wo Jugendtheater gespielt wird ob ihr gerade ein Zirkus in der Stadt ist was für Konzerte und Feste gibt welche die besten Discos sind das Angebot ist groß dauert es lange bis man die gewünschte Information bekommt wir sind wochentags 12 Stunden von 8 Uhr morgens bis 8 Uhr abends zu erreichen er dauert schon 10 bis 20 Minuten bis der Anrufer alle Angebote hier gehört hat aber wer möchte hat auch die Möglichkeit unsere Angebote im Internet unter www.spinnenberg.de kennenzulernen werden noch Fragen gestellt die sie nicht beantworten können das kommt schon mal vor einmal wollte jemand wissen wann und wo eine Skibörse stattfindet da musste ich erstmal selber herum telefonieren nach einem Tagen konnte ich dann den Skifahrer zurückrufen und ihm über meine Ergebnisse berichten welche Angebote sind denn am meisten gefragt ich würde sagen alles was mit Sport zu tun hat aber gerade in diesem Bereich können wir nicht so viel anbieten weil die Sportvereine schon so viele Mitglieder haben die einzelnen Gruppen und Mannschaften sind meistens voll geht es bei den Fragen eigentlich nur um Unterhaltung na manchmal nicht ab und zu müssen wir uns auch um ernste Angelegenheiten kümmern neulich zum Beispiel hat ein Jugendlicher angerufen der zum zweiten Mal seine Lehre abgebrochen hat und nicht wusste was der beruflich machen sollte da kann er ein Gespräch schon mal eine Stunde dauern aber in besonders schwierigen Fällen sagen wir den Leuten sie sollen bei einem jugendnotdienst anrufen an den kann man sich besser mit persönlichen Angelegenheiten wenden das heißt dass sie sich nicht mit Problemen beschäftigen nein das ist nicht unsere Aufgabe dafür gibt es andere Stellen in solchen Fällen können wir nur raten wo man Hilfe finden kann ein Problem für uns ist manchmal dass wir nicht verstehen hat jemand von uns wissen will beispielsweise rief da neulich einen 17-Jähriger an und fragte nach Charlotte wir dachten zunächst alle an Mädchen dass der Junge sucht bis sich herausstellte dass er die Anschrift eines Theaters mit dem Namen charlottchen haben wollte das war wirklich ein interessantes Gespräch wir danken ihm ich habe zu danken",
+        "en": "Model test 6 listening comprehension part 2 you now hear a conversation about it you have to solve 10 tasks you hear this text twice in each task you have to determine did I hear that in the text or not if yes, mark R right the first time you listen or afterwards, if no mark F wrong now read the tasks number 46 to 55 you have one minute to do this\n\nlisten to the conversation now\n\nHello people, today we are reporting from Berlin. We are here visiting the info forum office, which we would like to find out a little more about. Ms. Böhme, can we ask you a few questions about this? Yes, you are the head of this office. Can you please tell us what infofon does exactly? So how do I inform young people about what's going on here in Berlin? Of course, I can't do that alone School classes who come from far away want to know how to plan their stay. We have already been called from Great Britain and Norway and the Berliners themselves can find out where youth theater is being performed, whether there is a circus in the city, what kind of concerts and festivals there are, which are the best discos, there is a lot on offer, it takes a long time to get the information you want, we are available for 12 hours on weekdays from 8 a.m. to 8 p.m But if you want, you also have the opportunity to get to know our offers on the Internet at www.spinnenberg.de. Questions are asked that you can't answer. That happens every now and then. Once someone wanted to know when and where a ski fair was taking place, I first had to call around myself. After a day, I was able to call the skier back and tell him about my results. Which offers are most in demand. I would say everything that has to do with sport, but especially in this area we can't offer that much because the sports clubs already have so many members, the individual groups and teams are mostly full, the questions are actually just about entertainment, well sometimes not and sometimes we also have to take care of serious matters. Recently, for example, a young person called who had broken off his apprenticeship for the second time and didn't know what he was supposed to do for a living. A conversation can last an hour, but in particularly difficult cases we tell people to call a youth emergency service, they are easier to turn to with personal matters, which means that they don't have to deal with problems just guessing where to find help a problem for us is sometimes that we don't understand did one of us want to know, for example a 17 year old recently called and asked about Charlotte. At first we all thought it was a girl that the boy was looking for until it turned out that he wanted the address of a theater with the name Charlotten. That was a really interesting conversation. We thank you. I have to thank you. Now listen to the conversation\n\nonce and check your answers Hello people, today we are contacting you from Berlin We are here visiting the information office that we would like to find out a little more about Ms. Böhme, can we ask you a few questions about it Yes, you are the head of this office Can you please tell us what infofon does exactly So how do we inform young people about what is going on here in Berlin? Of course, I can't do that on my own. My employees help me with this because in some months around 600 people call us and what exactly do they want to know? Well, for example, where are you here? can go on a trip to the big city. School classes who come from far away want to know how to plan their stay. We have already received calls from Great Britain and Norway and the Berliners themselves can find out where youth theater is being performed, whether there is a circus in the city, what kind of concerts and festivals there are, which are the best discos. There is a lot on offer. It takes a long time to get the information you want I've heard all the offers here, but if you want you can also get to know our offers on the Internet at www.spinnenberg.de. Questions are asked that you can't answer. That happens sometimes. Once someone wanted to know when and where a ski fair was taking place, I first had to call around myself. After a day, I was able to call the skier back and tell him about my results Groups and teams are usually full, the questions are actually just about entertainment, well sometimes not. Every now and then we also have to take care of serious matters. Recently, for example, a young person called who had broken off his apprenticeship for the second time and didn't know what he was supposed to do for a living. A conversation can sometimes last an hour, but in particularly difficult cases we tell people to call a youth emergency service. It's easier to turn to them with personal matters, which means that they don't have to deal with problems. No, that's not our job, there are other places for that In such cases we can only advise where to find help. A problem for us is sometimes that we don't understand. Did someone from us want to know? For example, a 17-year-old recently called and asked about Charlotte. At first we all thought it was a girl that the boy was looking for until it turned out that he wanted the address of a theater with the name Charlotte. That was a really interesting conversation. We thank him. I have to thank him"
+      }
+    },
+    {
+      "number": 3,
+      "startSeconds": 842.88,
+      "questions": [
+        {
+          "number": 56,
+          "statement": "Am Freitag regnet es, aber ab Samstag wird das Wetter besser.",
+          "answer": "r",
+          "en": "It will rain on Friday, but the weather will improve from Saturday.",
+          "evidence": {
+            "de": "am Freitag gibt es weiter Regen und Gewitter Tageshöchstwerte um 15 Grad am Samstag anfangs Regen später heiter um 17 Grad am Sonntag meist heiter und niederschlagsfrei"
+          }
+        },
+        {
+          "number": 57,
+          "statement": "Gunther kann Sie nicht am Bahnhof abholen. An seiner Stelle kommt ein Bekannter.",
+          "answer": "r",
+          "en": "Gunther cannot meet you at the station. An acquaintance will come instead.",
+          "evidence": {
+            "de": "ich wollte dir nur mitteilen dass ich dich nun doch nicht am Hauptbahnhof abholen kann aber du brauchst dir keine Sorgen zu machen Alois übernimmt das und wird dich pünktlich erwarten"
+          }
+        },
+        {
+          "number": 58,
+          "statement": "Dr. Baum hat jeden Tag vormittags und nachmittags Sprechstunde.",
+          "answer": "f",
+          "en": "Dr Baum has morning and afternoon consulting hours every day.",
+          "evidence": {
+            "de": "sie können Herrn Dr Baum täglich außer mittwochs in seiner Sprechstunde erreichen vormittags von 9 bis 12 Uhr nachmittags von 17 bis 19 Uhr"
+          }
+        },
+        {
+          "number": 59,
+          "statement": "Für den Modekatalog von „Brigitte“ braucht man nichts zu bezahlen.",
+          "answer": "r",
+          "en": "The Brigitte fashion catalogue is free.",
+          "evidence": {
+            "de": "geben Sie sofort Ihre Bestellung auf und Brigitte kommt kostenlos ins Haus"
+          }
+        },
+        {
+          "number": 60,
+          "statement": "Die Besucher wählen die schönsten Katzen- und Hundebabys.",
+          "answer": "f",
+          "en": "Visitors choose the prettiest kittens and puppies.",
+          "evidence": {
+            "de": "bei der Wahl der schönsten Katzenbabys dürfen die Besucher entscheiden welche ihnen am besten gefallen für diejenigen die sich mehr für Hunde interessieren finden Vorführungen von Polizeihunden statt"
+          }
+        }
+      ],
+      "endSeconds": 1376.84,
+      "audio": "resources/listening/listening-06-teil-3.m4a",
+      "transcript": {
+        "de": "modelltest 6 Hörverstehen Teil 3 sie hören jetzt 5 kurze Texte sie hören diese Texte zweimal dazu sollen sie 5 Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgabe 56 hören Sie jetzt den Text im Radio hören Sie die Wettervorhersage für die nächsten Tage wie wird das Wetter am Freitag gibt es weiter Regen und Gewitter Tageshöchstwerte um 15 Grad am Samstag anfangs Regen später heiter um 17 Grad am Sonntag meist heiter und niederschlagsfrei Tageshöchstwerte um 18 Grad sie hören jetzt den Text noch einmal im Radio hören Sie die Wettervorhersage für die nächsten Tage wie wird das Wetter am Freitag gibt es weiter Regen und Gewitter Tageshöchstwerte um 15 Grad am Samstag anfangsregen später heiter um 17 Grad am Sonntag meist heiter und niederschlagsfrei Tageshöchstwerte um 18 Grad lesen Sie jetzt die Aufgabe 57 hören Sie jetzt den Text sie hören die Nachrichten auf ihrem telefonischen Anrufbeantworter ab wer holt sie ab grüß Dich Arno hier ist Gunter ich wollte dir nur mitteilen dass ich dich nun doch nicht am Hauptbahnhof abholen kann aber du brauchst dir keine Sorgen zu machen Alois übernimmt das und wird dich pünktlich erwarten sicher kannst du dich noch an ihn erinnern ihr habt euch neulich bei mir zu Hause kennengelernt also dann hat ihr bis bald ich freue mich schon auf dich sie hören jetzt den Text noch einmal sie hören die Nachrichten auf ihrem telefonischen Anrufbeantworter ab wer holt sie ab grüß Dich Arno hier ist Gunter ich wollte dir nur mitteilen dass ich dich nun doch nicht am Hauptbahnhof abholen kann aber du brauchst dir keine Sorgen zu machen Alois übernimmt das und wird dich pünktlich erwarten sicher kannst du dich noch an ihn erinnern ihr habt euch neulich bei mir zu Hause kennengelernt also dann bis bald ich freue mich schon auf dich lesen Sie jetzt die Aufgabe 58 hören Sie jetzt den Text sie rufen in der Praxis von Dr Ralf Baum an wann hat Dr Baum Sprechstunde\n\nhier ist die Praxis von Dr Ralf Baum Mozartstraße 33 die Praxis ist zurzeit nicht besetzt sie können Herrn Dr Baum täglich außer mittwochs in seiner Sprechstunde erreichen vormittags von 9 bis 12 Uhr nachmittags von 17 bis 19 Uhr an Wochenenden und Feiertagen rufen Sie bitte beim Notdienst unter der Rufnummer 110 an sie hören jetzt den Text noch einmal sie rufen in der Praxis von Dr Ralf Baum an wann hat Dr Baum Sprechstunde\n\nhier ist die Praxis von Dr Ralf Baum Mozartstraße 33 die Praxis ist zurzeit nicht besetzt sie können Herrn Dr Baum täglich außer mittwochs in seiner Sprechstunde erreichen vormittags von 9 bis 12 Uhr nachmittags von 17 bis 19 Uhr an Wochenenden und Feiertagen rufen Sie bitte beim Notdienst unter der Rufnummer 110 an lesen Sie jetzt die Aufgabe 59 hören Sie jetzt den Text sie wollen beim Versandhaus Brigitte den neuen Modekatalog bestellen und rufen deshalb an was kostet der Modekatalog\n\nendlich ist er da unser neuer Modekatalog für Herbst und Winter geben Sie sofort Ihre Bestellung auf und Brigitte kommt kostenlos ins Haus hinterlassen sie nach dem Tonzeichen Ihren Namen und Ihre Kundennummer oder bestellen Sie per Fax unter der Nummer 0783 62 13 49 wenn Sie den Katalog zum ersten Mal bestellen dann hinterlassen Sie bitte außer ihrem Namen auch Ihre genaue Anschrift sowie Ihre Telefonnummer [Musik] sie hören jetzt den Text noch einmal sie wollen beim Versandhaus Brigitte den neuen Modekatalog bestellen und rufen deshalb an was kostet der Modekatalog\n\nendlich ist er da unser neuer Modekatalog für Herbst und Winter geben Sie sofort Ihre Bestellung auf und Brigitte kommt kostenlos ins Haus hinterlassen sie nach dem Tonzeichen Ihren Namen und Ihre Kundennummer oder bestellen Sie per Fax unter der Nummer 0783 62 13 49 wenn Sie den Katalog zum ersten Mal bestellen dann hinterlassen Sie bitte außer ihrem Namen auch Ihre genaue Anschrift sowie Ihre Telefonnummer [Musik] lesen Sie jetzt die Aufgabe 60 hören Sie jetzt den Text im Radio hören Sie den Veranstaltungskalender für das Wochenende was können Besucher bei der Tierausstellung tun Tierliebhaber aufgepasst am 15 und 16 mai dreht sich von zehn bis 18 Uhr in der Rudi sedlmeierhalle alles um Hunde und Katzen auf dem Programm steht auch eine internationale katzenschau bei der Wahl der schönsten Katzenbabys dürfen die Besucher entscheiden welche ihnen am besten gefallen für diejenigen die sich mehr für Hunde interessieren finden Vorführungen von Polizeihunden statt sie hören jetzt den Texten noch einmal im Radio hören Sie den Veranstaltungskalender für das Wochenende was können Besucher bei der Tierausstellung tun Tierliebhaber aufgepasst am 15 und 16 mai dreht sich von 10 bis 18 Uhr in der Rudi sedlmayr-halle alles um Hunde und Katzen auf dem Programm steht auch eine internationale katzenschau bei der Wahl der schönsten Katzenbabys dürfen die Besucher entscheiden welche ihnen am besten gefallen für diejenigen die sich mehr für Hunde interessieren finden Vorführungen von Polizeihunden statt sie hören jetzt den Text noch einmal\n\nEnde des modelltests 6",
+        "en": "Model test 6 listening comprehension part 3 you now hear 5 short texts you hear these texts twice you have to solve 5 tasks for each task you have to determine did I hear that in the text or not if yes, mark R right the first time you listen or after that, if no mark F wrong now read task 56 now listen to the text on the radio listen to the weather forecast for the next few days what will the weather be like on Friday there will be more rain and thunderstorms daily highs around 15 degrees on Saturday initially rain later clear around 17 degrees on Sunday mostly clear and free of precipitation daily highs around 18 degrees you now hear the text again on the radio listen to the weather forecast for the next few days what will the weather be like on Friday there will be more rain and thunderstorms daily highs around 15 degrees on Saturday initially rain later clear around 17 degrees on Sunday mostly clear and free of precipitation daily highs around 18 degrees now read task 57 now listen to the text you listen to the messages on your telephone answering machine Who's picking you up? Greetings Arno, this is Gunter. I just wanted to let you know that I can't pick you up at the main train station after all, but you don't have to worry. Alois will take care of it and will be waiting for you on time. I'm sure you can still remember him I won't be able to pick you up at the main train station but you don't have to worry. Alois will take care of that and will be waiting for you on time. I'm sure you can still remember him. You met at my house recently, so I'll see you soon. I'm looking forward to seeing you. Read task 58 now. Listen to the text. You're calling Dr Ralf Baum's practice\n\nThis is Dr Ralf Baum's practice Mozartstrasse 33 The practice is currently not occupied You can reach Dr Baum during his consultation hours every day except Wednesdays Mornings from 9 a.m. to 12 p.m. In the afternoons from 5 p.m. to 7 p.m. On weekends and public holidays please call the emergency service on 110 You will now hear the text again You are calling Dr Ralf Baum's practice When does Dr Baum have office hours\n\nThis is Dr Ralf Baum's practice Mozartstraße 33 The practice is currently not staffed You can reach Dr Baum during his consultation hours every day except Wednesdays Mornings from 9 a.m. to 12 p.m. In the afternoons from 5 p.m. to 7 p.m. On weekends and public holidays please call the emergency service on 110 Read task 59 now Listen to the text You want to order the new fashion catalog from the Brigitte mail order company and so call How much does it cost? Fashion catalog\n\nIt's finally here, our new fashion catalog for autumn and winter, place your order immediately and Brigitte will come to your house free of charge. After the beep, leave your name and your customer number or order by fax on 0783 62 13 49. If you are ordering the catalog for the first time then please leave not only your name but also your exact address and your telephone number [music] you will now hear the text again you want to order the new fashion catalog from the Brigitte mail order company and therefore call how much does the fashion catalog cost\n\nIt's finally here, our new fashion catalog for autumn and winter, place your order immediately and Brigitte will come to the house free of charge, leave your name and customer number after the beep or order by fax on 0783 62 13 49 if you are ordering the catalog for the first time then please leave not only your name but also your exact address and your telephone number [music] now read task 60 now listen to the text on the radio listen to the calendar of events for the weekend what can visitors do at the Animal exhibition do animal lovers watch out on May 15th and 16th from ten to 6 p.m. everything revolves around dogs and cats in the Rudi Sedlmeierhalle. The program also includes an international cat show. When choosing the most beautiful kittens, visitors can decide which one they like best. For those who are more interested in dogs, there will be demonstrations by police dogs instead of listening to the texts again on the radio. Listen to the calendar of events for the weekend. What can visitors do at the animal exhibition? Animal lovers, watch out On May 15th and 16th from 10 a.m. to 6 p.m. everything revolves around dogs and cats in the Rudi Sedlmayr Hall. The program also includes an international cat show. When choosing the most beautiful kittens, visitors can decide which ones they like best. For those who are more interested in dogs, there will be demonstrations by police dogs instead of you will now hear the text again\n\nEnd of model testing 6"
+      }
+    }
+  ],
+  "transcriptSource": {
+    "file": "resources/listening/captions/listening-06.de.vtt",
+    "sha256": "edb9698607865e6c0e83064057060f1c50725f4bdc32390b838a97c77a93b9f3",
+    "format": "vtt",
+    "language": "de",
+    "autoGenerated": true,
+    "cueCount": 426
+  }
+}

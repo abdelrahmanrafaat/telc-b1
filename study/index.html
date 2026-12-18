@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c19">
+  <script>
+    (() => {
+      let saved;
+      try { saved = JSON.parse(localStorage.getItem("telc-theme-v1")); } catch {}
+      const theme = saved === "light" ? "light" : "dark";
+      document.documentElement.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#171c19" : "#e4d9d0";
+    })();
+  </script>
+  <link rel="icon" href="data:,">
+  <title>telc B1 | Practice desk</title>
+  <link rel="stylesheet" href="style.css?v=20261025-1">
+  <link rel="stylesheet" href="card-deck.css?v=20261025-4">
+  <script src="data/vocab.js?v=20261019-1" defer></script>
+  <script src="app.js?v=20261025-6" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="telc B1 practice desk home"><span class="brand-mark">B1</span><span>telc practice desk</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-button active" data-phase-button="preparation">Study</button>
+        <button type="button" class="nav-button" data-phase-button="simulation">Practice</button>
+      </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode">
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.1A9 9 0 0 1 10.9 3.1a9 9 0 1 0 10 10Z"/></svg>
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="preparation" class="phase-view">
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <h1>telc B1, <em>one card at a time.</em></h1>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#vocabulary">Words &amp; verbs</a>
+              <a class="button button-ghost" href="#answer-sentences">Writing &amp; speaking</a>
+              <a class="button button-ghost" href="index.html?phase=simulation&amp;stage=listening">Listening</a>
+              <button type="button" class="button button-ghost" data-go-simulation>Timed test</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap section-space">
+        <details class="panel marks-guide">
+          <summary><span class="marks-summary-icon" aria-hidden="true">Σ</span><span class="marks-summary-copy"><strong>Test marks</strong></span><span class="marks-summary-total">300 points</span><span class="marks-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="marks-table-wrap">
+            <table class="marks-table">
+              <thead><tr><th scope="col">Section</th><th scope="col">How points are earned</th><th scope="col">Points</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><span class="marks-skill"><span class="marks-skill-icon" aria-hidden="true">R</span><span><strong>Reading</strong><small>90 min with language</small></span></span></th><td class="marks-tasks">Match headings · 25 <span aria-hidden="true">/</span> Answer questions · 25 <span aria-hidden="true">/</span> Find matches · 25 <small>Parts 1 and 2: 5 points per question</small></td><td class="marks-points">75</td></tr>
+                <tr><th scope="row"><span class="marks-skill"><span class="marks-skill-icon" aria-hidden="true">L</span><span><strong>Listening</strong><small>About 30 min</small></span></span></th><td class="marks-tasks">True/false · 25 <span aria-hidden="true">/</span> True/false · 25 <span aria-hidden="true">/</span> True/false or opinion matches · 25 <small>Parts 1 and 3: 5 points per question</small></td><td class="marks-points">75</td></tr>
+                <tr><th scope="row"><span class="marks-skill"><span class="marks-skill-icon" aria-hidden="true">W</span><span><strong>Writing</strong><small>30–60 min by test</small></span></span></th><td class="marks-tasks">Letter or email; cover every requested point</td><td class="marks-points">45</td></tr>
+                <tr><th scope="row"><span class="marks-skill"><span class="marks-skill-icon" aria-hidden="true">G</span><span><strong>Language elements</strong><small>Shares reading time</small></span></span></th><td class="marks-tasks">Grammar choices · 15 <span aria-hidden="true">/</span> Vocabulary gaps · 15</td><td class="marks-points">30</td></tr>
+                <tr><th scope="row"><span class="marks-skill"><span class="marks-skill-icon" aria-hidden="true">S</span><span><strong>Speaking</strong><small>About 15–20 min + preparation</small></span></span></th><td class="marks-tasks">Introduction · 15 <span aria-hidden="true">/</span> Discuss a topic · 30 <span aria-hidden="true">/</span> Plan together · 30</td><td class="marks-points">75</td></tr>
+              </tbody>
+              <tfoot><tr><th scope="row" colspan="2">Total possible</th><td class="marks-points">300</td></tr></tfoot>
+            </table>
+          </div>
+        </details>
+      </div>
+
+      <div class="wrap section-space" id="vocabulary">
+        <div class="section-heading">
+          <div><h2>300 words. 100 verbs. One example each.</h2></div>
+        </div>
+        <div class="vocab-shell panel">
+          <div class="vocab-toolbar">
+            <div class="segmented" role="group" aria-label="Vocabulary list">
+              <button type="button" class="active" data-list="words">Words <span>300</span></button>
+              <button type="button" data-list="verbs">Verbs <span>100</span></button>
+            </div>
+            <div class="segmented compact" role="group" aria-label="Study view">
+              <button type="button" class="active" data-vocab-view="cards">Cards</button>
+              <button type="button" data-vocab-view="list">List</button>
+            </div>
+          </div>
+          <div class="vocab-filters">
+            <label>Unit <select id="unit-filter"><option value="all">All units</option></select></label>
+            <label>Topic <select id="topic-filter"><option value="all">All topics</option></select></label>
+            <label class="search-label">Find a word <input id="vocab-search" type="search" placeholder="Search German or English" autocomplete="off"></label>
+            <label class="check-label"><input id="unknown-only" type="checkbox"> Needs review only</label>
+          </div>
+          <div class="progress-line"><span id="vocab-progress">0 of 400 marked known</span><div class="progress-track"><span id="vocab-progress-bar"></span></div></div>
+          <div id="flashcard" class="flashcard" aria-live="polite"></div>
+          <div id="vocab-list" class="vocab-list" hidden></div>
+          <p id="vocab-empty" class="empty-state" hidden>No cards match these filters. Try a different unit or search.</p>
+        </div>
+      </div>
+
+      <div class="wrap section-space response-section" id="answer-sentences">
+        <div class="section-heading">
+          <div><h2>50 sentences you can use in your answers.</h2></div>
+        </div>
+        <!-- response-bank:start -->
+        <script type="application/json" id="response-card-data">{"writing": [{"id": "writing-1", "group": "React to the message", "de": "Ich danke dir herzlich für deine Einladung in den Schwarzwald.", "en": "Thank you warmly for inviting me to the Black Forest."}, {"id": "writing-2", "group": "React to the message", "de": "Ich freue mich sehr, dass du die neue Stelle bekommen hast.", "en": "I'm very happy that you got the new job."}, {"id": "writing-3", "group": "React to the message", "de": "Es tut mir leid, dass du dir das Bein gebrochen hast, und ich wünsche dir gute Besserung.", "en": "I'm sorry you broke your leg, and I hope you get well soon."}, {"id": "writing-4", "group": "React to the message", "de": "Ich habe mich sehr über die Nachricht von der Hochzeit deiner Schwester gefreut.", "en": "I was delighted to hear about your sister's wedding."}, {"id": "writing-5", "group": "React to the message", "de": "Bitte entschuldige, dass ich erst jetzt antworte, denn in den letzten Wochen hatte ich viel zu tun.", "en": "Please excuse my late reply; I've been busy these past weeks."}, {"id": "writing-6", "group": "Cover the requested points", "de": "Ich würde mit dem Zug anreisen, weil die Fahrt für mich günstiger ist.", "en": "I would travel by train because it's cheaper for me."}, {"id": "writing-7", "group": "Cover the requested points", "de": "Meine Schwester möchte auch mitkommen, damit wir gemeinsam ein paar Tage verbringen können.", "en": "My sister would like to come too, so we can spend a few days together."}, {"id": "writing-8", "group": "Cover the requested points", "de": "Am besten besucht ihr mich im Mai, weil es dann meistens angenehm warm ist.", "en": "May is the best time to visit me because the weather is usually pleasantly warm."}, {"id": "writing-9", "group": "Cover the requested points", "de": "In der Nähe gibt es ein kleines Hotel, in dem ihr zwei Nächte bleiben könnt.", "en": "There is a small hotel nearby where you can stay for two nights."}, {"id": "writing-10", "group": "Cover the requested points", "de": "In meiner Stadt könnt ihr die Altstadt besichtigen und am Fluss spazieren gehen.", "en": "In my city you can visit the old town and walk along the river."}, {"id": "writing-11", "group": "Give a reason or advice", "de": "Ich finde ein Restaurant für die Feier praktisch, weil niemand kochen muss.", "en": "I think a restaurant is practical for the party because nobody has to cook."}, {"id": "writing-12", "group": "Give a reason or advice", "de": "An deiner Stelle würde ich zuerst in Ruhe mit deinem Bruder sprechen.", "en": "If I were you, I would first talk calmly with your brother."}, {"id": "writing-13", "group": "Give a reason or advice", "de": "Vielleicht kann Roberto einem Sportverein beitreten, damit er neue Leute kennenlernt.", "en": "Perhaps Roberto could join a sports club to meet new people."}, {"id": "writing-14", "group": "Give a reason or advice", "de": "Eine Gruppenreise wäre für uns günstiger, weil wir die Kosten teilen könnten.", "en": "A group trip would be cheaper for us because we could share the costs."}, {"id": "writing-15", "group": "Give a reason or advice", "de": "Falls es regnet, könnten wir statt der Schiffsfahrt ein Museum besuchen.", "en": "If it rains, we could visit a museum instead of taking the boat trip."}, {"id": "writing-16", "group": "Add news, ask back, close", "de": "Im Moment lerne ich jeden Abend Deutsch, weil ich die Prüfung bestehen möchte.", "en": "At the moment I study German every evening because I want to pass the test."}, {"id": "writing-17", "group": "Add news, ask back, close", "de": "Seit einem Monat arbeite ich in einem neuen Café und fühle mich dort sehr wohl.", "en": "I have worked at a new café for a month and feel very comfortable there."}, {"id": "writing-18", "group": "Add news, ask back, close", "de": "Wie gefällt dir deine neue Arbeit, und was machst du nach Feierabend?", "en": "How do you like your new job, and what do you do after work?"}, {"id": "writing-19", "group": "Add news, ask back, close", "de": "Kannst du mir sagen, ob ich Bettwäsche für den Besuch mitbringen soll?", "en": "Can you tell me whether I should bring bed linen for the visit?"}, {"id": "writing-20", "group": "Add news, ask back, close", "de": "Bitte schreib mir bald zurück, damit wir gemeinsam planen können.", "en": "Please write back soon so that we can plan together."}, {"id": "writing-21", "group": "Reply politely with Sie", "de": "Ich danke Ihnen für Ihre Nachricht und Ihre Fragen zum Deutschlernen.", "en": "Thank you for your message and your questions about learning German."}, {"id": "writing-22", "group": "Reply politely with Sie", "de": "Ich möchte meine Deutschkenntnisse verbessern, weil ich die Sprache für meinen Beruf brauche.", "en": "I want to improve my German because I need the language for my job."}, {"id": "writing-23", "group": "Reply politely with Sie", "de": "Könnten Sie mir bitte einen Kurs empfehlen, der am Abend stattfindet?", "en": "Could you recommend an evening course to me?"}, {"id": "writing-24", "group": "Reply politely with Sie", "de": "Nächstes Jahr möchte ich die B1-Prüfung bestehen und mich für eine Ausbildung bewerben.", "en": "Next year I want to pass the B1 test and apply for vocational training."}, {"id": "writing-25", "group": "Reply politely with Sie", "de": "Ich freue mich auf Ihre Antwort und danke Ihnen im Voraus.", "en": "I look forward to your reply and thank you in advance."}], "speaking": [{"id": "speaking-1", "group": "Introduce yourself and ask", "de": "Ich heiße Alex und wohne seit zwei Jahren in Berlin.", "en": "My name is Alex, and I have lived in Berlin for two years."}, {"id": "speaking-2", "group": "Introduce yourself and ask", "de": "Ich lerne Deutsch, weil ich später hier arbeiten möchte.", "en": "I am learning German because I want to work here later."}, {"id": "speaking-3", "group": "Introduce yourself and ask", "de": "In meiner Freizeit treffe ich Freunde und gehe gern schwimmen.", "en": "In my free time I meet friends and enjoy swimming."}, {"id": "speaking-4", "group": "Introduce yourself and ask", "de": "Welche Sprachen sprechen Sie, und seit wann lernen Sie Deutsch?", "en": "Which languages do you speak, and how long have you studied German?"}, {"id": "speaking-5", "group": "Introduce yourself and ask", "de": "Was machen Sie am Wochenende am liebsten?", "en": "What do you most like doing at the weekend?"}, {"id": "speaking-6", "group": "Report a view and add your own", "de": "In meinem Text findet Sabine Gruppenreisen gut, weil sie dabei neue Leute kennenlernen kann.", "en": "In my text Sabine likes group trips because she can meet new people."}, {"id": "speaking-7", "group": "Report a view and add your own", "de": "Jens dagegen reist lieber allein, weil er seinen Tag frei planen möchte.", "en": "Jens, on the other hand, prefers travelling alone because he wants to plan his day freely."}, {"id": "speaking-8", "group": "Report a view and add your own", "de": "Meiner Meinung nach sind Gruppenreisen praktisch, wenn man eine neue Stadt besucht.", "en": "In my opinion, group trips are practical when you visit a new city."}, {"id": "speaking-9", "group": "Report a view and add your own", "de": "Ich bin letztes Jahr mit Freunden verreist und habe gute Erfahrungen gemacht.", "en": "I travelled with friends last year and had a good experience."}, {"id": "speaking-10", "group": "Report a view and add your own", "de": "Reisen Sie lieber allein oder mit anderen?", "en": "Do you prefer travelling alone or with other people?"}, {"id": "speaking-11", "group": "React, compare, clarify", "de": "Das ist ein guter Punkt, aber für mich sind die Kosten besonders wichtig.", "en": "That's a good point, but the costs are especially important to me."}, {"id": "speaking-12", "group": "React, compare, clarify", "de": "Ich verstehe Ihre Meinung, würde aber lieber in einer kleinen Stadt wohnen.", "en": "I understand your view, but I would prefer to live in a small town."}, {"id": "speaking-13", "group": "React, compare, clarify", "de": "Bei mir ist es anders, weil ich noch mit meiner Familie zusammenlebe.", "en": "It's different for me because I still live with my family."}, {"id": "speaking-14", "group": "React, compare, clarify", "de": "Entschuldigung, könnten Sie die Frage bitte wiederholen?", "en": "Sorry, could you please repeat the question?"}, {"id": "speaking-15", "group": "React, compare, clarify", "de": "Wenn ich Sie richtig verstanden habe, möchten Sie mehr Zeit für Sport haben.", "en": "If I understood you correctly, you would like more time for sport."}, {"id": "speaking-16", "group": "Suggest and negotiate a plan", "de": "Ich schlage vor, dass wir die Feier am Freitag nach der Arbeit machen.", "en": "I suggest we hold the party on Friday after work."}, {"id": "speaking-17", "group": "Suggest and negotiate a plan", "de": "Was halten Sie davon, wenn wir mit dem Zug fahren?", "en": "What do you think about travelling by train?"}, {"id": "speaking-18", "group": "Suggest and negotiate a plan", "de": "Wir könnten die Getränke selbst kaufen, damit die Feier nicht zu teuer wird.", "en": "We could buy the drinks ourselves so the party isn't too expensive."}, {"id": "speaking-19", "group": "Suggest and negotiate a plan", "de": "Am Samstag könnten wir draußen spielen, und bei Regen bleiben wir zu Hause.", "en": "On Saturday we could play outside, and if it rains we can stay at home."}, {"id": "speaking-20", "group": "Suggest and negotiate a plan", "de": "Könnten wir uns statt am Freitag am Samstagvormittag treffen?", "en": "Could we meet on Saturday morning instead of Friday?"}, {"id": "speaking-21", "group": "Agree on costs and responsibilities", "de": "Wie viel Geld kann jede Person für das Geschenk geben?", "en": "How much money can each person contribute to the gift?"}, {"id": "speaking-22", "group": "Agree on costs and responsibilities", "de": "Ich kann den Raum reservieren, wenn Sie sich um das Essen kümmern.", "en": "I can reserve the room if you take care of the food."}, {"id": "speaking-23", "group": "Agree on costs and responsibilities", "de": "Wer übernimmt die Fahrtkarten, und wer fragt nach der Unterkunft?", "en": "Who will handle the tickets, and who will ask about accommodation?"}, {"id": "speaking-24", "group": "Agree on costs and responsibilities", "de": "Dann halten wir fest, dass wir uns um zehn Uhr am Bahnhof treffen.", "en": "So we've agreed to meet at the station at ten o'clock."}, {"id": "speaking-25", "group": "Agree on costs and responsibilities", "de": "Einverstanden, dann schreibe ich heute noch allen eine Nachricht.", "en": "Agreed, then I will message everyone today."}]}</script>
+        <div class="vocab-shell panel">
+          <div class="vocab-toolbar">
+            <div class="segmented" role="group" aria-label="Sentence deck">
+              <button type="button" class="active" data-response-part="writing" aria-pressed="true">Writing <span>25</span></button>
+              <button type="button" data-response-part="speaking" aria-pressed="false">Speaking <span>25</span></button>
+            </div>
+            <label class="check-label"><input id="response-review-only" type="checkbox"> Needs review only</label>
+          </div>
+          <div id="response-flashcard" class="flashcard sentence-card" aria-live="polite"></div>
+          <p id="response-empty" class="empty-state" hidden>All sentences in this deck are marked known. Uncheck “Needs review only” to see them again.</p>
+        </div>
+        <details class="panel response-panel response-examples">
+          <summary><span class="response-summary-copy"><strong>Full answer examples</strong></span><span class="response-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="response-content">
+            <div class="response-models"><h3>Email</h3>
+            <details class="response-model">
+              <summary><span class="response-model-source">Test 01 · Petra</span><strong>Reply to an invitation</strong><span class="response-chevron" aria-hidden="true">⌄</span></summary>
+              <div class="response-model-body">
+                <p class="response-model-context">Petra invites you to the Black Forest.</p>
+                <ul class="response-coverage" aria-label="Points covered"><li>Why you want to visit</li><li>How you will travel</li><li>What you can do together</li><li>Who comes with you</li></ul>
+                <div class="response-letter" lang="de">
+                  <p>Liebe Petra,</p>
+                  <p>vielen Dank für deine Einladung! Ich würde sehr gern nach Deutschland kommen, weil ich dich wiedersehen und den Schwarzwald kennenlernen möchte. Ich kann mit dem Zug bis Freiburg fahren. Kannst du mich dort vielleicht abholen?</p>
+                  <p>Meine Schwester möchte auch mitkommen, denn sie hat in den Ferien Zeit. Wir könnten zusammen wandern, einen See besuchen und abends im Garten grillen. Wenn das Wetter schlecht ist, können wir Spiele spielen oder einen Ausflug in eine Stadt machen. Außerdem möchte ich endlich einmal deine Familie kennenlernen. Sag mir bitte, an welchem Tag wir anreisen sollen und wie lange wir bleiben können. Ich freue mich schon sehr auf die gemeinsame Zeit.</p>
+                  <p>Liebe Grüße<br>Alex</p>
+                </div>
+                <a class="response-try" href="index.html?phase=simulation&amp;format=petra&amp;stage=writing">Try this test task →</a>
+              </div>
+            </details>
+            <details class="response-model">
+              <summary><span class="response-model-source">Test 05 · Nicol</span><strong>Give advice to a friend</strong><span class="response-chevron" aria-hidden="true">⌄</span></summary>
+              <div class="response-model-body">
+                <p class="response-model-context">Nicole wants to spend more time with her brother.</p>
+                <ul class="response-coverage" aria-label="Points covered"><li>Your own experience</li><li>Advice for Nicole</li><li>Your view of her brother</li><li>What you enjoy doing with others</li></ul>
+                <div class="response-letter" lang="de">
+                  <p>Liebe Nicole,</p>
+                  <p>danke für deine Nachricht. Ich kann gut verstehen, dass dich das viele Fernsehen stört. Mein Bruder war früher ähnlich: Nach der Arbeit wollte er oft nur Fußball sehen. Wir haben ruhig darüber gesprochen und danach öfter etwas zusammen gemacht.</p>
+                  <p>An deiner Stelle würde ich deinen Bruder nicht vor dem Fernseher kritisieren. Frag ihn lieber, ob ihr am Nachmittag schwimmen gehen oder gemeinsam kochen könnt. Ich finde, er darf sich natürlich erholen, aber er sollte auch Zeit mit dir verbringen. Ich gehe mit Freunden gern spazieren oder ins Kino. Was macht ihr beide am liebsten? Schreib mir bald, ob mein Tipp geholfen hat.</p>
+                  <p>Liebe Grüße<br>Alex</p>
+                </div>
+                <a class="response-try" href="index.html?phase=simulation&amp;format=nicol&amp;stage=writing">Try this test task →</a>
+              </div>
+            </details>
+            <details class="response-model">
+              <summary><span class="response-model-source">Test 26 · Irmgard</span><strong>Answer a polite email</strong><span class="response-chevron" aria-hidden="true">⌄</span></summary>
+              <div class="response-model-body">
+                <p class="response-model-context">Irmgard asks how you want to keep learning German.</p>
+                <ul class="response-coverage" aria-label="Points covered"><li>Where you learn</li><li>Plans for next year</li><li>Why you need German</li><li>How you prefer to learn</li></ul>
+                <div class="response-letter" lang="de">
+                  <p>Sehr geehrte Frau Gärtner,</p>
+                  <p>vielen Dank für Ihre E-Mail und Ihre Fragen. Ich möchte weiter Deutsch lernen, weil ich die Sprache später bei der Arbeit brauche. Im Moment besuche ich zweimal pro Woche einen Kurs in meiner Stadt. Zu Hause lese ich kurze Texte und spreche mit Freunden auf Deutsch.</p>
+                  <p>Nächstes Jahr möchte ich die B1-Prüfung bestehen und mich für eine Ausbildung bewerben. Ich lerne gern am Computer, aber ich brauche auch Gespräche, damit ich sicherer sprechen kann. Können Sie mir bitte ein Programm empfehlen, mit dem ich jeden Tag etwa eine Stunde üben kann? Ich freue mich auf Ihre Antwort.</p>
+                  <p>Mit freundlichen Grüßen<br>Alex</p>
+                </div>
+                <a class="response-try" href="index.html?phase=simulation&amp;format=irmgard&amp;stage=writing">Try this test task →</a>
+              </div>
+            </details>
+            <details class="response-model">
+              <summary><span class="response-model-source">Test 28 · Mara</span><strong>Write a short concert invitation</strong><span class="response-chevron" aria-hidden="true">⌄</span></summary>
+              <div class="response-model-body">
+                <p class="response-model-context">Invite a friend to a concert in a short message.</p>
+                <ul class="response-coverage" aria-label="Points covered"><li>Which concert</li><li>Why you suggest it</li></ul>
+                <div class="response-letter" lang="de">
+                  <p>Liebe Mia,</p>
+                  <p>am Samstag spielt eine Rockband im Kulturzentrum. Ich würde gern mit dir hingehen, weil wir beide diese Musik mögen und schon lange nichts mehr zusammen unternommen haben. Das Konzert beginnt um 20 Uhr. Nach dem Konzert könnten wir noch etwas trinken gehen und in Ruhe über die Musik sprechen. Hast du Lust? Wenn du mitkommen möchtest, kaufe ich morgen zwei Karten.</p>
+                  <p>Liebe Grüße<br>Alex</p>
+                </div>
+                <a class="response-try" href="index.html?phase=simulation&amp;format=mara&amp;stage=writing">Try this test task →</a>
+              </div>
+            </details>
+            </div>
+            <div class="response-models"><h3>Speaking</h3>
+            <details class="response-model">
+              <summary><span class="response-model-source">Test 20 · Marianne</span><strong>Get to know your partner</strong><span class="response-chevron" aria-hidden="true">⌄</span></summary>
+              <div class="response-model-body">
+                <p class="response-model-context">Part 1: name, home, work, languages and free time.</p>
+                <div class="response-speech" lang="de">
+                  <p>Ich heiße Alex und komme aus Jordanien. Seit zwei Jahren wohne ich in Berlin mit meiner Schwester. Ich arbeite in einem Hotel und lerne seit einem Jahr Deutsch in einem Abendkurs, weil ich mit unseren Gästen besser sprechen möchte. Außer Arabisch und Deutsch spreche ich auch ein wenig Englisch. In meiner Freizeit gehe ich gern schwimmen und treffe Freunde. Am Wochenende koche ich oft mit meiner Familie. Und wo wohnen Sie?</p>
+                </div>
+                <a class="response-try" href="index.html?phase=simulation&amp;format=marianne&amp;stage=speaking">Try this test task →</a>
+              </div>
+            </details>
+            <details class="response-model">
+              <summary><span class="response-model-source">Test 20 · Marianne</span><strong>Discuss different views on group travel</strong><span class="response-chevron" aria-hidden="true">⌄</span></summary>
+              <div class="response-model-body">
+                <p class="response-model-context">Part 2: report both views, give your opinion and ask about experience.</p>
+                <div class="response-dialogue" lang="de">
+                  <div class="response-turn"><span aria-label="Speaker A">A</span><p>In meinem Text sagt Sabine, dass sie gern in einer Gruppe reist. Sie findet es gut, dabei neue Leute kennenzulernen und einen Reiseführer zu haben.</p></div>
+                  <div class="response-turn"><span aria-label="Speaker B">B</span><p>In meinem Text meint Jens, dass Gruppenreisen zu wenig Freiheit lassen. Er reist lieber allein und entscheidet spontan, was er machen möchte.</p></div>
+                  <div class="response-turn"><span aria-label="Speaker A">A</span><p>Ich kann beide Meinungen verstehen. Ich war letztes Jahr mit einer Gruppe in München und fand die Organisation angenehm.</p></div>
+                  <div class="response-turn"><span aria-label="Speaker B">B</span><p>Ich reise lieber allein, weil ich morgens gern ausschlafe. Wie ist das bei Ihnen?</p></div>
+                  <div class="response-turn"><span aria-label="Speaker A">A</span><p>Für eine kurze Reise würde ich eine Gruppe wählen; bei einem längeren Urlaub möchte ich mehr Freiheit. Was war bei Ihrer letzten Reise besonders wichtig?</p></div>
+                  <div class="response-turn"><span aria-label="Speaker B">B</span><p>Mir war wichtig, selbst zu entscheiden, wann ich Sehenswürdigkeiten besuche.</p></div>
+                </div>
+                <a class="response-try" href="index.html?phase=simulation&amp;format=marianne&amp;stage=speaking">Try this test task →</a>
+              </div>
+            </details>
+            <details class="response-model">
+              <summary><span class="response-model-source">Test 25 · Barbara</span><strong>Plan a colleague&#x27;s birthday together</strong><span class="response-chevron" aria-hidden="true">⌄</span></summary>
+              <div class="response-model-body">
+                <p class="response-model-context">Part 3: gift, budget, food, drinks and who does what.</p>
+                <div class="response-dialogue" lang="de">
+                  <div class="response-turn"><span aria-label="Speaker A">A</span><p>Wir sollen eine Feier für unseren Kollegen planen. Was halten Sie davon, wenn wir am Freitag nach der Arbeit feiern?</p></div>
+                  <div class="response-turn"><span aria-label="Speaker B">B</span><p>Freitag passt mir gut. Wir könnten den Besprechungsraum benutzen, weil dort genug Platz ist.</p></div>
+                  <div class="response-turn"><span aria-label="Speaker A">A</span><p>Das ist eine gute Idee. Welches Geschenk sollen wir kaufen?</p></div>
+                  <div class="response-turn"><span aria-label="Speaker B">B</span><p>Er kocht gern. Deshalb schlage ich einen Gutschein für einen Kochkurs vor.</p></div>
+                  <div class="response-turn"><span aria-label="Speaker A">A</span><p>Das gefällt mir. Wie viel darf das Geschenk kosten?</p></div>
+                  <div class="response-turn"><span aria-label="Speaker B">B</span><p>Wenn alle fünf Euro geben, haben wir genug Geld für den Gutschein.</p></div>
+                  <div class="response-turn"><span aria-label="Speaker A">A</span><p>Ich kann das Essen bestellen. Können Sie die Getränke kaufen?</p></div>
+                  <div class="response-turn"><span aria-label="Speaker B">B</span><p>Ja, das übernehme ich. Und wer kümmert sich um die Musik?</p></div>
+                  <div class="response-turn"><span aria-label="Speaker A">A</span><p>Ich bringe eine kleine Musikbox mit. Dann halten wir fest: Am Freitag feiern wir im Besprechungsraum. Ich organisiere Essen und Musik, und Sie kaufen Getränke und den Gutschein.</p></div>
+                  <div class="response-turn"><span aria-label="Speaker B">B</span><p>Einverstanden. Ich schreibe den Kollegen heute noch eine Nachricht.</p></div>
+                </div>
+                <a class="response-try" href="index.html?phase=simulation&amp;format=barbara&amp;stage=speaking">Try this test task →</a>
+              </div>
+            </details>
+            </div>
+          </div>
+        </details>
+        <!-- response-bank:end -->
+      </div>
+
+    </section>
+
+    <section id="simulation" class="phase-view" hidden>
+      <div class="wrap section-space">
+        <h1 class="practice-sr-only">Practice</h1>
+        <div class="simulation-layout">
+          <div class="simulation-main">
+            <div class="panel timer-panel practice-toolbar" role="region" aria-label="Test controls">
+              <h2 id="stage-title" class="practice-sr-only">Reading 1</h2>
+              <div class="practice-pickers">
+                <select id="paper-select" aria-label="Choose a test"></select>
+                <select id="stage-select" aria-label="Choose a section"></select>
+              </div>
+              <div id="timer-display" class="timer-display" role="timer" aria-live="off">90:00</div>
+              <div class="timer-actions">
+                <button type="button" id="timer-start" class="button button-primary">Start</button>
+                <button type="button" id="timer-pause" class="button button-secondary" hidden>Pause</button>
+              </div>
+              <p id="timer-status" class="practice-sr-only" aria-live="polite"></p>
+              <details id="practice-more" class="practice-more">
+                <summary>More</summary>
+                <div class="practice-menu" role="group" aria-label="More test actions">
+                  <button type="button" id="score-button" class="button button-quiet">Check my answers</button>
+                  <button type="button" id="stage-next" class="button button-quiet">Next part →</button>
+                  <button type="button" id="image-zoom" class="button button-quiet" aria-pressed="false" hidden>Enlarge text</button>
+                  <button type="button" id="focus-toggle" class="button button-quiet" aria-pressed="false">Focus</button>
+                  <button type="button" id="timer-reset" class="button button-quiet">Reset timer</button>
+                  <button type="button" id="reset-paper" class="button button-quiet">Clear this test</button>
+                </div>
+              </details>
+            </div>
+            <div class="panel task-panel">
+              <p id="stage-instructions"></p>
+              <div id="task-content" class="task-content"></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel result-panel" id="results-panel" hidden>
+          <div id="score-result" aria-live="polite"></div>
+          <details class="scoring-help"><summary>How to review writing and speaking</summary><p>For writing, check all requested points, a fitting greeting and closing, clear links between sentences, and correct verb position. For speaking, check that you ask questions, react to your partner, give reasons and reach a shared plan. Any scores you enter are practice estimates; trained examiners decide the official result.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <noscript><p class="noscript">Enable JavaScript for vocabulary cards, the built-in test, timers and scoring.</p></noscript>
+</body>
+</html>

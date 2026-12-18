@@ -1,0 +1,438 @@
+# Each line is German | English | one original B1 example.
+# Order is study priority. The first 30 words and first 10 verbs form day 1.
+
+[words:Connectors and logic]
+weil|because|Ich bleibe zu Hause, weil ich krank bin.
+denn|because|Ich gehe früher, denn ich habe einen Termin.
+deshalb|therefore|Der Zug hat Verspätung; deshalb komme ich später.
+deswegen|for that reason|Es regnet; deswegen nehmen wir den Bus.
+obwohl|although|Obwohl sie wenig Zeit hat, lernt sie jeden Tag.
+trotzdem|nevertheless|Er ist müde; trotzdem geht er zum Kurs.
+während|while|Während ich koche, hört mein Bruder Musik.
+bevor|before|Bitte ruf mich an, bevor du losfährst.
+nachdem|after|Nachdem ich den Brief gelesen habe, antworte ich.
+wenn|if; when|Wenn du Zeit hast, treffen wir uns morgen.
+falls|in case|Falls der Kurs ausfällt, schreibe ich dir.
+damit|so that|Ich lerne Wörter, damit ich die Texte besser verstehe.
+dass|that|Ich glaube, dass diese Antwort richtig ist.
+ob|whether|Ich weiß nicht, ob das Geschäft heute geöffnet ist.
+außerdem|besides; also|Das Hotel ist günstig; außerdem liegt es zentral.
+allerdings|however|Die Wohnung gefällt mir; allerdings ist sie teuer.
+jedoch|however|Der Bus ist schnell; der Zug ist jedoch bequemer.
+sondern|but rather|Wir fahren nicht am Freitag, sondern am Samstag.
+entweder|either|Wir können entweder kochen oder Essen bestellen.
+weder|neither|Ich habe weder Zeit noch Geld.
+sowohl|both|Sowohl Anna als auch Paul kommen zur Feier.
+sonst|otherwise|Nimm einen Schirm mit, sonst wirst du nass.
+oder|or|Wir können am Freitag oder am Samstag fahren.
+also|so; therefore|Der Laden ist geschlossen, also komme ich morgen wieder.
+zuerst|first|Zuerst lese ich die Fragen, dann den Text.
+danach|afterward|Ich gehe zum Arzt; danach fahre ich zur Arbeit.
+stattdessen|instead|Das Kino ist voll; stattdessen gehen wir spazieren.
+aber|but|Ich möchte kommen, aber ich muss arbeiten.
+als|than; when in the past|Als ich klein war, wohnte ich in Berlin.
+auch|also; too|Meine Schwester lernt auch Deutsch.
+
+[words:Answer-changing clues]
+nicht|not|Der Zug fährt heute nicht über den Bahnhof.
+kein|no; not any|Für diesen Kurs gibt es keinen freien Platz mehr.
+niemand|nobody|Niemand hat die Nachricht gelesen.
+nichts|nothing|Im Preis ist nichts zu essen enthalten.
+jemand|someone|Kann mir jemand bei der Anmeldung helfen?
+etwas|something; a little|Ich möchte dich etwas fragen.
+alle|all; everyone|Alle Teilnehmer bekommen eine Bestätigung.
+jeder|each; every|Jeder Gast bezahlt seinen Eintritt selbst.
+beide|both|Beide Busse halten am Bahnhof.
+jeweils|each; in each case|Die beiden Kurse dauern jeweils zwei Stunden.
+insgesamt|in total|Insgesamt nehmen zwanzig Personen teil.
+ausschließlich|exclusively; only|Der Rabatt gilt ausschließlich für Kinder.
+sogar|even|Sogar am Sonntag ist das Museum geöffnet.
+selbst|oneself; personally|Ich habe die Aufgabe selbst gelöst.
+genau|exactly|Der Kurs beginnt genau um neun Uhr.
+weniger|less; fewer|Mit dieser Karte zahlen Sie weniger.
+mehr|more|Für den Workshop gibt es keine Plätze mehr.
+anders|different; differently|Der Treffpunkt ist heute anders als geplant.
+unterschiedlich|different; varying|Die Öffnungszeiten sind am Wochenende unterschiedlich.
+zusätzlich|additional; in addition|Zusätzlich zum Preis zahlen Sie eine Gebühr.
+
+[words:Time and amount]
+heute|today|Heute habe ich einen Termin beim Arzt.
+morgen|tomorrow|Morgen beginnt der neue Kurs.
+gestern|yesterday|Gestern habe ich deine Nachricht gelesen.
+jetzt|now|Jetzt kann ich dir endlich antworten.
+bald|soon|Wir sehen uns hoffentlich bald wieder.
+später|later|Ich rufe dich später noch einmal an.
+früher|earlier; formerly|Früher bin ich mit dem Fahrrad gefahren.
+inzwischen|meanwhile; by now|Inzwischen habe ich eine neue Wohnung gefunden.
+zurzeit|at present|Zurzeit arbeite ich in einem Hotel.
+sofort|immediately|Bitte melden Sie sich sofort am Empfang.
+bereits|already|Die Anmeldung ist bereits geschlossen.
+noch|still; yet|Der Zug ist noch nicht angekommen.
+erst|only; not until|Der Kurs beginnt erst um zehn Uhr.
+schon|already|Ich habe die Aufgabe schon gelöst.
+immer|always|Sie kommt immer pünktlich.
+oft|often|Wir treffen uns oft nach dem Unterricht.
+selten|rarely|Ich fahre selten mit dem Auto.
+manchmal|sometimes|Manchmal arbeite ich am Wochenende.
+nie|never|Er hat noch nie in Deutschland gelebt.
+pünktlich|on time|Bitte seien Sie morgen pünktlich.
+ungefähr|approximately|Die Fahrt dauert ungefähr zwei Stunden.
+mindestens|at least|Sie brauchen mindestens 60 Prozent.
+mehrere|several|Für die Stelle haben sich mehrere Personen beworben.
+einige|some|Ich habe noch einige Fragen zum Kurs.
+kaum|hardly|Die Anzeige ist so klein, dass ich sie kaum lesen kann.
+fast|almost|Ich habe fast alle Aufgaben geschafft.
+höchstens|at most|Die Reparatur dauert höchstens eine Woche.
+nur|only|Das Angebot gilt nur bis Freitag.
+wieder|again|Wir können uns nächste Woche wieder treffen.
+meistens|mostly; usually|Meistens fahre ich mit der Bahn zur Arbeit.
+
+[words:Time limits and frequency]
+spätestens|at the latest|Melden Sie sich spätestens am Freitag an.
+frühestens|at the earliest|Das Zimmer ist frühestens ab Montag frei.
+vorher|beforehand|Rufen Sie bitte vorher in der Praxis an.
+dann|then|Lies zuerst die Anzeige; dann entscheide, ob sie passt.
+bisher|so far; until now|Bisher habe ich noch keine Antwort bekommen.
+seitdem|since then|Seitdem fahre ich jeden Tag mit dem Bus.
+sobald|as soon as|Ich rufe dich an, sobald ich zu Hause bin.
+solange|as long as|Solange das Geschäft geöffnet ist, können wir einkaufen.
+innerhalb|within|Bitte antworten Sie innerhalb einer Woche.
+außerhalb|outside|Außerhalb der Öffnungszeiten ist die Praxis geschlossen.
+täglich|daily|Der Bus fährt täglich um acht Uhr.
+wöchentlich|weekly|Der Kurs findet wöchentlich statt.
+monatlich|monthly|Die Gebühr beträgt monatlich zwanzig Euro.
+werktags|on working days|Die Bibliothek ist werktags ab neun Uhr geöffnet.
+Wochenende|weekend|Am Wochenende besuchen wir Freunde.
+Feiertag|public holiday|Am Feiertag fahren weniger Busse.
+vormittags|in the mornings|Die Praxis ist vormittags geöffnet.
+nachmittags|in the afternoons|Nachmittags habe ich Zeit für einen Termin.
+abends|in the evenings|Abends lerne ich eine Stunde Deutsch.
+rechtzeitig|in good time|Kommen Sie bitte rechtzeitig zum Bahnhof.
+
+[words:Grammar and reference]
+für|for|Ich suche ein Geschenk für meine Mutter.
+mit|with|Ich fahre mit dem Zug nach Hamburg.
+ohne|without|Ohne Fahrkarte darf man nicht einsteigen.
+wegen|because of|Wegen des Wetters fällt der Ausflug aus.
+trotz|despite|Trotz des Regens gehen wir spazieren.
+seit|since; for|Seit zwei Jahren lerne ich Deutsch.
+ab|from; starting|Ab Montag ist die Praxis wieder geöffnet.
+bis|until|Die Anmeldung ist bis Freitag möglich.
+gegen|around; against|Wir treffen uns gegen sechs Uhr.
+durch|through|Der Bus fährt durch die Innenstadt.
+bei|at; with|Ich arbeite bei einer kleinen Firma.
+nach|after; to|Nach dem Kurs gehe ich nach Hause.
+vor|before; in front of|Vor der Prüfung bin ich immer nervös.
+über|about; over|Wir sprechen über den Urlaub.
+zu|to; at|Ich gehe morgen zum Arzt.
+aus|from; out of|Meine Kollegin kommt aus Spanien.
+von|from; of|Ich habe eine Nachricht von Maria bekommen.
+an|at; on|Am Samstag besuchen wir unsere Freunde.
+in|in; into|Ich wohne in einer kleinen Wohnung.
+auf|on; to|Die Information steht auf der Webseite.
+um|at; around|Der Zug fährt um 8 Uhr ab.
+dazu|about that; in addition|Ich habe dazu noch eine Frage.
+dafür|for it; in favor|Ich habe am Freitag Zeit dafür.
+darauf|on it; for that|Ich freue mich darauf, dich zu sehen.
+darüber|about it|Wir haben gestern darüber gesprochen.
+
+[words:Test instructions and writing]
+Text|text; passage|Lesen Sie zuerst den Text und dann die Fragen.
+Wort|word|Welches Wort passt in die Lücke?
+wie|how; as|Wie lange dauert die Fahrt?
+Lücke|gap; blank|Welches Wort passt in die Lücke?
+Reihenfolge|order; sequence|Bringen Sie die Sätze in die richtige Reihenfolge.
+Einleitung|introduction|Meine E-Mail beginnt mit einer kurzen Einleitung.
+Schluss|ending; conclusion|Am Schluss bedanke ich mich für die Einladung.
+Anrede|salutation|Nach der Anrede beginnt der eigentliche Brief.
+Betreff|subject line|Schreiben Sie einen passenden Betreff für die E-Mail.
+Leitpunkt|prompt point|Beantworten Sie jeden Leitpunkt in Ihrer E-Mail.
+Antwortbogen|answer sheet|Tragen Sie die Lösung auf dem Antwortbogen ein.
+Inhalt|content|Der Inhalt der Anzeige passt zu unserer Situation.
+Beispiel|example|Nennen Sie ein Beispiel aus Ihrem Alltag.
+welche|which|Welche Anzeige passt zu dieser Situation?
+Unterschied|difference|Achten Sie auf den Unterschied zwischen den beiden Angeboten.
+Gespräch|conversation|Im Gespräch frage ich meinen Partner nach seiner Meinung.
+Ausdruck|expression; written or oral production|Beim mündlichen Ausdruck sprechen Sie mit einem Partner.
+Thema|topic|Das Thema des Gesprächs ist Reisen.
+mündlich|oral; spoken|Die mündliche Prüfung dauert ungefähr fünfzehn Minuten.
+schriftlich|written|In der schriftlichen Aufgabe antworte ich auf eine E-Mail.
+
+[words:Test and notices]
+Überschrift|headline; title|Welche Überschrift passt zu diesem Text?
+Anzeige|advertisement|Diese Anzeige bietet einen günstigen Sprachkurs an.
+Aussage|statement|Ist die Aussage richtig oder falsch?
+Lösung|answer; solution|Tragen Sie Ihre Lösung auf dem Antwortbogen ein.
+Antwort|reply; answer|Ich warte noch auf deine Antwort.
+Aufgabe|task|Lesen Sie zuerst die Aufgabe genau.
+Auswahl|choice; selection|Sie haben drei Antworten zur Auswahl.
+Frage|question|Die Frage bezieht sich auf den zweiten Absatz.
+Hinweis|notice; tip|Beachten Sie den Hinweis am Ende der Anzeige.
+Information|information|Weitere Informationen finden Sie im Internet.
+Nachricht|message; news|Ich habe gestern deine Nachricht bekommen.
+Brief|letter|Im Brief antworte ich auf alle vier Fragen.
+Angebot|offer|Das Angebot gilt nur diese Woche.
+Bedingung|condition|Eine Bedingung ist ein gültiger Ausweis.
+Voraussetzung|requirement|Erfahrung ist keine Voraussetzung für den Kurs.
+Ausnahme|exception|Der Eintritt ist frei, mit Ausnahme des Konzerts.
+Anmeldung|registration|Die Anmeldung ist bis Montag möglich.
+Bewerbung|application|Ich habe meine Bewerbung gestern abgeschickt.
+Bestätigung|confirmation|Nach der Buchung erhalten Sie eine Bestätigung.
+Absage|cancellation; rejection|Wegen Krankheit habe ich eine Absage bekommen.
+kostenlos|free of charge|Kinder unter sechs Jahren fahren kostenlos.
+günstig|inexpensive|Wir suchen eine günstige Unterkunft.
+richtig|correct|Welche Antwort ist richtig?
+falsch|incorrect|Diese Aussage ist falsch.
+passend|suitable; matching|Finden Sie die passende Anzeige.
+
+[words:Offers and conditions]
+Gebühr|fee|Für die Anmeldung bezahlen Sie eine Gebühr.
+Ermäßigung|discount; reduced price|Schüler erhalten eine Ermäßigung auf den Eintritt.
+Rabatt|discount|Mit dieser Karte bekommen Sie zehn Prozent Rabatt.
+inklusive|including|Der Preis ist inklusive Frühstück.
+ausgenommen|except; excluded|Das Angebot gilt täglich, Feiertage ausgenommen.
+frei|free; available|Für den Kurs sind noch zwei Plätze frei.
+verfügbar|available|Das Zimmer ist ab Montag verfügbar.
+ausgebucht|fully booked|Das Hotel ist am Wochenende ausgebucht.
+Rückgabe|return of goods|Eine Rückgabe ist innerhalb von vierzehn Tagen möglich.
+statt|instead of|Statt des Zuges nehmen wir den Bus.
+Lieferung|delivery|Die Lieferung dauert ungefähr drei Tage.
+Abholung|collection; pickup|Die kostenlose Abholung ist am Samstag möglich.
+vielleicht|perhaps|Vielleicht beginnt der Kurs erst nächste Woche.
+zwar|admittedly; with aber|Der Kurs ist zwar günstig, aber die Zeit passt nicht.
+pro|per|Die Fahrkarte kostet zwölf Euro pro Person.
+bar|in cash|Sie können bar oder mit Karte bezahlen.
+doch|however; after all|Ich wollte kommen, doch der Zug fiel aus.
+leider|unfortunately|Leider kann ich am Freitag nicht kommen.
+direkt|directly; nonstop|Der Bus fährt direkt zum Bahnhof, ohne Umsteigen.
+unter|under; below|Kinder unter sechs Jahren fahren kostenlos.
+
+[words:Work, study and people]
+Beruf|profession|Welchen Beruf möchtest du später ausüben?
+Stelle|job position|Sie hat eine neue Stelle in Berlin gefunden.
+Arbeitsplatz|workplace|Mein Arbeitsplatz liegt in der Innenstadt.
+Kollege|colleague|Ein Kollege hilft mir bei der Aufgabe.
+Chef|boss|Mein Chef hat mir einen freien Tag gegeben.
+Ausbildung|vocational training|Nach der Schule beginnt sie eine Ausbildung.
+Erfahrung|experience|Hast du Erfahrung mit Kindern?
+Fähigkeit|ability; skill|Teamarbeit ist eine wichtige Fähigkeit.
+Gehalt|salary|Das Gehalt wird am Monatsende bezahlt.
+Arbeitszeit|working hours|Meine Arbeitszeit beginnt um acht Uhr.
+Vertrag|contract|Bitte lesen Sie den Vertrag vor der Unterschrift.
+Urlaub|holiday; vacation|Im Urlaub besuchen wir meine Familie.
+Kurs|course|Der Deutschkurs findet zweimal pro Woche statt.
+Unterricht|lesson; teaching|Der Unterricht endet heute früher.
+Prüfung|test|Ich bereite mich auf die Prüfung vor.
+Ergebnis|result|Das Ergebnis bekommen wir nächste Woche.
+Note|grade|Sie hat in Deutsch eine gute Note bekommen.
+Fortschritt|progress|Ich mache beim Sprechen gute Fortschritte.
+Schule|school|Mein Sohn geht in die Schule.
+Studium|university studies|Sie beginnt im Oktober ihr Studium.
+Schüler|pupil; student|Die Schüler lesen einen kurzen Text.
+Familie|family|Meine Familie wohnt in Köln.
+Eltern|parents|Meine Eltern besuchen mich am Wochenende.
+Kind|child|Das Kind braucht eine Fahrkarte.
+Freund|friend|Ein Freund hat mich zur Feier eingeladen.
+Nachbar|neighbor|Unser Nachbar nimmt Pakete für uns an.
+Gruppe|group|Wir üben das Gespräch in einer Gruppe.
+Teilnehmer|participant|Jeder Teilnehmer bekommt ein Aufgabenblatt.
+Lehrer|teacher|Der Lehrer erklärt die neue Regel.
+Firma|company|Die Firma sucht neue Mitarbeiter.
+
+[words:Travel and services]
+Reise|trip|Die Reise nach München dauert drei Stunden.
+Fahrt|journey; ride|Für die Fahrt brauche ich eine Fahrkarte.
+Fahrkarte|ticket|Die Fahrkarte kostet zwölf Euro.
+Fahrplan|timetable|Im Fahrplan steht die Abfahrtszeit.
+Abfahrt|departure|Die Abfahrt ist um 14 Uhr.
+Ankunft|arrival|Die Ankunft ist für 17 Uhr geplant.
+Anschluss|connection|In Köln habe ich Anschluss nach Bonn.
+Verspätung|delay|Der Zug hat zehn Minuten Verspätung.
+Verkehr|traffic|Morgens gibt es viel Verkehr.
+Haltestelle|stop|Die nächste Haltestelle ist am Markt.
+Bahnhof|train station|Wir treffen uns vor dem Bahnhof.
+Flughafen|airport|Der Bus fährt direkt zum Flughafen.
+Strecke|route; distance|Auf dieser Strecke fahren keine Züge.
+Richtung|direction|Gehen Sie in Richtung Stadtzentrum.
+Unterkunft|accommodation|Wir suchen eine Unterkunft für zwei Nächte.
+geöffnet|open|Das Museum ist sonntags geöffnet.
+Reservierung|reservation|Ich habe eine Reservierung für zwei Personen.
+Termin|appointment|Ich habe morgen einen Termin beim Arzt.
+Öffnungszeiten|opening hours|Die Öffnungszeiten stehen an der Tür.
+Eintritt|admission|Der Eintritt kostet fünf Euro.
+Preis|price|Der Preis gilt pro Person.
+Kosten|costs|Die Kosten für den Kurs sind hoch.
+Rechnung|bill; invoice|Können Sie mir bitte die Rechnung schicken?
+zwischen|between|Der Kurs findet zwischen neun und elf Uhr statt.
+gültig|valid|Die Fahrkarte ist nur heute gültig.
+Adresse|address|Schick mir bitte deine neue Adresse.
+Weg|way; route|Kannst du mir den Weg zum Bahnhof zeigen?
+weit|far|Die Schule ist zu weit von meiner Wohnung entfernt.
+erreichbar|reachable|Die Praxis ist telefonisch gut erreichbar.
+geschlossen|closed|Die Bibliothek ist am Montag geschlossen.
+
+[words:Recurring everyday subjects]
+Arbeit|work|Nach der Arbeit gehe ich direkt zum Kurs.
+Geld|money|Für die Reise muss ich noch Geld sparen.
+Woche|week|Nächste Woche habe ich mehr Zeit.
+Menschen|people|Viele Menschen fahren täglich mit dem Zug.
+Platz|place; seat|Im Bus ist noch ein Platz frei.
+Veranstaltung|event|Die Veranstaltung beginnt um achtzehn Uhr.
+Mitglied|member|Als Mitglied bezahlen Sie weniger Eintritt.
+Verein|club; association|Der Verein organisiert jeden Monat einen Ausflug.
+Ausflug|excursion; outing|Am Sonntag machen wir einen Ausflug an den See.
+Treffpunkt|meeting point|Der Treffpunkt ist vor dem Haupteingang.
+Aufenthalt|stay|Unser Aufenthalt in Berlin dauert drei Tage.
+Gepäck|luggage|Nehmen Sie Ihr Gepäck beim Umsteigen mit.
+dort|there|Die Anmeldung ist im Büro; dort bekommen Sie auch die Fahrkarte.
+wann|when|Wann beginnt der Kurs?
+warum|why|Warum fällt die Veranstaltung aus?
+Zimmer|room|Ich habe ein Zimmer für zwei Nächte gebucht.
+Nähe|vicinity; nearby area|Ich suche eine Wohnung in der Nähe des Bahnhofs.
+Praktikum|internship|Sie macht ein Praktikum in einer Firma.
+Vollzeit|full time|Die Stelle ist in Vollzeit ausgeschrieben.
+Teilzeit|part time|Er arbeitet in Teilzeit und besucht einen Kurs.
+
+[words:Daily life and expression]
+Wohnung|apartment|Meine neue Wohnung hat einen Balkon.
+Miete|rent|Die Miete ist in diesem Stadtteil hoch.
+wo|where|Wo treffen wir uns vor der Prüfung?
+man|one; people in general|Hier darf man nur mit einer Fahrkarte einsteigen.
+Möbel|furniture|Die Möbel kommen nächste Woche.
+Garten|garden|Im Sommer sitzen wir oft im Garten.
+Lebensmittel|groceries; food|Im Supermarkt kaufe ich Lebensmittel.
+Gesundheit|health|Sport ist gut für die Gesundheit.
+Krankheit|illness|Wegen einer Krankheit kann sie nicht kommen.
+Arzt|doctor|Der Arzt hat heute Nachmittag Sprechstunde.
+Praxis|medical practice|Die Praxis ist am Freitag geschlossen.
+Schmerzen|pain|Ich habe seit gestern starke Schmerzen.
+genug|enough|Für den Ausflug haben wir nicht genug Zeit.
+Hilfe|help|Vielen Dank für deine Hilfe beim Umzug.
+Unterstützung|support|Sie braucht Unterstützung bei der Arbeit.
+Problem|problem|Wir müssen eine Lösung für das Problem finden.
+Vorteil|advantage|Ein Vorteil der Bahn ist der niedrige Preis.
+Nachteil|disadvantage|Ein Nachteil ist die lange Fahrtzeit.
+Meinung|opinion|Meiner Meinung nach ist der Kurs hilfreich.
+Wunsch|wish|Mein Wunsch ist eine Reise nach Berlin.
+Vorschlag|suggestion|Dein Vorschlag gefällt mir gut.
+Plan|plan|Unser Plan ist, am Samstag zu fahren.
+Einladung|invitation|Danke für die Einladung zur Feier.
+Gelegenheit|opportunity|Das ist eine gute Gelegenheit zum Üben.
+Grund|reason|Aus welchem Grund fällt der Kurs aus?
+Ziel|goal; destination|Mein Ziel ist, die Prüfung zu bestehen.
+wichtig|important|Die Uhrzeit ist für diese Frage wichtig.
+möglich|possible|Ist ein Termin am Montag möglich?
+freundlich|friendly|Die Mitarbeiterin war sehr freundlich.
+zufrieden|satisfied|Mit dem neuen Kurs bin ich zufrieden.
+
+[verbs:Core verbs and modals]
+sein|to be|Die Prüfung ist am Samstag.
+haben|to have|Ich habe morgen einen Termin.
+werden|to become; will|Nächstes Jahr werde ich einen Kurs besuchen.
+können|can; to be able to|Ich kann die Anzeige gut verstehen.
+müssen|must; to have to|Wir müssen heute die Anmeldung abschicken.
+wollen|to want|Ich will meine Aussprache verbessern.
+sollen|should; to be supposed to|Wir sollen alle vier Punkte beantworten.
+dürfen|may; to be allowed to|Hier dürfen Kinder kostenlos mitfahren.
+mögen|to like; möchte = would like|Ich möchte einen Termin vereinbaren.
+machen|to do; to make|Wir machen am Sonntag einen Ausflug.
+geben|to give; there is|Es gibt noch freie Plätze im Kurs.
+nehmen|to take|Ich nehme den Bus zur Arbeit.
+kommen|to come|Kannst du am Freitag zur Feier kommen?
+gehen|to go|Nach dem Kurs gehe ich nach Hause.
+bleiben|to stay|Wegen des Regens bleiben wir zu Hause.
+finden|to find; to think|Ich finde deinen Vorschlag gut.
+wissen|to know a fact|Ich weiß nicht, wann der Zug abfährt.
+denken|to think|Ich denke oft an meinen letzten Urlaub.
+brauchen|to need|Für die Reise brauchen wir eine Fahrkarte.
+lassen|to let; to have something done|Ich lasse mein Fahrrad reparieren.
+
+[verbs:Communication]
+sagen|to say|Sag mir bitte, wann du Zeit hast.
+sprechen|to speak|Wir sprechen über unsere Reisepläne.
+fragen|to ask|Ich frage die Lehrerin nach dem Termin.
+antworten|to answer|Bitte antworte mir bis Donnerstag.
+erzählen|to tell a story|Erzähl mir von deinem neuen Job.
+berichten|to report|Sie berichtet über ihre Erfahrungen im Ausland.
+erklären|to explain|Kannst du mir diese Aufgabe erklären?
+beschreiben|to describe|Beschreiben Sie Ihre Wohnung in der E-Mail.
+meinen|to mean; to think|Was meinst du zu diesem Vorschlag?
+glauben|to believe|Ich glaube, dass die Antwort richtig ist.
+hoffen|to hope|Ich hoffe, dass du bald wieder gesund bist.
+wünschen|to wish|Ich wünsche dir viel Erfolg bei der Prüfung.
+empfehlen|to recommend|Ich empfehle dir dieses günstige Hotel.
+vorschlagen|to suggest|Ich schlage vor, dass wir den Zug nehmen.
+anbieten|to offer|Das Hotel bietet kostenloses Frühstück an.
+annehmen|to accept|Ich nehme deine Einladung gern an.
+ablehnen|to decline|Sie lehnt die Stelle wegen der Arbeitszeit ab.
+zeigen|to show|Zeig mir bitte den Weg zum Bahnhof.
+danken|to thank|Ich danke dir für deine Hilfe.
+sich entschuldigen|to apologize|Ich entschuldige mich für die späte Antwort.
+
+[verbs:Learning and choosing]
+hören|to hear; to listen|Hören Sie die Ansage noch einmal.
+lesen|to read|Lesen Sie zuerst die Fragen.
+schreiben|to write|Schreiben Sie eine E-Mail an Ihre Freundin.
+sehen|to see|Ich sehe auf dem Plan zwei Haltestellen.
+verstehen|to understand|Ich verstehe die zweite Frage nicht.
+lernen|to learn; to study|Ich lerne jeden Tag neue Wörter.
+üben|to practice|Wir üben das Gespräch zu zweit.
+sich interessieren|to be interested in|Ich interessiere mich für Musik und Reisen.
+vergleichen|to compare|Vergleichen Sie die Anzeige mit der Situation.
+entscheiden|to decide|Wir müssen uns heute für ein Hotel entscheiden.
+wählen|to choose|Wählen Sie die passende Antwort.
+benutzen|to use|Sie dürfen die Fahrkarte auch am Samstag benutzen.
+markieren|to mark|Markieren Sie die Lösung auf dem Antwortbogen.
+suchen|to look for|Ich suche eine Wohnung in der Nähe meiner Arbeit.
+sich erinnern|to remember|Ich erinnere mich an den ersten Kurstag.
+vergessen|to forget|Vergiss bitte nicht den Termin.
+versuchen|to try|Ich versuche, jeden Tag Deutsch zu sprechen.
+freuen|to be glad; to look forward|Ich freue mich auf deine Antwort.
+verbessern|to improve|Ich möchte mein Deutsch verbessern.
+erfahren|to find out; to experience|Wann erfahren wir das Prüfungsergebnis?
+
+[verbs:Plans and appointments]
+planen|to plan|Wir planen ein Fest für unseren Kurs.
+organisieren|to organize|Ich organisiere die Musik für die Feier.
+vorbereiten|to prepare|Wir bereiten uns auf die Prüfung vor.
+vereinbaren|to arrange|Ich möchte einen Termin vereinbaren.
+verschieben|to postpone|Können wir das Treffen auf Montag verschieben?
+absagen|to cancel|Wegen Krankheit muss ich den Termin absagen.
+stattfinden|to take place|Das Konzert findet am Freitag statt.
+beginnen|to begin|Der Unterricht beginnt um neun Uhr.
+anfangen|to start|Wann fängt der neue Kurs an?
+aufhören|to stop|Um fünf Uhr höre ich mit der Arbeit auf.
+gelten|to be valid; to apply|Das Angebot gilt nur bis Sonntag.
+dauern|to last|Die Fahrt dauert ungefähr zwei Stunden.
+warten|to wait|Ich warte vor dem Bahnhof auf dich.
+anmelden|to register|Ich melde mich für den Sprachkurs an.
+sich bewerben|to apply for|Sie bewirbt sich um eine Stelle im Hotel.
+teilnehmen|to participate|Nächste Woche nehme ich an einem Workshop teil.
+einladen|to invite|Ich lade meine Freunde zum Essen ein.
+treffen|to meet|Wir treffen uns am Samstag im Café.
+besuchen|to visit; to attend|Meine Schwester besucht einen Deutschkurs.
+helfen|to help|Kannst du mir beim Umzug helfen?
+
+[verbs:Daily life and travel]
+arbeiten|to work|Meine Freundin arbeitet in einer Schule.
+wohnen|to live; to reside|Ich wohne seit einem Jahr in Köln.
+leben|to live|Meine Eltern leben auf dem Land.
+fahren|to travel; to drive|Morgen fahre ich mit dem Zug nach Berlin.
+reisen|to travel|Im Sommer reisen wir nach Österreich.
+ankommen|to arrive|Der Zug kommt um 18 Uhr an.
+abfahren|to depart|Wann fährt der nächste Bus ab?
+umsteigen|to change trains or buses|In Hannover müssen wir umsteigen.
+erreichen|to reach|Du erreichst mich heute unter dieser Nummer.
+kaufen|to buy|Ich kaufe die Fahrkarte am Automaten.
+bezahlen|to pay|Kann ich die Rechnung mit Karte bezahlen?
+erhalten|to receive|Nach der Anmeldung erhalten Sie eine Bestätigung.
+mieten|to rent|Wir mieten für den Urlaub ein Auto.
+[verbs:Learning and choosing]
+überlegen|to think over; to consider|Überlegen Sie vor dem Schreiben, welche Punkte wichtig sind.
+lösen|to solve|Ich löse zuerst die Aufgaben mit den kurzen Texten.
+[verbs:Daily life and travel]
+bekommen|to get; to receive|Ich habe eine Antwort auf meine Bewerbung bekommen.
+kosten|to cost|Der Kurs kostet 80 Euro.
+passen|to suit; to fit|Passt dir ein Termin am Freitag?
+gefallen|to please; to like|Die neue Wohnung gefällt mir sehr.
+sich kümmern|to take care of|Ich kümmere mich um die Getränke.

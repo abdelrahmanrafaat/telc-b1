@@ -1,0 +1,231 @@
+{
+  "id": "listening-03",
+  "questionsVerified": true,
+  "keyVerified": true,
+  "parts": [
+    {
+      "number": 1,
+      "startSeconds": 0,
+      "questions": [
+        {
+          "number": 41,
+          "statement": "Der Sprecher kann sich ein Leben ohne Freundschaft nicht vorstellen.",
+          "answer": "r",
+          "en": "The man cannot imagine a life without friendship.",
+          "evidence": {
+            "de": "Freundschaft das ist etwas sehr Wichtiges für mich ohne Freundschaft könnte ich nicht leben"
+          }
+        },
+        {
+          "number": 42,
+          "statement": "Der Sprecher meint, dass er viele wahre Freunde hat.",
+          "answer": "f",
+          "en": "The man thinks he has many true friends.",
+          "evidence": {
+            "de": "wenn man mit Freundschaft meint miteinander ausgehen sich amüsieren dann habe ich eine Menge Freunde aber wenn wir die Freundschaft im engeren Sinne des Wortes meinen dann sage ich nein"
+          }
+        },
+        {
+          "number": 43,
+          "statement": "Die Sprecherin hält Freunde für wichtig, weil man ihnen alles sagen kann.",
+          "answer": "r",
+          "en": "The woman considers friends important because you can tell them everything.",
+          "evidence": {
+            "de": "mit einem Freund spricht man doch über Dinge die man sonst niemandem erzählt mit meiner Freundin spreche ich zum Beispiel über alles"
+          }
+        },
+        {
+          "number": 44,
+          "statement": "Der Sprecher braucht keine Freunde.",
+          "answer": "r",
+          "en": "The man does not need friends.",
+          "evidence": {
+            "de": "deshalb vertraue ich niemandem ich kann auch ohne Freunde leben"
+          }
+        },
+        {
+          "number": 45,
+          "statement": "Die Sprecherin hat ihren Freunden viel gegeben, aber nichts bekommen.",
+          "answer": "f",
+          "en": "The woman has given her friends a lot but received nothing in return.",
+          "evidence": {
+            "de": "ich habe immer gegeben und auch bekommen ohne je etwas zu verlangen"
+          }
+        }
+      ],
+      "endSeconds": 299.92,
+      "audio": "resources/listening/listening-03-teil-1.m4a",
+      "transcript": {
+        "de": "modelltest 3 Hörverstehen Teil 1 sie hören fünf kurze Texte sie hören diese Texte nur einmal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim Hören R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt zuerst die Aufgaben\n\nNummer 41 bis 45 sie haben dazu 30 Sekunden Zeit\n\nhören Sie nun die Interviews gibt es die wahre Freundschaft um diese Frage geht es heute und dazu haben wir Jugendliche befragt hören Sie was die jungen Leute auf diese Frage antworteten\n\nNummer 41 Freundschaft das ist etwas sehr Wichtiges für mich ohne Freundschaft könnte ich nicht leben eine Liebesbeziehung kann zerbrechen aber eine wahre Freundschaft die hält für immer natürlich ist es nicht leicht einen echten Freund zu finden man muss sich schon viel Mühe geben\n\nNummer 42 Freundschaft gibt es nicht oder besser gesagt wenn man mit Freundschaft meint miteinander ausgehen sich amüsieren dann habe ich eine Menge Freunde aber wenn wir die Freundschaft im engeren Sinne des Wortes meinen dann sage ich nein keiner tut etwas umsonst jeder denkt zuerst an seinen eigenen Vorteil\n\nNummer 43 ich finde ich halte die Freundschaft für wichtig um in erster Linie mich selbst und dann die anderen kennenzulernen mit einem Freund spricht man doch über Dinge die man sonst niemandem erzählt mit meiner Freundin spreche ich zum Beispiel über alles ja also über meine Probleme die Schule was ich im Fernsehen gesehen habe das ist sehr wichtig im alltäglichen Leben\n\nNummer 44 Freundschaft Freundschaft ist für viele Leute etwas Wichtiges ich finde aber jeder muss für sich selbst allein zurechtkommen ein Freund oder eine Freundin kann dich auch schnell verletzen oder verraten deshalb vertraue ich niemandem ich kann auch ohne Freunde leben\n\nNummer 45 Freundschaft ist das höchste Gut dass die Menschen gegeben ist ich glaube dass man für die Freundschaft viele Opfer bringen muss aber es lohnt sich Diskussionen übergeben und nehmen interessieren mich nicht ich habe immer gegeben und auch bekommen ohne je etwas zu verlangen vielleicht habe ich eben einfach Glück gehabt",
+        "en": "Model test 3 listening comprehension part 1 you hear five short texts you hear these texts only once you have to solve five tasks for each task you have to determine did I hear that in the text or not if yes mark R as correct when listening if no mark F as incorrect now read the tasks first\n\nNumbers 41 to 45 you have 30 seconds to do this\n\nNow listen to the interviews, there is true friendship. This is the question we are talking about today and we asked young people about it. Listen to what the young people answered to this question\n\nNumber 41 Friendship that is something very important for me without friendship I couldn't live a love relationship can break but a true friendship that lasts forever of course it's not easy to find a real friend you have to put in a lot of effort\n\nNumber 42 Friendship doesn't exist, or rather if by friendship you mean going out together and having fun then I have a lot of friends but if we mean friendship in the narrower sense of the word then I say no, nobody does anything for free, everyone thinks of their own benefit first\n\nNumber 43 I think friendship is important in order to first and foremost get to know myself and then to get to know the others. With a friend you talk about things that you don't tell anyone else. With my girlfriend, for example, I talk about everything, yes, about my problems, school, what I saw on TV, that is very important in everyday life\n\nNumber 44 Friendship Friendship is something important for many people, but I think everyone has to get along on their own. A friend can quickly hurt or betray you. That's why I don't trust anyone. I can live without friends\n\nNumber 45 Friendship is the greatest good that people are given. I believe that you have to make a lot of sacrifices for friendship, but it's worth it. I'm not interested in discussions about giving and taking. I've always given and received without ever asking for anything. Maybe I was just lucky"
+      }
+    },
+    {
+      "number": 2,
+      "startSeconds": 299.92,
+      "questions": [
+        {
+          "number": 46,
+          "statement": "Das Jugendmuseum befindet sich in Berlin.",
+          "answer": "r",
+          "en": "The youth museum is in Berlin.",
+          "evidence": {
+            "de": "heute sind wir zu Besuch in einem Jans besonderen Haus in Berliner Stadtteil Schöneberg es handelt sich um ein jugendmuseum"
+          }
+        },
+        {
+          "number": 47,
+          "statement": "In dem Museum kann man auch mit Chemie experimentieren.",
+          "answer": "f",
+          "en": "You can also do chemistry experiments in the museum.",
+          "evidence": {
+            "de": "wir wollen dass die Besucher mehr über die Geschichte der Stadt und ihrer Stadtteile erfahren Kinder und Jugendliche wollen wir zum Experimentieren einladen"
+          }
+        },
+        {
+          "number": 48,
+          "statement": "Kisten gibt es nur in den gelben Räumen.",
+          "answer": "f",
+          "en": "There are boxes only in the yellow rooms.",
+          "evidence": {
+            "de": "im Keller findet man dann noch mehr Kisten zu einzelnen Themen"
+          }
+        },
+        {
+          "number": 49,
+          "statement": "Für jedes Thema gibt es eine Kiste.",
+          "answer": "f",
+          "en": "There is one box for each topic.",
+          "evidence": {
+            "de": "manchmal stehen auch zwei oder drei Kisten zum gleichen Thema direkt nebeneinander"
+          }
+        },
+        {
+          "number": 50,
+          "statement": "Im Museum kann man Sachen aus dem vorigen Jahrhundert besichtigen.",
+          "answer": "r",
+          "en": "You can see objects from the previous century in the museum.",
+          "evidence": {
+            "de": "beispielsweise die die das Leben aus einer Zeit vor und um 1900 zeigen"
+          }
+        },
+        {
+          "number": 51,
+          "statement": "Es ist verboten, die historischen Kostüme anzufassen.",
+          "answer": "f",
+          "en": "You are not allowed to touch the historical costumes.",
+          "evidence": {
+            "de": "da gibt es verschiedene historische Kostüme die man auch anprobieren darf"
+          }
+        },
+        {
+          "number": 52,
+          "statement": "Es gibt auch Berichte von Leuten, die den Zweiten Weltkrieg miterlebt haben.",
+          "answer": "r",
+          "en": "There are also accounts from people who lived through the Second World War.",
+          "evidence": {
+            "de": "wenn man zum Beispiel die Erzählungen und Briefe von den Leuten liest die den Zweiten Weltkrieg miterlebt haben"
+          }
+        },
+        {
+          "number": 53,
+          "statement": "Wer etwas basteln möchte, muss in einen besonderen Raum gehen.",
+          "answer": "r",
+          "en": "Anyone who wants to make things must go to a special room.",
+          "evidence": {
+            "de": "wir haben bestimmte Räume das sind die weißen mit Materialien zum Malen Basteln und Bauen"
+          }
+        },
+        {
+          "number": 54,
+          "statement": "Heute ist Schöneberg kein Dorf mehr.",
+          "answer": "r",
+          "en": "Schöneberg is no longer a village today.",
+          "evidence": {
+            "de": "die können sich kaum vorstellen dass der Stadtteil Schöneberg in denen das Museum liegt vor 100 Jahren noch ein Dorf war"
+          }
+        },
+        {
+          "number": 55,
+          "statement": "Im Museum gibt es manchmal kulturelle Veranstaltungen.",
+          "answer": "r",
+          "en": "The museum sometimes hosts cultural events.",
+          "evidence": {
+            "de": "zu unseren Aktivitäten zählen auch kulturelle Veranstaltungen"
+          }
+        }
+      ],
+      "endSeconds": 866.0,
+      "audio": "resources/listening/listening-03-teil-2.m4a",
+      "transcript": {
+        "de": "modelltest 3 Hörverstehen Teil 2 sie hören nun ein Gespräch dazu sollen sie 10 Aufgaben lösen sie hören diesen Text zweimal bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgaben Nummer 46 bis 55 sie haben dazu eine Minute Zeit\n\nhören Sie jetzt das Gespräch heute sind wir zu Besuch in einem Jans besonderen Haus in Berliner Stadtteil Schöneberg es handelt sich um ein jugendmuseum wir sprachen mit Hannah die zusammen mit einer Kollegin den Besuchern hilft sich im Museum zu Recht zu finden Hanna was ist das besondere an diesem Museum ja also wir wollen dass die Besucher mehr über die Geschichte der Stadt und ihrer Stadtteile erfahren Kinder und Jugendliche wollen wir zum Experimentieren einladen so ist es ausdrücklich erlaubt alle Gegenstände anzufassen und aktiv zu werden was können die Besucher denn hier alles machen naja wenn sie kommen gehen wir zuerst in die gelben Räume hier hielt uns sammeln bewahren entdecken und forschen dann geben wir ihnen erstmal eine Gebrauchsanweisung ein Notizblock und einen Bleistift in die Hand jeder kann sich die Kisten hier ansehen insgesamt 54 und die Nummer aufschreiben wenn der Inhalt der Kiste besonders interessant erscheint im Keller findet man dann noch mehr Kisten zu einzelnen Themen die teilweise noch unerforscht sind was ist denn in den Kisten drin das ist so jede Kiste hat ihr eigenes Thema zum Beispiel woher kam das Licht oder eine wahre Räubergeschichte manchmal stehen auch zwei oder drei Kisten zum gleichen Thema direkt nebeneinander beispielsweise die die das Leben aus einer Zeit vor und um 1900 zeigen da gibt es Dinge die einen bekannt vorkommen andere sind ein ganz fremd oder man findet sie vielleicht sogar komisch wir haben zum Beispiel Bilder und viele Sachen die zeigen wie die Menschen damals hier lebt haben die reichen Leute hatten Dienstmädchen zu Hause und ihre Kinder hatten teures Spielzeug aber wenn die Familie Arm war dann spielten die Kinder auf der Straße oder ein Hinterhöfen mit Glaskugeln ich sehe ihr habt ja auch eine Kleiderkammer ja natürlich da gibt es verschiedene historische Kostüme die man auch anprobieren darf aber viele finden auch Hippie Kleidung aus den 60er Jahren interessant oder alte Röcke und Hosen die man so um 19 20 getragen hat das hört sich ja lustig an ja schon er gibt aber auch andere Kisten die sind weniger lustig wenn man zum Beispiel die Erzählungen und Briefe von den Leuten liest die den Zweiten Weltkrieg miterlebt haben da waren Kleider kein Thema er hingelt nur ums Überleben kann man in der Ausstellung noch mehr tun außer Sachen anfassen sehen und ausprobieren sicher wir haben bestimmte Räume das sind die weißen mit Materialien zum Malen Basteln und Bauen da hat man die Möglichkeit selbst etwas zum Thema einer Kiste herzustellen vielleicht sogar eine eigene Kiste zu basteln eure Besucher sind sicher begeistert klar vor allem Jugendliche die kommen hier in Kontakt mit einer Stadt und Kulturgeschichte die ihnen ganz fremd ist die können sich kaum vorstellen dass der Stadtteil Schöneberg in denen das Museum liegt vor 100 Jahren noch ein Dorf war gibt es denn auch Informationsveranstaltungen also zu unseren Aktivitäten zählen auch kulturelle Veranstaltungen wer Lust hat kann sich im museumsbüro Bücher ausleihen und lesen außerdem beraten wir Institute und Schulen bei der Durchführung von geschichtsprojekten wirklich ein tolles Angebot vielen Dank für das interessante Gespräch nicht zu danken hören Sie nun das Gespräch noch einmal und überprüfen Sie Ihre Antworten\n\nheute sind wir zu Besuch in einem ganz besonderen Haus in Berliner Stadtteil Schöneberg es handelt sich um ein jugendmuseum wir sprachen mit Hannah die zusammen mit einer Kollegin den Besuchern hilft sich im Museum zu Recht zu finden Hanna was ist das besondere an diesem Museum ja also wir wollen dass die Besucher mehr über die Geschichte der Stadt und ihrer Stadtteile erfahren Kinder und Jugendliche wollen wir zum Experimentieren einladen so ist es ausdrücklich erlaubt alle Gegenstände anzufassen und aktiv zu werden was können die Besucher denn hier alles machen naja wenn sie kommen gehen wir zuerst in die gelben Räume hier hielt uns sammeln bewahren entdecken und forschen dann geben wir ihnen erstmal eine Gebrauchsanweisung ein Notizblock und einen Bleistift in die Hand jeder kann sich die Kisten hier ansehen insgesamt 54 und die Nummer aufschreiben wenn der Inhalt der Kiste besonders interessant erscheint im Keller findet man dann noch mehr Kisten zu einzelnen Themen die teilweise noch unerforscht sind was ist denn in den Kisten drin das ist so jede Kiste hat ihr eines Thema zum Beispiel woher kam das Licht oder eine wahre Räubergeschichte manchmal stehen auch zwei oder drei Kisten zum gleichen Thema direkt nebeneinander beispielsweise die die das Leben aus einer Zeit vor und um 1900 zeigen da gibt es Dinge die einen bekannt vorkommen andere sind ein ganz fremd oder man findet sie vielleicht sogar komisch wir haben zum Beispiel Bilder und viele Sachen die zeigen wie die Menschen damals hier gelebt haben die reichen Leute hatten Dienstmädchen zu Hause und ihre Kinder hatten teures Spielzeug aber wenn die Familie arm waren dann spielten die Kinder auf der Straße oder ein Hinterhöfen mit Glaskugeln ich sehe ihr habt ihr auch eine Kleiderkammer ja natürlich da gibt es verschiedene historische Kostüme die man auch anprobieren darf aber viele finden auch Hippie Kleidung aus den 60er Jahren interessant oder alte Röcke und Hosen die man so um 19 20 getragen hat das hört sich ja lustig an ja schon er gibt aber auch andere Kisten die sind weniger lustig wenn man zum Beispiel die Erzählungen und Briefe von den Leuten liest die den Zweiten Weltkrieg miterlebt haben da waren Kleider kein Thema er hingelt nur ums Überleben kann man in der Ausstellung noch mehr tun außer Sachen anfassen sehen und ausprobieren sicher wir haben bestimmte Räume das sind die weißen mit Materialien zum Malen Basteln und Bauen da hat man die Möglichkeit selbst etwas zum Thema einer Kiste herzustellen vielleicht sogar eine eigene Kiste zu basteln eure Besucher sind sicher begeistert klar vor allem Jugendliche die kommen hier in Kontakt mit einer Stadt und Kulturgeschichte die ihnen ganz fremd ist die können sich kaum vorstellen dass der Stadtteil Schöneberg in denen das Museum liegt vor 100 Jahren noch ein Dorf war gibt es denn auch Informationsveranstaltungen also zu unseren Aktivitäten zählen auch kulturelle Veranstaltungen wer Lust hat kann sich im museumsbüro Bücher ausleihen und lesen außerdem beraten wir Institute und Schulen bei der Durchführung von geschichtsprojekten wirklich ein tolles Angebot vielen Dank für das interessante Gespräch nicht zu danken",
+        "en": "Model test 3 listening comprehension part 2 you now hear a conversation about it you have to solve 10 tasks you hear this text twice in each task you have to determine did I hear that in the text or not if yes, mark R right the first time you listen or after that if no mark F wrong now read the tasks number 46 to 55 you have one minute to do this\n\nNow listen to the conversation today we are visiting Jan's special house in Berlin's Schöneberg district. It is a youth museum. We spoke to Hannah who, together with a colleague, helps visitors find their way around the museum. Hanna, what is special about this museum? Yes, we want visitors to learn more about the history of the city and its districts. We want to invite children and young people to experiment, so it is expressly permitted to touch all objects and become active. What can visitors do here? Well, when they come, we go in first The yellow rooms here kept us collecting, preserving, discovering and researching then we first give them instructions for use a notepad and a pencil in their hand everyone can look at the boxes here a total of 54 and write down the number if the contents of the box seem particularly interesting in the basement you can find even more boxes on individual topics, some of which are still unexplored what's in the boxes that's what each box has its own topic for example where did the light come from or a true robber story sometimes there are two or three boxes on the same topic next to each other, for example, those that show life from a time before and around 1900. There are things that seem familiar, others are completely foreign or you might even find them strange. For example, we have pictures and lots of things that show how people lived here back then. The rich people had maids at home and their children had expensive toys, but if the family was poor then the children played in the street or in a backyard with glass balls. I see you also have a clothing closet, of course there are various historical costumes that you can try on But many people also find hippie clothes from the 60s interesting or old skirts and trousers that people wore around 19 20. That sounds funny, yes, but there are other boxes that are less funny, for example if you read the stories and letters from the people who experienced the Second World War. Clothes weren't an issue, he's just hanging around for survival Crafting and building, you have the opportunity to make something yourself based on the theme of a box, maybe even make your own box. Your visitors are sure to be enthusiastic, especially young people. They come into contact with a city and cultural history that is completely foreign to them. They can hardly imagine that the Schöneberg district in which the museum is located was still a village 100 years ago. There are also information events, so our activities also include cultural events. If you feel like it, you can go to the museum office\n\nBorrowing and reading books, we also advise institutes and schools on carrying out history projects, a really great offer, thank you for the interesting conversation, not to thank you. Now listen to the conversation again and check your answers\n\nToday we are visiting a very special house in Berlin's Schöneberg district. It is a youth museum. We spoke to Hannah, who, together with a colleague, helps visitors find their way around the museum. Hanna, what is special about this museum? Yes, we want visitors to learn more about the history of the city and its districts. We want to invite children and young people to experiment we collect, preserve, discover and research then we first give them instructions for use a notepad and a pencil in their hand everyone can look at the boxes here a total of 54 and write down the number if the contents of the box seem particularly interesting in the basement you will find even more boxes on individual topics, some of which are still unexplored what is in the boxes that is how each box has a topic for example where did the light come from or a true robber story sometimes there are two or three boxes on the same topic right next to each other for example the that Showing life from a time before and around 1900, there are things that seem familiar, others are completely foreign or you might even find them strange. For example, we have pictures and lots of things that show how people lived here back then. The rich people had maids at home and their children had expensive toys, but if the family was poor then the children played in the street or in a backyard with glass balls. I see you also have a clothing store. Yes, of course there are various historical costumes that you can try on, but you can also find many Hippie clothes from the 60s are interesting, or old skirts and trousers that people wore around 19-20, that sounds funny, yes, but there are other boxes that are less funny, for example if you read the stories and letters from the people who experienced the Second World War. Clothes weren't an issue, he's just hanging around for survival Do you have the opportunity to make something yourself based on the theme of a box, perhaps even make your own box? Your visitors are certainly enthusiastic, especially young people. They come into contact with a city and cultural history that is completely foreign to them. They can hardly imagine that the Schöneberg district in which the museum is located was still a village 100 years ago. There are also information events, so our activities also include cultural events. If you feel like it, you can borrow and read books from the museum office. We also advise institutes and schools on the implementation of history projects Offer\n\nThank you very much for the interesting conversation"
+      }
+    },
+    {
+      "number": 3,
+      "startSeconds": 866.0,
+      "questions": [
+        {
+          "number": 56,
+          "statement": "Man kann in Rieden Rad- oder Bootsfahrten machen.",
+          "answer": "r",
+          "en": "You can go cycling or boating in Rieden.",
+          "evidence": {
+            "de": "zu einem gemütlichen Familienurlaub lädt Rieden am Forggensee im Allgäu ein im Frühjahr können Feriengäste nicht nur die Rad- und Wanderwege erkunden sondern auch eine bootsfahrtunternehmen"
+          }
+        },
+        {
+          "number": 57,
+          "statement": "In Düsseldorf schneit es.",
+          "answer": "r",
+          "en": "It is snowing in Düsseldorf.",
+          "evidence": {
+            "de": "der Flug wird sich wegen starker Schneefälle auf dem Düsseldorfer Flughafen voraussichtlich um zwei Stunden verspäten"
+          }
+        },
+        {
+          "number": 58,
+          "statement": "Es gibt keine Filme für Kinder.",
+          "answer": "f",
+          "en": "There are no films for children.",
+          "evidence": {
+            "de": "Filmstudio Atrix mittenstraße 6 auf der Spur ab sechs Jahren täglich 17 Uhr 19 Uhr und 21 Uhr"
+          }
+        },
+        {
+          "number": 59,
+          "statement": "Von der Schillerstraße bis zum Hotel „Rex“ sind es 30 Meter.",
+          "answer": "f",
+          "en": "It is 30 metres from Schillerstraße to Hotel Rex.",
+          "evidence": {
+            "de": "sie gehen jetzt die Schillerstraße immer geradeaus bis zur ersten Ampel da biegen Sie rechts ab und gehen weiter bis zur Nikolaikirche das sind vielleicht so 30 Meter bis dahin wenn sie da links abbiegen kommen Sie in die malagasse auf der rechten Seite Nummer 7 liegt das Hotel Rex"
+          }
+        },
+        {
+          "number": 60,
+          "statement": "Bei „Möbel-Mahler“ gibt es einen Einkaufssonntag. Es gibt dann viele Sonderangebote.",
+          "answer": "f",
+          "en": "Möbel-Mahler is opening on a Sunday, with many special offers.",
+          "evidence": {
+            "de": "Möbel Mahler das moderne Einrichtungshaus lädt Sie ein zum großen einkaufs-sonntag wir zeigen Ihnen die neuesten Wohntrends und natürlich berät Sie unser geschultes Personal in allen Wohn- und Einrichtungsfragen am 16 Mai erwarten wir Sie von 13 bis 18 Uhr in unserem Einrichtungshaus am Stephansplatz"
+          }
+        }
+      ],
+      "endSeconds": 1545.72,
+      "audio": "resources/listening/listening-03-teil-3.m4a",
+      "transcript": {
+        "de": "Hörverstehen Teil 3 sie hören jetzt fünf kurze Texte sie hören diese Texte zweimal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgabe 56 hören Sie jetzt den Text\n\nim Radio hören Sie das Reisemagazin mit Tipps und Informationen zu einem gemütlichen Familienurlaub lädt Rieden am Forggensee im Allgäu ein im Frühjahr können Feriengäste nicht nur die Rad- und Wanderwege erkunden sondern auch eine bootsfahrtunternehmen die Königsschlösser Neuschwanstein und Hohenschwangau sowie barocke Kirchen können besichtigt werden Frühlingsangebote samt Ortsprospekt sind erhältlich beim Verkehrsamt Lindenweg 4 8 7 6 6 9 reden Telefon 0836237025 sie hören jetzt den Text noch einmal\n\nim Radio hören Sie das Reisemagazin mit Tipps und Informationen zu einem gemütlichen Familienurlaub lädt Rieden am Forggensee im Allgäu ein im Frühjahr können Feriengäste nicht nur die Rad- und Wanderwege erkunden sondern auch eine bootsfahrtunternehmen die Königsschlösser Neuschwanstein und Hohenschwangau sowie Barockkirchen können besichtigt werden Frühlingsangebote samt Ortsprospekt sind erhältlich beim Verkehrsamt Lindenweg 4 8 7 669 Rieden Telefon 0836237025 lesen Sie jetzt die Aufgabe 57 hören Sie jetzt den Text\n\nauf dem Flughafen hören Sie folgende Durchsage achtung Achtung Lufthansa LH 495 nach Düsseldorf der Flug wird sich wegen starker Schneefälle auf dem Düsseldorfer Flughafen voraussichtlich um zwei Stunden verspäten die passagiere werden gebeten sich am Schalter der Lufthansa zu melden Achtung Passagiere der Olympic Airways Flugnummer ua 4593 erhalten Ihr Gepäck nicht an der Gepäckausgabe E35 sondern an der Gepäckausgabe e29 ich wiederhole sie hören jetzt den Text noch einmal\n\nauf dem Flughafen hören Sie folgende Durchsage achtung Achtung Lufthansa LH 495 nach Düsseldorf der Flug wird sich wegen starker Schneefälle auf dem Düsseldorfer Flughafen voraussichtlich um zwei Stunden verspäten die passagiere werden gebeten sich am Schalter der Lufthansa zu melden Achtung Passagiere der Olympic Airways Flugnummer ua 4593 erhalten Ihr Gepäck nicht an der Gepäckausgabe E35 sondern an der Gepäckausgabe e29 ich wiederhole lesen Sie jetzt die Aufgabe 58 hören Sie jetzt den Text\n\nsie wollen heute abend gern ins Kino gehen und rufen bei der programmansage an\n\nwir begrüßen Sie bei der automatischen programmansage der komet-kino Betriebe für die Woche von Donnerstag den 3 juni bis einschließlich Mittwoch den 9 Juni es laufen Filmstudio Atrix mittenstraße 6 auf der Spur ab sechs Jahren täglich 17 Uhr 19 Uhr und 21 Uhr Donnerstag Freitag und Samstag auch 23 Uhr Atlantis Theater greifenwaldstraße 15 das neue Glück ab 16 Jahren täglich 18 Uhr und 22 Uhr Samstag und Sonntag auch 24 Uhr Kino Thek am Warsteiner Platz Überraschung im Dunkeln ab 18 Jahren täglich 17:45 Uhr 19:15 Uhr und 21 Uhr wenn Sie Karten bestellen wollen werden sie nach dieser Ansage nach 15 Uhr automatisch weiter verbunden vielen Dank ihr Komet kinot-team sie hören jetzt den Text noch einmal\n\nsie wollen heute abend gern ins Kino gehen und rufen bei der programmansage an\n\nwir begrüßen Sie bei der automatischen programmansage der Komet kinobetriebe für die Woche von Donnerstag den 3 juni bis einschließlich Mittwoch den 9 Juni es laufen Filmstudio Atrix mittenstraße 6 auf der Spur ab sechs Jahren täglich 17 Uhr 19 Uhr und 21 Uhr Donnerstag Freitag und Samstag auch 23 Uhr Atlantis Theater greifenwaldstraße 15 das neue Glück ab 16 Jahren täglich 18 Uhr und 22 Uhr Samstag und Sonntag auch 24 Uhr Kino Thek am Warsteiner Platz Überraschung im Dunkeln ab 18 Jahren täglich 17:45 Uhr 19:15 Uhr und 21 Uhr wenn Sie Karten bestellen wollen werden sie nach dieser Ansage nach 15 Uhr automatisch weiter verbunden vielen Dank ihr Komet kinot-team lesen Sie jetzt die Aufgabe 59 hören Sie jetzt den Text\n\nsie rufen im Hotel Rex an um nach dem Weg dorthin zu fragen also sie gehen jetzt die Schillerstraße immer geradeaus bis zur ersten Ampel da biegen Sie rechts ab und gehen weiter bis zur Nikolaikirche das sind vielleicht so 30 Meter bis dahin wenn sie da links abbiegen kommen Sie in die malagasse auf der rechten Seite Nummer 7 liegt das Hotel Rex gegenüber der Apotheke Medicus sie hören jetzt den Text noch einmal\n\nsie rufen im Hotel Rex an um nach dem Weg dorthin zu fragen schülerstraße immer geradeaus bis zur ersten Ampel da biegen Sie rechts und gehen weiter bis zur Nikolaikirche das sind vielleicht so 30 Meter bis dahin wenn sie da links abbiegen kommen Sie in die malergasse auf der rechten Seite Nummer 7 liegt das Hotel Rex gegenüber der Apotheke Medicus lesen Sie jetzt die Aufgabe 60 hören Sie jetzt den Text\n\nim Radio hören Sie folgenden Werbespot [Musik] Möbel Mahler das moderne Einrichtungshaus lädt Sie ein zum großen einkaufs-sonntag wir zeigen Ihnen die neuesten Wohntrends und natürlich berät Sie unser geschultes Personal in allen Wohn- und Einrichtungsfragen am 16 Mai erwarten wir Sie von 13 bis 18 Uhr in unserem Einrichtungshaus am Stephansplatz für unsere kleinen Besucher ist in einer Spielecke gesorgt und für die großen gibt es viele viele Überraschungen [Musik] sie hören jetzt den Text noch einmal im Radio hören Sie folgenden Werbespot [Musik] Möbel Mahler das moderne Einrichtungshaus lädt Sie ein zum großen einkaufssonntag wir zeigen Ihnen die neuesten Wohntrends und natürlich berät Sie unser geschultes Personal in allen Wohn- und Einrichtungsfragen am 16 Mai erwarten wir Sie von 13 bis 18 Uhr in unserem Einrichtungshaus am Stephansplatz für unsere kleinen Besucher ist in einer Spielecke gesorgt und für die großen gibt es viele viele Überraschungen [Musik]\n\nEnde des modelltests 3",
+        "en": "Listening comprehension part 3 you now hear five short texts you hear these texts twice you have to solve five tasks for each task you have to determine did I hear that in the text or not if yes, mark R right the first time or after listening, if no mark F wrong now read task 56 now listen to the text\n\nYou can listen to the travel magazine on the radio with tips and information for a comfortable family holiday. Rieden am Forggensee in the Allgäu invites you. In the spring, holiday guests can not only explore the cycling and hiking trails, but also a boat trip, the royal castles of Neuschwanstein and Hohenschwangau as well as baroque churches can be visited. Spring offers including a local brochure are available from the Lindenweg tourist office 4 8 7 6 6 9 talk telephone 0836237025 you will now hear the text again\n\nYou can listen to the travel magazine on the radio with tips and information for a cozy family holiday. Rieden am Forggensee in the Allgäu invites you. In the spring, holiday guests can not only explore the cycling and hiking trails, but also a boat trip, the royal castles of Neuschwanstein and Hohenschwangau as well as baroque churches can be visited. Spring offers including a local brochure are available from the Lindenweg tourist office 4 8 7 669 Rieden Telephone 0836237025 now read task 57 now listen to the text\n\nAt the airport you will hear the following announcement: Attention: Lufthansa LH 495 to Düsseldorf. The flight is expected to be delayed by two hours due to heavy snowfall at Düsseldorf Airport. The passengers are asked to report to the Lufthansa counter. Attention: Passengers of the Olympic Airways flight number 4593, among others, will receive their luggage not at baggage claim E35 but at baggage claim E29. I repeat, you will now hear the text again\n\nAt the airport you will hear the following announcement: Attention: Lufthansa LH 495 to Düsseldorf. The flight is expected to be delayed by two hours due to heavy snowfall at Düsseldorf Airport. The passengers are asked to report to the Lufthansa counter. Attention: Passengers of the Olympic Airways flight number 4593, among others, will receive their luggage not at baggage claim E35 but at baggage claim E29. I repeat, read task 58 and now hear the text\n\nThey would like to go to the cinema this evening and call the program announcement\n\nWe welcome you to the automatic program announcement of the comet cinema companies for the week from Thursday June 3rd to Wednesday June 9th. Film studio Atrix Mittenstrasse 6 on the track from six years old daily 5 p.m. 7 p.m. and 9 p.m. Thursday Friday and Saturday also 11 p.m. Atlantis Theater Greifwaldstrasse 15 the new happiness from 16 years daily 6 p.m. and 10 p.m. Saturday and Sunday also 24 p.m. Kino Thek am Warsteiner Platz Surprise in the dark for ages 18 and up daily at 5:45 p.m., 7:15 p.m. and 9 p.m. If you want to order tickets, you will be automatically connected after 3 p.m. after this announcement. Thank you, your Komet cinemat team, you will now hear the text again\n\nThey would like to go to the cinema this evening and call the program announcement\n\nWe welcome you to the automatic program announcement of the Komet cinema companies for the week from Thursday June 3rd to Wednesday June 9th. Film studio Atrix Mittenstrasse 6 on the track from six years old daily 5 p.m. 7 p.m. and 9 p.m. Thursday Friday and Saturday also 11 p.m. Atlantis Theater Greifwaldstrasse 15 the new happiness from 16 years old daily 6 p.m. and 10 p.m. Saturday and Sunday also midnight Cinema Thek at Warsteiner Platz Surprise in the dark from 18 years old daily 5:45 p.m., 7:15 p.m. and 9 p.m. If you want to order tickets you will automatically be connected after 3 p.m. Thank you, your Komet kinot team, now read task 59 and now listen to the text\n\nyou call the Hotel Rex to ask how to get there, so you now go straight along Schillerstrasse until you get to the first traffic light, then you turn right and continue to the Nikolaikirche, it's maybe 30 meters until there, if you turn left you come into Malagasse, on the right-hand side number 7 is the Hotel Rex opposite the Medicus pharmacy. You now hear the text again\n\nYou call the Hotel Rex to ask for the way there. Student Street, always go straight on until you get to the first set of traffic lights. Then you turn right and continue to St. Nicholas Church. It's maybe 30 meters away. If you turn left, you'll come to Malergasse. On the right-hand side, number 7, the Hotel Rex is opposite the Medicus Pharmacy. Now read task 60. Now listen to the text\n\non the radio you will hear the following commercial [music] Möbel Mahler the modern furniture store invites you to the big shopping Sunday we will show you the latest living trends and of course our trained staff will advise you on all living and furnishing questions on May 16th we are waiting for you from 1 p.m. to 6 p.m. in our furniture store on Stephansplatz there is a play area for our little visitors and there are many, many surprises for the older ones [music] you will now hear the text again on the radio following commercial [music] Möbel Mahler the modern furniture store invites you to the big shopping Sunday we will show you the latest living trends and of course our trained staff will advise you on all living and furnishing questions on May 16th we are waiting for you from 1 p.m. to 6 p.m. in our furniture store on Stephansplatz there is a play area for our little visitors and there are many, many surprises for the older ones [music]\n\nEnd of model testing 3"
+      }
+    }
+  ],
+  "transcriptSource": {
+    "file": "resources/listening/captions/listening-03.de.vtt",
+    "sha256": "93b816f1c1c00647b90fbc9a0fc66ad2446c022af23bd8443843b6581153dda7",
+    "format": "vtt",
+    "language": "de",
+    "autoGenerated": true,
+    "cueCount": 450
+  }
+}

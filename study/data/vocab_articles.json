@@ -1,0 +1,32 @@
+{
+  "der": [
+    "Feiertag", "Text", "Schluss", "Betreff", "Leitpunkt", "Antwortbogen", "Inhalt",
+    "Unterschied", "Ausdruck", "Hinweis", "Brief", "Rabatt", "Beruf", "Arbeitsplatz",
+    "Kollege", "Chef", "Vertrag", "Urlaub", "Kurs", "Unterricht", "Fortschritt",
+    "Schüler", "Freund", "Nachbar", "Teilnehmer", "Lehrer", "Fahrplan", "Anschluss",
+    "Verkehr", "Bahnhof", "Flughafen", "Termin", "Eintritt", "Preis", "Weg",
+    "Platz", "Verein", "Ausflug", "Treffpunkt", "Aufenthalt", "Garten", "Arzt",
+    "Vorteil", "Nachteil", "Wunsch", "Vorschlag", "Plan", "Grund"
+  ],
+  "die": [
+    "Lücke", "Reihenfolge", "Einleitung", "Anrede", "Überschrift", "Anzeige", "Aussage",
+    "Lösung", "Antwort", "Aufgabe", "Auswahl", "Frage", "Information", "Nachricht",
+    "Bedingung", "Voraussetzung", "Ausnahme", "Anmeldung", "Bewerbung", "Bestätigung",
+    "Absage", "Gebühr", "Ermäßigung", "Rückgabe", "Lieferung", "Abholung", "Stelle",
+    "Ausbildung", "Erfahrung", "Fähigkeit", "Arbeitszeit", "Prüfung", "Note", "Schule",
+    "Familie", "Eltern", "Gruppe", "Firma", "Reise", "Fahrt", "Fahrkarte", "Abfahrt",
+    "Ankunft", "Verspätung", "Haltestelle", "Strecke", "Richtung", "Unterkunft",
+    "Reservierung", "Öffnungszeiten", "Kosten", "Rechnung", "Adresse", "Arbeit", "Woche",
+    "Menschen", "Veranstaltung", "Nähe", "Vollzeit", "Teilzeit", "Wohnung", "Miete",
+    "Möbel", "Lebensmittel", "Gesundheit", "Krankheit", "Praxis", "Schmerzen", "Hilfe",
+    "Unterstützung", "Meinung", "Einladung", "Gelegenheit"
+  ],
+  "das": [
+    "Wochenende", "Wort", "Beispiel", "Gespräch", "Thema", "Angebot", "Gehalt",
+    "Ergebnis", "Studium", "Kind", "Geld", "Mitglied", "Gepäck", "Zimmer",
+    "Praktikum", "Problem", "Ziel"
+  ],
+  "plural": [
+    "Eltern", "Öffnungszeiten", "Kosten", "Menschen", "Möbel", "Lebensmittel", "Schmerzen"
+  ]
+}

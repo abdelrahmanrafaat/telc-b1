@@ -1,0 +1,224 @@
+{
+  "playlist": "https://www.youtube.com/playlist?list=PLrsXRzvIseAe2EAEL899clfXrSAylGg52",
+  "creator": "Deutsch B'darija",
+  "tests": [
+    {
+      "id": "listening-01",
+      "number": 1,
+      "title": "Listening test 01",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 1 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=YbWt73LhTmQ",
+      "durationSeconds": 1505,
+      "pairedTestNumbers": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "listening-02",
+      "number": 2,
+      "title": "Listening test 02",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 2 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=I5y0PS7B9Ko",
+      "durationSeconds": 1534,
+      "pairedTestNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "listening-03",
+      "number": 3,
+      "title": "Listening test 03",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 3 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=Ozmod1iGH6Q",
+      "durationSeconds": 1627,
+      "pairedTestNumbers": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "listening-04",
+      "number": 4,
+      "title": "Listening test 04",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 4 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=JYDf0zhTsJQ",
+      "durationSeconds": 1506,
+      "pairedTestNumbers": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "listening-05",
+      "number": 5,
+      "title": "Listening test 05",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 5 |  B1 PRÜFUNG MIT LÖSUNGEN | HÖRVERSTEHEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=UeCidIA7Ijc",
+      "durationSeconds": 1563,
+      "pairedTestNumbers": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "listening-06",
+      "number": 6,
+      "title": "Listening test 06",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 6 |  B1 PRÜFUNG MIT LÖSUNGEN | HÖRVERSTEHEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=_GnxEA3XXks",
+      "durationSeconds": 1535,
+      "pairedTestNumbers": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "listening-07",
+      "number": 7,
+      "title": "Listening test 07",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 7 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=4SVnNfQP214",
+      "durationSeconds": 1517,
+      "pairedTestNumbers": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": "listening-08",
+      "number": 8,
+      "title": "Listening test 08",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 8 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=qw1uMifIZ0w",
+      "durationSeconds": 1441,
+      "pairedTestNumbers": [
+        15
+      ]
+    },
+    {
+      "id": "listening-10",
+      "number": 10,
+      "title": "Listening test 10",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 10 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=GmokjI-L7N4",
+      "durationSeconds": 1481,
+      "pairedTestNumbers": [
+        20
+      ]
+    },
+    {
+      "id": "listening-11",
+      "number": 11,
+      "title": "Listening test 11",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 11 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=jBdpAoHs3Ng",
+      "durationSeconds": 1642,
+      "pairedTestNumbers": [
+        21,
+        22
+      ]
+    },
+    {
+      "id": "listening-12",
+      "number": 12,
+      "title": "Listening test 12",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 12 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=RsRoBdiM_Qs",
+      "durationSeconds": 1579,
+      "pairedTestNumbers": [
+        23,
+        24
+      ]
+    },
+    {
+      "id": "listening-13",
+      "number": 13,
+      "title": "Listening test 13",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 13 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=q9Mgrv22KJQ",
+      "durationSeconds": 1709,
+      "pairedTestNumbers": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "listening-14",
+      "number": 14,
+      "title": "Listening test 14",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 14 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=AMdMx7-2G-k",
+      "durationSeconds": 1773,
+      "pairedTestNumbers": [
+        27,
+        28
+      ]
+    },
+    {
+      "id": "listening-15",
+      "number": 15,
+      "title": "Listening test 15",
+      "sourceTitle": "ZERTIFIKAT B1 NEU  TELC | MODELLTEST 15 |  B1 PRÜFUNG MIT LÖSUNGEN",
+      "sourceUrl": "https://www.youtube.com/watch?v=eD9VQ_49N_k",
+      "durationSeconds": 1586,
+      "pairedTestNumbers": [
+        29,
+        30
+      ]
+    },
+    {
+      "id": "listening-16",
+      "number": 16,
+      "title": "Listening test 16",
+      "sourceTitle": "Deutsch Metamorphosis · Modelltest #01",
+      "sourceUrl": "https://www.youtube.com/watch?v=f7aKHApuxFQ",
+      "durationSeconds": 1949,
+      "pairedTestNumbers": [
+        16
+      ],
+      "creator": "Deutsch Metamorphosis",
+      "playlist": "https://www.youtube.com/playlist?list=PLUmztQnSuHd3Zr2JkXvIY6o8-D5GCAn0k"
+    },
+    {
+      "id": "listening-17",
+      "number": 17,
+      "title": "Listening test 17",
+      "sourceTitle": "Deutsch Metamorphosis · Modelltest #02",
+      "sourceUrl": "https://www.youtube.com/watch?v=AmCLEIgSfdQ",
+      "durationSeconds": 1800,
+      "pairedTestNumbers": [
+        17
+      ],
+      "creator": "Deutsch Metamorphosis",
+      "playlist": "https://www.youtube.com/playlist?list=PLUmztQnSuHd3Zr2JkXvIY6o8-D5GCAn0k"
+    },
+    {
+      "id": "listening-18",
+      "number": 18,
+      "title": "Listening test 18",
+      "sourceTitle": "Deutsch Metamorphosis · Modelltest #03",
+      "sourceUrl": "https://www.youtube.com/watch?v=2KBkgzCZpWU",
+      "durationSeconds": 1543,
+      "pairedTestNumbers": [
+        18
+      ],
+      "creator": "Deutsch Metamorphosis",
+      "playlist": "https://www.youtube.com/playlist?list=PLUmztQnSuHd3Zr2JkXvIY6o8-D5GCAn0k"
+    },
+    {
+      "id": "listening-19",
+      "number": 19,
+      "title": "Listening test 19",
+      "sourceTitle": "Deutsch Metamorphosis · Modelltest #12",
+      "sourceUrl": "https://www.youtube.com/watch?v=c5tDlDIksiw",
+      "durationSeconds": 1756,
+      "pairedTestNumbers": [
+        19
+      ],
+      "creator": "Deutsch Metamorphosis",
+      "playlist": "https://www.youtube.com/playlist?list=PLUmztQnSuHd3Zr2JkXvIY6o8-D5GCAn0k"
+    }
+  ]
+}

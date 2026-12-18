@@ -1,0 +1,16 @@
+# Only app source and deployment configuration belong in this repository.
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/netlify.toml
+!/study/
+
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.netlify/
+.env
+.env.*
+!.env.example

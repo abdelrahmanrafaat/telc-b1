@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice tests moved | telc B1</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    const oldLink = new URLSearchParams(location.search);
+    const destination = new URL("index.html", location.href);
+    destination.searchParams.set("phase", "simulation");
+    if (oldLink.get("paper")) destination.searchParams.set("format", oldLink.get("paper"));
+    if (oldLink.get("section") === "writing") destination.searchParams.set("stage", "writing");
+    location.replace(destination.href);
+  </script>
+</head>
+<body>
+  <main class="wrap section-space">
+    <h1>Practice tests are now answerable on the main page.</h1>
+    <p><a class="button button-primary" href="index.html?phase=simulation">Open the test selector</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,216 @@
+{
+  "writing": {
+    "groups": [
+      {
+        "title": "React to the message",
+        "tests": [1, 2, 12, 14, 25, 28],
+        "sentences": [
+          {"de": "Ich danke dir herzlich für deine Einladung in den Schwarzwald.", "en": "Thank you warmly for inviting me to the Black Forest."},
+          {"de": "Ich freue mich sehr, dass du die neue Stelle bekommen hast.", "en": "I'm very happy that you got the new job."},
+          {"de": "Es tut mir leid, dass du dir das Bein gebrochen hast, und ich wünsche dir gute Besserung.", "en": "I'm sorry you broke your leg, and I hope you get well soon."},
+          {"de": "Ich habe mich sehr über die Nachricht von der Hochzeit deiner Schwester gefreut.", "en": "I was delighted to hear about your sister's wedding."},
+          {"de": "Bitte entschuldige, dass ich erst jetzt antworte, denn in den letzten Wochen hatte ich viel zu tun.", "en": "Please excuse my late reply; I've been busy these past weeks."}
+        ]
+      },
+      {
+        "title": "Cover the requested points",
+        "tests": [1, 7, 19, 20, 25, 28],
+        "sentences": [
+          {"de": "Ich würde mit dem Zug anreisen, weil die Fahrt für mich günstiger ist.", "en": "I would travel by train because it's cheaper for me."},
+          {"de": "Meine Schwester möchte auch mitkommen, damit wir gemeinsam ein paar Tage verbringen können.", "en": "My sister would like to come too, so we can spend a few days together."},
+          {"de": "Am besten besucht ihr mich im Mai, weil es dann meistens angenehm warm ist.", "en": "May is the best time to visit me because the weather is usually pleasantly warm."},
+          {"de": "In der Nähe gibt es ein kleines Hotel, in dem ihr zwei Nächte bleiben könnt.", "en": "There is a small hotel nearby where you can stay for two nights."},
+          {"de": "In meiner Stadt könnt ihr die Altstadt besichtigen und am Fluss spazieren gehen.", "en": "In my city you can visit the old town and walk along the river."}
+        ]
+      },
+      {
+        "title": "Give a reason or advice",
+        "tests": [3, 5, 6, 7, 8, 14],
+        "sentences": [
+          {"de": "Ich finde ein Restaurant für die Feier praktisch, weil niemand kochen muss.", "en": "I think a restaurant is practical for the party because nobody has to cook."},
+          {"de": "An deiner Stelle würde ich zuerst in Ruhe mit deinem Bruder sprechen.", "en": "If I were you, I would first talk calmly with your brother."},
+          {"de": "Vielleicht kann Roberto einem Sportverein beitreten, damit er neue Leute kennenlernt.", "en": "Perhaps Roberto could join a sports club to meet new people."},
+          {"de": "Eine Gruppenreise wäre für uns günstiger, weil wir die Kosten teilen könnten.", "en": "A group trip would be cheaper for us because we could share the costs."},
+          {"de": "Falls es regnet, könnten wir statt der Schiffsfahrt ein Museum besuchen.", "en": "If it rains, we could visit a museum instead of taking the boat trip."}
+        ]
+      },
+      {
+        "title": "Add news, ask back, close",
+        "tests": [2, 11, 13, 20, 23],
+        "sentences": [
+          {"de": "Im Moment lerne ich jeden Abend Deutsch, weil ich die Prüfung bestehen möchte.", "en": "At the moment I study German every evening because I want to pass the test."},
+          {"de": "Seit einem Monat arbeite ich in einem neuen Café und fühle mich dort sehr wohl.", "en": "I have worked at a new café for a month and feel very comfortable there."},
+          {"de": "Wie gefällt dir deine neue Arbeit, und was machst du nach Feierabend?", "en": "How do you like your new job, and what do you do after work?"},
+          {"de": "Kannst du mir sagen, ob ich Bettwäsche für den Besuch mitbringen soll?", "en": "Can you tell me whether I should bring bed linen for the visit?"},
+          {"de": "Bitte schreib mir bald zurück, damit wir gemeinsam planen können.", "en": "Please write back soon so that we can plan together."}
+        ]
+      },
+      {
+        "title": "Reply politely with Sie",
+        "tests": [26],
+        "sentences": [
+          {"de": "Ich danke Ihnen für Ihre Nachricht und Ihre Fragen zum Deutschlernen.", "en": "Thank you for your message and your questions about learning German."},
+          {"de": "Ich möchte meine Deutschkenntnisse verbessern, weil ich die Sprache für meinen Beruf brauche.", "en": "I want to improve my German because I need the language for my job."},
+          {"de": "Könnten Sie mir bitte einen Kurs empfehlen, der am Abend stattfindet?", "en": "Could you recommend an evening course to me?"},
+          {"de": "Nächstes Jahr möchte ich die B1-Prüfung bestehen und mich für eine Ausbildung bewerben.", "en": "Next year I want to pass the B1 test and apply for vocational training."},
+          {"de": "Ich freue mich auf Ihre Antwort und danke Ihnen im Voraus.", "en": "I look forward to your reply and thank you in advance."}
+        ]
+      }
+    ],
+    "models": [
+      {
+        "test": 1,
+        "task_index": 0,
+        "title": "Reply to an invitation",
+        "context": "Petra invites you to the Black Forest.",
+        "covers": ["Why you want to visit", "How you will travel", "What you can do together", "Who comes with you"],
+        "paragraphs": [
+          "Liebe Petra,",
+          "vielen Dank für deine Einladung! Ich würde sehr gern nach Deutschland kommen, weil ich dich wiedersehen und den Schwarzwald kennenlernen möchte. Ich kann mit dem Zug bis Freiburg fahren. Kannst du mich dort vielleicht abholen?",
+          "Meine Schwester möchte auch mitkommen, denn sie hat in den Ferien Zeit. Wir könnten zusammen wandern, einen See besuchen und abends im Garten grillen. Wenn das Wetter schlecht ist, können wir Spiele spielen oder einen Ausflug in eine Stadt machen. Außerdem möchte ich endlich einmal deine Familie kennenlernen. Sag mir bitte, an welchem Tag wir anreisen sollen und wie lange wir bleiben können. Ich freue mich schon sehr auf die gemeinsame Zeit.",
+          "Liebe Grüße\nAlex"
+        ]
+      },
+      {
+        "test": 5,
+        "task_index": 0,
+        "title": "Give advice to a friend",
+        "context": "Nicole wants to spend more time with her brother.",
+        "covers": ["Your own experience", "Advice for Nicole", "Your view of her brother", "What you enjoy doing with others"],
+        "paragraphs": [
+          "Liebe Nicole,",
+          "danke für deine Nachricht. Ich kann gut verstehen, dass dich das viele Fernsehen stört. Mein Bruder war früher ähnlich: Nach der Arbeit wollte er oft nur Fußball sehen. Wir haben ruhig darüber gesprochen und danach öfter etwas zusammen gemacht.",
+          "An deiner Stelle würde ich deinen Bruder nicht vor dem Fernseher kritisieren. Frag ihn lieber, ob ihr am Nachmittag schwimmen gehen oder gemeinsam kochen könnt. Ich finde, er darf sich natürlich erholen, aber er sollte auch Zeit mit dir verbringen. Ich gehe mit Freunden gern spazieren oder ins Kino. Was macht ihr beide am liebsten? Schreib mir bald, ob mein Tipp geholfen hat.",
+          "Liebe Grüße\nAlex"
+        ]
+      },
+      {
+        "test": 26,
+        "task_index": 0,
+        "title": "Answer a polite email",
+        "context": "Irmgard asks how you want to keep learning German.",
+        "covers": ["Where you learn", "Plans for next year", "Why you need German", "How you prefer to learn"],
+        "paragraphs": [
+          "Sehr geehrte Frau Gärtner,",
+          "vielen Dank für Ihre E-Mail und Ihre Fragen. Ich möchte weiter Deutsch lernen, weil ich die Sprache später bei der Arbeit brauche. Im Moment besuche ich zweimal pro Woche einen Kurs in meiner Stadt. Zu Hause lese ich kurze Texte und spreche mit Freunden auf Deutsch.",
+          "Nächstes Jahr möchte ich die B1-Prüfung bestehen und mich für eine Ausbildung bewerben. Ich lerne gern am Computer, aber ich brauche auch Gespräche, damit ich sicherer sprechen kann. Können Sie mir bitte ein Programm empfehlen, mit dem ich jeden Tag etwa eine Stunde üben kann? Ich freue mich auf Ihre Antwort.",
+          "Mit freundlichen Grüßen\nAlex"
+        ]
+      },
+      {
+        "test": 28,
+        "task_index": 1,
+        "title": "Write a short concert invitation",
+        "context": "Invite a friend to a concert in a short message.",
+        "covers": ["Which concert", "Why you suggest it"],
+        "paragraphs": [
+          "Liebe Mia,",
+          "am Samstag spielt eine Rockband im Kulturzentrum. Ich würde gern mit dir hingehen, weil wir beide diese Musik mögen und schon lange nichts mehr zusammen unternommen haben. Das Konzert beginnt um 20 Uhr. Nach dem Konzert könnten wir noch etwas trinken gehen und in Ruhe über die Musik sprechen. Hast du Lust? Wenn du mitkommen möchtest, kaufe ich morgen zwei Karten.",
+          "Liebe Grüße\nAlex"
+        ]
+      }
+    ]
+  },
+  "speaking": {
+    "groups": [
+      {
+        "title": "Introduce yourself and ask",
+        "tests": [20, 25, 26, 27, 29, 30],
+        "sentences": [
+          {"de": "Ich heiße Alex und wohne seit zwei Jahren in Berlin.", "en": "My name is Alex, and I have lived in Berlin for two years."},
+          {"de": "Ich lerne Deutsch, weil ich später hier arbeiten möchte.", "en": "I am learning German because I want to work here later."},
+          {"de": "In meiner Freizeit treffe ich Freunde und gehe gern schwimmen.", "en": "In my free time I meet friends and enjoy swimming."},
+          {"de": "Welche Sprachen sprechen Sie, und seit wann lernen Sie Deutsch?", "en": "Which languages do you speak, and how long have you studied German?"},
+          {"de": "Was machen Sie am Wochenende am liebsten?", "en": "What do you most like doing at the weekend?"}
+        ]
+      },
+      {
+        "title": "Report a view and add your own",
+        "tests": [20],
+        "sentences": [
+          {"de": "In meinem Text findet Sabine Gruppenreisen gut, weil sie dabei neue Leute kennenlernen kann.", "en": "In my text Sabine likes group trips because she can meet new people."},
+          {"de": "Jens dagegen reist lieber allein, weil er seinen Tag frei planen möchte.", "en": "Jens, on the other hand, prefers travelling alone because he wants to plan his day freely."},
+          {"de": "Meiner Meinung nach sind Gruppenreisen praktisch, wenn man eine neue Stadt besucht.", "en": "In my opinion, group trips are practical when you visit a new city."},
+          {"de": "Ich bin letztes Jahr mit Freunden verreist und habe gute Erfahrungen gemacht.", "en": "I travelled with friends last year and had a good experience."},
+          {"de": "Reisen Sie lieber allein oder mit anderen?", "en": "Do you prefer travelling alone or with other people?"}
+        ]
+      },
+      {
+        "title": "React, compare, clarify",
+        "tests": [25, 26, 28, 30],
+        "sentences": [
+          {"de": "Das ist ein guter Punkt, aber für mich sind die Kosten besonders wichtig.", "en": "That's a good point, but the costs are especially important to me."},
+          {"de": "Ich verstehe Ihre Meinung, würde aber lieber in einer kleinen Stadt wohnen.", "en": "I understand your view, but I would prefer to live in a small town."},
+          {"de": "Bei mir ist es anders, weil ich noch mit meiner Familie zusammenlebe.", "en": "It's different for me because I still live with my family."},
+          {"de": "Entschuldigung, könnten Sie die Frage bitte wiederholen?", "en": "Sorry, could you please repeat the question?"},
+          {"de": "Wenn ich Sie richtig verstanden habe, möchten Sie mehr Zeit für Sport haben.", "en": "If I understood you correctly, you would like more time for sport."}
+        ]
+      },
+      {
+        "title": "Suggest and negotiate a plan",
+        "tests": [20, 25, 26, 30],
+        "sentences": [
+          {"de": "Ich schlage vor, dass wir die Feier am Freitag nach der Arbeit machen.", "en": "I suggest we hold the party on Friday after work."},
+          {"de": "Was halten Sie davon, wenn wir mit dem Zug fahren?", "en": "What do you think about travelling by train?"},
+          {"de": "Wir könnten die Getränke selbst kaufen, damit die Feier nicht zu teuer wird.", "en": "We could buy the drinks ourselves so the party isn't too expensive."},
+          {"de": "Am Samstag könnten wir draußen spielen, und bei Regen bleiben wir zu Hause.", "en": "On Saturday we could play outside, and if it rains we can stay at home."},
+          {"de": "Könnten wir uns statt am Freitag am Samstagvormittag treffen?", "en": "Could we meet on Saturday morning instead of Friday?"}
+        ]
+      },
+      {
+        "title": "Agree on costs and responsibilities",
+        "tests": [20, 25, 26, 27],
+        "sentences": [
+          {"de": "Wie viel Geld kann jede Person für das Geschenk geben?", "en": "How much money can each person contribute to the gift?"},
+          {"de": "Ich kann den Raum reservieren, wenn Sie sich um das Essen kümmern.", "en": "I can reserve the room if you take care of the food."},
+          {"de": "Wer übernimmt die Fahrtkarten, und wer fragt nach der Unterkunft?", "en": "Who will handle the tickets, and who will ask about accommodation?"},
+          {"de": "Dann halten wir fest, dass wir uns um zehn Uhr am Bahnhof treffen.", "en": "So we've agreed to meet at the station at ten o'clock."},
+          {"de": "Einverstanden, dann schreibe ich heute noch allen eine Nachricht.", "en": "Agreed, then I will message everyone today."}
+        ]
+      }
+    ],
+    "models": [
+      {
+        "test": 20,
+        "title": "Get to know your partner",
+        "context": "Part 1: name, home, work, languages and free time.",
+        "kind": "speech",
+        "paragraphs": [
+          "Ich heiße Alex und komme aus Jordanien. Seit zwei Jahren wohne ich in Berlin mit meiner Schwester. Ich arbeite in einem Hotel und lerne seit einem Jahr Deutsch in einem Abendkurs, weil ich mit unseren Gästen besser sprechen möchte. Außer Arabisch und Deutsch spreche ich auch ein wenig Englisch. In meiner Freizeit gehe ich gern schwimmen und treffe Freunde. Am Wochenende koche ich oft mit meiner Familie. Und wo wohnen Sie?"
+        ]
+      },
+      {
+        "test": 20,
+        "title": "Discuss different views on group travel",
+        "context": "Part 2: report both views, give your opinion and ask about experience.",
+        "kind": "dialogue",
+        "turns": [
+          {"speaker": "A", "text": "In meinem Text sagt Sabine, dass sie gern in einer Gruppe reist. Sie findet es gut, dabei neue Leute kennenzulernen und einen Reiseführer zu haben."},
+          {"speaker": "B", "text": "In meinem Text meint Jens, dass Gruppenreisen zu wenig Freiheit lassen. Er reist lieber allein und entscheidet spontan, was er machen möchte."},
+          {"speaker": "A", "text": "Ich kann beide Meinungen verstehen. Ich war letztes Jahr mit einer Gruppe in München und fand die Organisation angenehm."},
+          {"speaker": "B", "text": "Ich reise lieber allein, weil ich morgens gern ausschlafe. Wie ist das bei Ihnen?"},
+          {"speaker": "A", "text": "Für eine kurze Reise würde ich eine Gruppe wählen; bei einem längeren Urlaub möchte ich mehr Freiheit. Was war bei Ihrer letzten Reise besonders wichtig?"},
+          {"speaker": "B", "text": "Mir war wichtig, selbst zu entscheiden, wann ich Sehenswürdigkeiten besuche."}
+        ]
+      },
+      {
+        "test": 25,
+        "title": "Plan a colleague's birthday together",
+        "context": "Part 3: gift, budget, food, drinks and who does what.",
+        "kind": "dialogue",
+        "turns": [
+          {"speaker": "A", "text": "Wir sollen eine Feier für unseren Kollegen planen. Was halten Sie davon, wenn wir am Freitag nach der Arbeit feiern?"},
+          {"speaker": "B", "text": "Freitag passt mir gut. Wir könnten den Besprechungsraum benutzen, weil dort genug Platz ist."},
+          {"speaker": "A", "text": "Das ist eine gute Idee. Welches Geschenk sollen wir kaufen?"},
+          {"speaker": "B", "text": "Er kocht gern. Deshalb schlage ich einen Gutschein für einen Kochkurs vor."},
+          {"speaker": "A", "text": "Das gefällt mir. Wie viel darf das Geschenk kosten?"},
+          {"speaker": "B", "text": "Wenn alle fünf Euro geben, haben wir genug Geld für den Gutschein."},
+          {"speaker": "A", "text": "Ich kann das Essen bestellen. Können Sie die Getränke kaufen?"},
+          {"speaker": "B", "text": "Ja, das übernehme ich. Und wer kümmert sich um die Musik?"},
+          {"speaker": "A", "text": "Ich bringe eine kleine Musikbox mit. Dann halten wir fest: Am Freitag feiern wir im Besprechungsraum. Ich organisiere Essen und Musik, und Sie kaufen Getränke und den Gutschein."},
+          {"speaker": "B", "text": "Einverstanden. Ich schreibe den Kollegen heute noch eine Nachricht."}
+        ]
+      }
+    ]
+  }
+}

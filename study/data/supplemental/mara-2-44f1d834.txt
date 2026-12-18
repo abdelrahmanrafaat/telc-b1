@@ -1,0 +1,2445 @@
+
+
+===== PAGE 1 =====
+
+
+===== PAGE 2 =====
+
+
+===== PAGE 3 =====
+
+
+===== PAGE 4 =====
+Diese Publikation und ihre Teile sind urheberrechtlich geschützt.
+Jede Verwendung in anderen als den gesetzlich zugelassenen Fällen bedarf  
+deshalb der schriftlichen Einwilligung des Herausgebers.
+Herausgegeben von der telc gGmbH, Frankfurt am Main, www.telc.net
+Alle Rechte vorbehalten
+2. Auflage 2021
+© 2021 by telc gGmbH, Frankfurt am Main
+Printed in Germany
+ISBN:
+ Testheft 978-3-86375-335-1
+Bestellnummer / Order No. :
+ Testheft 5044-B00-010401
+ MP3 5044-MP3-010201
+20210406_5044-B00-010401_JC.indd   220210406_5044-B00-010401_JC.indd   2 06.04.2021   10:15:3606.04.2021   10:15:36
+
+===== PAGE 5 =====
+3
+Sie möchten einen anerkannten Nachweis über Ihre Sprachkenntnisse erwerben oder Sie sind Kursleite-
+rin oder Kursleiter und möchten Ihre Teilnehmerinnen und Teilnehmer auf einen Sprachtest vorbereiten?
+In beiden Fällen sind Sie bei telc – language tests genau richtig.
+Wer ist telc?
+Die gemeinnützige telc GmbH ist eine Tochtergesellschaft des Deutschen Volkshochschul-Verbands e. V. 
+und steht in einer langen Tra  dition der Förderung der Mehrsprachigkeit in Europa. Begonnen hat alles 
+1968 mit dem Volkshochschul-Zertifikat im Fach Englisch, dem ersten standardisierten Fremdsprachen-
+test in der Geschichte der Bundesrepublik. Seitdem hat die telc gGmbH (bzw. ihre Vorgängerorganisati -
+on) durch die Neuentwicklung zahlreicher allgemeinsprachlicher und berufsorientierter Testformate die 
+testtheoretische Diskussion entscheidend geprägt. Heute hat telc ca. 50 standardisierte Sprachprüfun -
+gen in zehn Sprachen und auf allen Kompetenzstufen des Gemeinsamen europäischen Referenzrahmens 
+für Sprachen im Programm. Die Prüfungen können weltweit in mehr als 20 Ländern bei allen telc Part -
+nern abgelegt werden. Das Prüfungszentrum in Ihrer Nähe finden Sie auf unserer Website (www.telc.net).
+Was sind telc Zertifikate wert?
+Der Wert eines Sprachenzertifikats bemisst sich nach den Qualitätsstandards, die bei der Entwicklung, 
+Durchführung und Auswertung des Sprachtests angelegt werden. Alle telc Prüfungen basieren auf dem 
+handlungsorientierten Ansatz des Gemeinsamen europäischen Referenzrahmens für Sprachen und testen 
+die Fertigkeiten Lesen, Hören, Schreiben und Sprechen. telc Sprachprüfungen sind standardisiert, das 
+heißt, sie werden mit wissenschaftlich begründeten  Methoden der Testentwicklung erstellt. telc ist Vollmit-
+glied von ALTE (Association of Language Testers in Europe, www.alte.org), dem Zusammenschluss nam-
+hafter europäischer Sprachtestanbieter. Viele anerkannte öffentliche und private Bildungsträger sowie 
+Unternehmen im In- und Ausland haben telc Zertifikate schon akkreditiert und nutzen sie als Qualifikati -
+onsnachweis und Mittel der Personalauswahl. Auf jedem telc Zertifikat steht detailliert und für jeden 
+nachvollziehbar, über welche Fremdsprachenkompetenzen sein Inhaber verfügt.
+Wozu ein Übungstest?
+Zu den unverzichtbaren Merkmalen standardisierter Sprachprüfungen gehört, dass die Teilnehmerinnen 
+und Teilnehmer wissen, was von ihnen in der Prüfung erwartet wird. Deshalb informiert der Übungstest 
+über Prüfungsziele und Testaufgaben, über Prüfungszeiten und Bewertungskriterien sowie über die 
+ Modalitäten der Prüfungsdurchführung. telc Übungstests stehen zum kostenlosen Download unter  
+www.telc.net zur Verfügung. Dort finden Sie auch die Prüfungsordnung sowie eine detaillierte Be -
+schreibung der Prüfungsdurchführung.
+Wie können Sie sich informieren? 
+Wir sind sicher, dass Sie bei telc – language tests den für Ihre Sprachkompetenzen passenden Test finden. 
+Schreiben Sie uns (info@telc.net), wenn Fragen offengeblieben sind oder wenn Sie Anregungen und 
+Verbesserungsvorschläge haben. 
+Wir beraten Sie gern und freuen uns auf Ihre Nachricht.
+Geschäftsführer telc gGmbH
+Liebe Leserin, lieber Leser,
+20210406_5044-B00-010401_JC.indd   320210406_5044-B00-010401_JC.indd   3 06.04.2021   10:15:3606.04.2021   10:15:36
+
+===== PAGE 6 =====
+
+
+===== PAGE 7 =====
+5
+Inhalt
+Test
+Testformat  _________________________________________6 
+Leseverstehen ______________________________________ 8
+Sprachbausteine ____________________________________14
+Hörverstehen ______________________________________ 16
+Schriftlicher Ausdruck _______________________________19
+Mündlicher Ausdruck ________________________________22
+Informationen
+Antwortbogen S30 _________________________________ 28
+Bewertungskriterien „Schriftlicher Ausdruck“ ____________ 36
+Bewertungskriterien „Mündlicher Ausdruck“ _____________37
+Bewertungsbogen M10 ______________________________39
+Punkte und Gewichtung _____________________________ 40
+Wie läuft die Prüfung ab? ____________________________ 42
+Lösungsschlüssel ___________________________________46
+Hörtexte __________________________________________47
+20210406_5044-B00-010401_JC.indd   520210406_5044-B00-010401_JC.indd   5 06.04.2021   10:15:3606.04.2021   10:15:36
+
+===== PAGE 8 =====
+Testformat
+Subtest Ziel Aufgabentyp Punkte Zeit
+Leseverstehen
+75
+30
+90 
+Min.
+ Teil 1
+ Teil 2
+ Teil 3
+Globalverstehen
+Detailverstehen
+Selektives Verstehen
+ 5 Zuordnungsaufgaben
+ 5 Multiple-Choice-Aufgaben
+10 Zuordnungsaufgaben
+Sprachbausteine
+ Teil 1
+ Teil 2
+10 Multiple-Choice-Aufgaben
+10 Zuordnungsaufgaben
+Hörverstehen
+75
+ca. 30 
+Min. 
+Teil 1
+Teil 2
+Teil 3
+Selektives Verstehen
+Detailverstehen
+Globalverstehen
+ 5 Richtig-Falsch-Aufgaben
+10 Richtig-Falsch-Aufgaben
+ 5 Zuordnungsaufgaben
+Schriftlicher Ausdruck
+75 60 Min.Teil 1
+Teil 2
+Halbformeller Brief
+Persönliche E-Mail
+Mündlicher Ausdruck
+75 ca. 15 
+Min.
+Teil 1
+Teil 2
+Teil 3
+Kontaktaufnahme
+Gespräch über ein Thema
+Gemeinsam eine Aufgabe 
+lösen
+Prüfungsgespräch mit zwei 
+oder drei Teilnehmenden
+Teilergebnis Mündliche Prüfung
+Teilergebnis I  (Schriftliche Prüfung) 
+Teilergebnis II  (Mündliche Prüfung) 
+ 
+Gesamtergebnis
+180 
+150 
+ 
+330 100%
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+6
+telc Hungary Deutsch B1 – Übungstest 1
+20210406_5044-B00-010401_JC.indd   620210406_5044-B00-010401_JC.indd   6 06.04.2021   10:15:3606.04.2021   10:15:36
+
+===== PAGE 9 =====
+Bitte markieren Sie Ihre Lösungen auf dem Antwortbogen S30.  
+Nur die Markierungen auf dem Antwortbogen S30 werden ausgewertet.
+Bitte markieren Sie bei jeder Aufgabe nur einmal.
+Benutzen Sie einen weichen Bleistift.
+   
+Beispiel
+   
+       richtig         falsch
+a b c6
+a b c7
+a b c8
+90 Minuten  Leseverstehen und Sprachbausteine
+7
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+Leseverstehen
+telc Hungary Deutsch B1 – Übungstest 1
+20210406_5044-B00-010401_JC.indd   720210406_5044-B00-010401_JC.indd   7 06.04.2021   10:15:3706.04.2021   10:15:37
+
+===== PAGE 10 =====
+8
+90 Minuten  Leseverstehen und Sprachbausteine
+Leseverstehen
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Leseverstehen, Teil 1
+Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift.
+Sie können jede Überschrift nur einmal benutzen.
+Markieren Sie Ihre Lösungen für die Aufgaben 1–5 auf dem Antwortbogen.
+a Ampel auf Rot: Motor abstellen
+b Autofahrer telefoniert bei mehr als 180 km/h
+c Bahn mit Butterbroten angehalten
+d Frankfurter lieben Hamburger mit Marmelade
+e Gefährlicher Physik-Test: Marmelade auf den Gleisen
+f Handys an der Ampel in bestimmten Fällen erlaubt
+g Kurs: Marmeladen selbst kochen
+h Luxus-Hamburger in Englands Hauptstadt
+i Niemand will den teuersten Hamburger der Welt
+j Strafe für Filmeschauen beim Autofahren
+20210406_5044-B00-010401_JC.indd   820210406_5044-B00-010401_JC.indd   8 06.04.2021   10:15:3706.04.2021   10:15:37
+
+===== PAGE 11 =====
+90 Minuten  Leseverstehen und Sprachbausteine
+9
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+Leseverstehen
+telc Hungary Deutsch B1 – Übungstest 1
+London. Der wohl teuerste Hamburger der 
+Welt wird seit gestern in London verkauft. 
+Der Hamburger besteht aus japanischem 
+Kobe-Rindfleisch, weißen Trüffeln sowie 
+iranischem Safran und kostet umgerechnet 
+120 Euro. Das übertrifft den bisherigen 
+Welt rekordhalter in New York: Dort bot ein 
+Bistro ein edles Fleischbrötchen für rund 
+80 Euro an. „The Burger“ ist nur in einer Lon-
+doner Filiale zu haben. Bereits am Morgen 
+wurde ein Dutzend der Hamburger verkauft.
+Quelle: Die Lokalpresse
+(Zu Prüfungszwecken bearbeitet)
+1
+Bielefeld. Die Benutzung eines Handys bei 
+ausgeschaltetem Motor wird nicht mit einem 
+Bußgeld bestraft. Das geht aus einem Urteil 
+des Landgerichts Bielefeld hervor. Ein Auto -
+fahrer hatte an einer roten Ampel den Motor 
+abgestellt und mit seinem Handy telefoniert, 
+ohne die Freisprechanlage einzuschalten. Be-
+vor die Ampel auf Grün schaltete, beendete er 
+das Gespräch. Trotzdem wurde der Autofahrer 
+von einem Polizisten angehalten und bekam 
+eine Strafe von 40 Euro. Zu Unrecht, wie das 
+Gericht jetzt urteilte.
+Quelle: Nachrichtenblatt
+(Zu Prüfungszwecken bearbeitet)
+2
+Wuppertal. Drei Jungen haben mit einem Phy-
+sik-Test der besonderen Art den Bahnverkehr 
+stark gestört. Die Schüler im Alter von zehn und 
+elf Jahren hatten ihre Butterbrote und Geträn-
+kekartons auf die Gleise der S-Bahnstrecke 
+Wuppertal-Essen gelegt. „Sie wollten beob -
+achten, was passiert“, sagte die Polizei gestern 
+in Düsseldorf. Der Bahnverkehr wurde gestoppt 
+und das Trio von den Gleisen geholt. Die Polizei 
+erklärte den Jungs, wie gefährlich ihre Aktion 
+war. Mehrere Züge verspäteten sich.
+Quelle: Unser Stadtteil
+(Zu Prüfungszwecken bearbeitet)
+3
+Paris. In Frankreich hat ein junger Mann bei Tempo 200 auf einer Autobahn 
+am Steuer Filme auf DVD angeschaut. „Ich habe nicht gewusst, dass das ver-
+boten ist“, sagte der 21-jährige Pascal A. vor Gericht in Tours. Das Gericht nahm 
+ihm nicht nur den Führerschein weg, sondern beschlagnahmte auch das Auto. 
+Außerdem bekam er eine Geldstrafe von 150 Euro. Die Polizei hatte den Fahr-
+anfänger auf der Autobahn angehalten, nachdem er vorher mit über 200 Stun-
+denkilometern viel zu schnell unterwegs gewesen war. Erlaubt war nur Tempo 
+110 .
+Quelle: Welt kompakt
+(Zu Prüfungszwecken bearbeitet)
+4
+Frankfurt.  Die gebürtige Hamburgerin 
+Tanja Bauer beliefert das „Main Äppel 
+Haus Lohrberg“ schon lange mit ihren 
+Marmeladen-Variationen. Jetzt möchte sie 
+ihr Wissen und ihre Leidenschaft teilen: 
+Am Dienstag weiht sie Interessierte in ihre 
+Tricks ein. Der Kurs dauert von 18 Uhr bis 
+20 Uhr und findet im „Main Äppel Haus“ in 
+Frankfurt statt. Die Teilnahme kostet 
+15 Euro pro Person. Anmeldung ist erfor -
+derlich unter (06 10 9) 22 59 13.
+Quelle: Der Äppler
+(Zu Prüfungszwecken bearbeitet)
+5
+20210406_5044-B00-010401_JC.indd   920210406_5044-B00-010401_JC.indd   9 06.04.2021   10:15:3706.04.2021   10:15:37
+
+===== PAGE 12 =====
+10
+90 Minuten  Leseverstehen und Sprachbausteine
+Leseverstehen
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Weltreise? Lieber ein Praktikum in Kuala Lumpur!
+Umfrage unter Abiturienten: Welche Pläne gibt es für die Zeit nach der Schule? Jura-Studium sehr beliebt
+„Nachdem ich das Abitur nun bestanden habe, fühle ich mich befreit. Jetzt gehe ich einen Monat nach 
+San Francisco, um Freunde zu besuchen. Danach wartet ein Praktikum bei der Lufthansa in Kuala 
+Lumpur auf mich, weil ich Luftverkehrsmanagement studieren möchte.“ Das sagt die 19-jährige Aynur 
+Üstüner, die gerade erst ihr Abitur gemacht hat. 
+Nicht nur für Aynur, sondern auch für 85 weitere Schüler der Heinrich-Mann-Schule (HMS) und der 
+Rudolf-Steiner-Schule (RSS) fängt nun das Berufs- oder Universitätsleben an. Alle können sehr stolz  
+auf sich sein: Zweimal gab es sogar die Bestnote 1,0. Insgesamt lag der Durchschnitt bei 2,5 und war 
+damit etwas besser als im Vorjahr. Durchgefallen ist keiner, nur ein Teilnehmer hat das Abitur abge -
+brochen. Für alle Grund genug, um den Erfolg richtig zu feiern. 
+Während die Steiner-Schüler eine ganz ruhige Feier machten, drehten die Abiturienten der Heinrich-
+Mann-Schule im Bürgerhaus so richtig auf und präsentierten dem Publikum eine filmreife, fantastische 
+Show. Bilder von den beiden Partys zeigen wir ab heute in unserer Bilder-Galerie im Internet.
+Nun haben also alle ihre Zeugnisse und endlich einmal richtig ausgeschlafen. Kein Wunder: In den 
+letzten Wochen haben die Abiturienten nächtelang gelernt und gleichzeitig Abschied gefeiert – das 
+war sehr anstrengend. Aber jetzt müssen wichtige Entscheidungen getroffen werden: Eine Ausbildung 
+machen? Studieren? Oder vielleicht doch lieber eine Weltreise unternehmen? Wir haben außer Aynur 
+Üstüner noch vier weitere Abiturienten nach ihren Plänen gefragt. Hier sind ihre Antworten: 
+Christopher Hallgarten (20, RSS): „Ich bin froh, dass das Abi-
+tur vorbei ist. Nach einen kurzen Urlaub werde ich erstmal zwei 
+Praktika in Krankenhäusern machen. Danach möchte ich Medi-
+zin studieren. Am liebsten in Bayreuth, da soll es schön gemütlich 
+sein.“
+Inka Schröder  (18, RSS): „Jetzt werde ich erstmal die freien 
+Wochen bis zum Studium genießen. Wahrscheinlich wird es Jura 
+werden. Natürlich will ich später auch einige Zeit im Ausland 
+studieren. Eine Pause nach dem Abitur brauche ich nicht unbe-
+dingt, schließlich freue ich mich auf mein Studium.“
+Fabian Sänger (20, HMS): „Ich mache zunächst ein Freiwilliges 
+Soziales Jahr. Auf diese Zeit freue ich mich schon sehr. Danach 
+will ich unbedingt Sport studieren, weiß aber noch nicht, welche 
+Uni mich nehmen wird. Ich lasse mich einfach überraschen, wo-
+hin die Reise geht.“
+Alexander Michels (19, HMS): „Ich habe mich für das Fach Jura 
+entschieden und werde dafür nach München ziehen. Zuerst brau-
+che ich aber ein paar Wochen Urlaub, um mich von dem Abi-
+Stress zu erholen. Die Schule werde ich nicht vermissen!“
+Leseverstehen, Teil 2
+Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig?
+Markieren Sie Ihre Lösungen für die Aufgaben 6–10 auf dem Antwortbogen.
+20210406_5044-B00-010401_JC.indd   1020210406_5044-B00-010401_JC.indd   10 06.04.2021   10:15:3906.04.2021   10:15:39
+
+===== PAGE 13 =====
+90 Minuten  Leseverstehen und Sprachbausteine
+11
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+Leseverstehen
+telc Hungary Deutsch B1 – Übungstest 1
+6 An den beiden Schulen 
+  a haben alle teilnehmenden Schüler das Abitur bestanden.
+  b haben zwei Schüler die Note 2,5 erreicht.
+  c sind die Durchschnittsnoten gleich geblieben.
+7 Die Abiparty der Heinrich-Mann-Schule war fantastisch, weil
+  a die Abiturienten einen Film über die Party gemacht haben.
+  b die ganze Party im Internet gezeigt wurde.
+  c es eine tolle Show gab.
+8 In den letzten Wochen haben die Schülerinnen und Schüler
+  a immer nur nachts für das Abitur gelernt.
+  b lieber gefeiert als gelernt.
+  c viel zu wenig geschlafen.
+9 Inka und Alexander
+  a finden es schade, dass die Schulzeit vorbei ist.
+  b haben vor, Jura zu studieren.
+  c machen erst einmal zusammen Urlaub im Ausland.
+10 Einer der vier Abiturienten
+  a möchte in Bayreuth studieren, weil die Stadt so schön groß ist.
+  b weiß noch nicht genau, wo er studieren wird.
+  c will nach dem Freiwilligen Sozialen Jahr zwei Praktika machen. 
+20210406_5044-B00-010401_JC.indd   1120210406_5044-B00-010401_JC.indd   11 06.04.2021   10:15:3906.04.2021   10:15:39
+
+===== PAGE 14 =====
+12
+90 Minuten  Leseverstehen und Sprachbausteine
+Leseverstehen
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Leseverstehen, Teil 3
+Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende  
+Anzeige. Sie können jede Anzeige nur einmal benutzen. 
+Markieren Sie Ihre Lösungen für die Aufgaben 11–20 auf dem Antwortbogen. 
+Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x.
+11 Sie suchen zwei Stühle für Ihren Garten, möchten aber insgesamt nicht mehr 
+ als 15 € bezahlen.
+12 Sie müssen Ihren guten Teppich reinigen lassen und suchen eine Firma mit langjähriger 
+ Erfahrung.
+13 Sie haben Geburtstag und möchten mit Ihren Gästen etwas Besonderes machen: 
+ abends in den Zoo gehen.
+14 Sie sind gerade umgezogen und möchten sich eine neue Waschmaschine kaufen. 
+15 Die Tochter Ihrer Nachbarin will später einmal Tierärztin werden und sucht einen Job 
+ für die Sommerferien. Geben Sie ihr einen Tipp. 
+16 Kindergeburtstag! Ihr kleiner Sohn wird fünf. Sie möchten ihn und seine Freunde 
+ ins Kino einladen.
+17 Ein guter Freund hat ein Aquarium. Schenken Sie ihm etwas für sein Hobby. 
+18 Sie bekommen mitten in der Nacht starke Kopfschmerzen und brauchen 
+ schnell Tabletten. 
+19 Ihre Kinder möchten gern ein Haustier. Sie haben nichts dagegen, es soll aber ein Tier 
+ aus dem Tierheim sein.
+20 Sie richten Ihr Schlafzimmer neu ein und suchen einen Kleiderschrank aus Skandinavien.
+20210406_5044-B00-010401_JC.indd   1220210406_5044-B00-010401_JC.indd   12 06.04.2021   10:15:3906.04.2021   10:15:39
+
+===== PAGE 15 =====
+90 Minuten  Leseverstehen und Sprachbausteine
+13
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+Leseverstehen
+telc Hungary Deutsch B1 – Übungstest 1
+Neueröffnung
+LADIĆ  Teppichreinigung
+Wir waschen Ihre Teppiche!
+Unsere Teppichwäsche ist das 
+Beste, was Sie für Ihre wertvol -
+len Teppiche tun können.
+– Teppich-Wäsche
+– Orientteppich-Handwäsche
+– Teppichreparaturen
+– KOSTENFREIE ABHOLUNG
+Frankfurt (06 9)56 00 08 10
+www.ladic-teppich.com
+SUCHE
+Wohnung oder Haus 
+mit Balkon/Garten, 
+WG-tauglich mit 
+tierlieben Menschen. 
+Du hast Platz? Dann 
+hole mich aus dem 
+Heim.
+Tierschutzverein Langen / Egelsbach e.V. 
+Dieburger Str. 56 a, 63225 Langen
+Fon: 06 10 3/92 95 32 Fax: 06 10 3/45 92 62
+Deutscher Tierschutzbund e.  V.
+NOTDIENSTE
+APOTHEKEN
+Goethe-Apotheke,  Neu-Isen-
+burg, Bahnhofstr. 173, 
+Tel: 06 00 2/77 12 01. 
+Löwen-Apotheke,  Langen, 
+Bahnstr. 31, 
+Tel.: 06 11 39 09 81
+ÄRZTE
+Ärztlicher Notdienst: zu 
+erfahren über den Anrufbeant -
+worter des Hausarztes.
+Tierärztlicher Notdienst:  
+Dr. Thomas Würz, Neu-Isenburg, 
+Tel.: 06 00 2/31 85 5.
+FLOHMARKT AKTUELL
+Eckcouch,  6-Sitzer, braun/beige, Hocker, Couchtisch, 
+25,00 €, Tel. 06 18 2-31 50
+Koffer Stratic m. Rollen (alte Form), 65x47x13cm, 
+(erweiterbar), 15,00 €, Tel. 07 05 4-88 46 2
+Gartenstühle  blau, 2 Stück mit hoher Lehne, klappbar 
+zus. für nur 13 €, Tel. 06 08 3/29 01 33 
+Rucksäcke  von 5–15,00 € zu verkaufen, Tel.-Nr. 
+06 68 1/50 05 7
+Kinderhüpfpferd  „Rody“ rot 10,– €, Tel. 
+06 17 1/94 44 0
+Sideboard  Eiche hell H 74, B 198 und T 42 mit 3 
+Türen und 4 Schubl. für 25 €, Tel. 06 07 4/13 98
+Waschmaschine,  2 Jahre alt, wie neu, 150 EUR für 
+Selbstabholer, Tel.: 06 10 2-84 40 3 
+Exotische Fische, gesunde 
+Japan-Kois, Aquarien-Zubehör!
+Aquarien-Möbel
+Süß- und Meerwasserfische 
+Terraristik
+PROFI-ZOO-WERNER
+Dorfelder Str. 50 – Tel. 06 03 1 – 
+28 42 0
+61169 Friedberg-Dorheim 
+www.profi-zoo-werner.de
+Der Zoo sucht 
+Pferdefreunde
+Frankfurt. Der Zoo sucht für 
+den Sommer tierliebe und 
+pferdekundige Personen, die 
+täglich zwei Stunden lang 
+das Ponyreiten für Kinder 
+betreuen. 
+Weitere Informationen – 
+auch zum Honorar – hat 
+Erwin May, 
+Telefon: 47 46 81 28
+Alte Küche?
+Wir modernisieren preiswert an einem Tag!
+Sieht man Ihrer Küche die Jahre an,  
+aber zum Wegwerfen ist sie zu schade? 
+PORTE hat die Lösung: Alte Küchen 
+wieder neu und modern mit neuen Fronten 
+nach Maß!
+Fordern Sie  
+unseren Gratiskatalog an.
+PORTE-Ausstellungs-Center
+Assar-Gabrielsson-Straße
+63128 Dietzenbach-Steinberg
+Tel. 06 07 4 – 30 67 27 
+www.porte-kuechen.de
+PORTE
+Europas Renovierer Nr.  1
+CINEMAXX  Offenbach
+Der Filmpalast in der Berliner Straße 210
+Aktuelles Programm
+Kartenreservierung: 01 80 5-24 63 62 99
+(0,14 EUR/Min., 0,50 EUR Aufschlag/
+Ticket), kostenlose Onlinereservierung: 
+www.cinemaxx.de
+Bank Job ab 12
+17:50, 20:20 Uhr, Fr./Sa. auch 23:00 Uhr
+Die Insel der Abenteuer ab 6
+15:10, 17:40, So. auch 12:30 Uhr
+The Happening ab 16
+17:30, 20:00 Uhr, Fr./Sa. auch 22:40 Uhr
+Indiana Jones ab 12
+15:00, 17:10 (außer Mo.), 20:00 (außer Mi.), 
+Fr./Sa. auch 23:00 Uhr
+Penelope ab 6
+So. 12:40 Uhr
+Kirschblüten ab 12
+Nur montags 17 Uhr
+Verliebt in die Braut ab 12
+Sa. / So. 15:30 Uhr
+Führung
+Zoo Ffm: 19:30 Uhr, Nächtliche 
+Expeditionen mit Lagerfeuer, Tel.: 
+069/22 34 77 12
+Konzert
+Innenstadt Idstein: Jazzfestival, 62 Bands, 
+10 Bühnen, www.idstein-jazzfestival.de .
+Spritzenhaus, Ffm: 21 Uhr, „The Time 
+Bandits“
+Oper
+Alte Oper, Ffm: 20 Uhr, „Tanguera“, 
+Tel.: 069/21 00-60 0.
+Oper, Ffm: 19:30 Uhr, „Fidelio“, Tel.: 
+069/31 3-48 09 9
+Schauspiel
+Die Komödie, Ffm: 20 Uhr, „Bitte nicht 
+stören“, Ron Clark, Sam Bobrick, Tel.: 
+069/39 55 80
+Fritz-Rémond-Theater im Zoo: 20 Uhr, 
+„Der Kontrabass“, Patrick Süßkind, Tel.: 
+069/546266
+Volkstheater, Ffm: 20 Uhr, „Volpone oder 
+Der Fuchs“, Ben Johnson, Tel.: 
+069/39 96 09
+Ihr freundliches Fachgeschäft für
+dänische und schwedische Möbel
+POWALLA
+Frankfurt, Gr. Friedberger Str. 13–17
+Tel. 069 39 93 73
+Import aus Skandinavien 
+Möbel nach Maß, eigene Werkstatt
+gut – schnell – preiswert
+50 Jahre Erfahrung
+BIO Handwäsche
+Teppichreinigung
+Unser Dauerangebot:
+• Kontrollieren 
+• Waschen 
+• Spülen
+• Trocknen nur 7 € pro m²
+Kostenloser Abhol- und Liefer -
+service im Umkreis von 100 km.
+Teppichreparaturen aller Art!
+PAULOWITSCH Dietzenbach
+Tel.: 06 07 4 – 44 12 47
+i
+e
+l
+h
+k Wer will mich haben?
+Elvis (1) hat bereits die 
+Schattenseiten des Lebens 
+kennen lernen müssen.  
+Sein Besitzer hat den 
+freundlichen Hund aus  - 
+gesetzt. Der Beagle ist ein 
+unkomplizierter und idealer Freund einer Familie mit 
+größeren Kindern.  
+Telefon 464099 (von privat)
+j
+g 
+d f 
+b a 
+ c 
+20210406_5044-B00-010401_JC.indd   1320210406_5044-B00-010401_JC.indd   13 06.04.2021   10:15:4106.04.2021   10:15:41
+
+===== PAGE 16 =====
+90 Minuten  Leseverstehen und Sprachbausteine
+14
+Sprachbausteine
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Sprachbausteine, Teil 1
+Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig?
+Markieren Sie Ihre Lösungen für die Aufgaben 21–30 auf dem Antwortbogen.
+21 a aus
+ b durch
+ c von
+22 a eine
+ b einen
+ c einer
+23 a dich
+ b dir
+ c sich
+24 a aufgeregt
+ b aufregend
+ c aufzuregen
+25 a obwohl
+ b weil
+ c zwar
+26 a Im
+ b In
+ c Während
+27 a hätte
+ b würde
+ c wurde
+28 a können
+ b müssen
+ c sollen
+29 a damit
+ b davon
+ c dazu
+30 a wiederfinden
+ b wiedergefunden
+ c wiederzufinden
+Hallo Nikolas, 
+in knapp einer Woche ist es so weit: Unsere spanische Theatergruppe „Los Mutantes“ geht auf 
+große Tour   21    Deutschland und Spanien mit dem Stück „Niebla“ (Nebel). 
+Wir planen, mindestens 30 Vorstellungen zu geben und das mit so   22    bunt gemisch -
+ten Gruppe aus zehn (!!) Ländern. Am 7.  April beginnen wir unsere Theaterreise  
+an der Uni von Alicante/Spanien. Du kannst   23    denken, dass ich als Nicht -
+muttersprachlerin sehr   24    bin, dort vor spanischem Publikum zu spielen,  
+  25    ich ja fließend und fast ohne Akzent Spanisch spreche. 
+  26    Herbst steht vielleicht auch meine alte „Wahlheimatstadt“ Barcelona  
+auf dem Programm, wie gerne   27    ich euch alle wiedersehen! Ohne eure Hilfe hätte 
+ich die Sprache niemals so gut lernen   28   . Ich denke oft an unsere multikulturelle 
+Wohngemeinschaft: das gemeinsame Kochen, die tollen Feste … Ein bisschen   29   habe 
+ich jetzt in der Theatergruppe   30   .
+Liebe Grüße auch an deine Mitbewohner
+schickt dir 
+Sarah
+20210406_5044-B00-010401_JC.indd   1420210406_5044-B00-010401_JC.indd   14 06.04.2021   10:15:4106.04.2021   10:15:41
+
+===== PAGE 17 =====
+90 Minuten  Leseverstehen und Sprachbausteine
+15
+Sprachbausteine
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Sprachbausteine, Teil 2
+Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o.  
+Jedes Wort passt nur einmal.
+Markieren Sie Ihre Lösungen für die Aufgaben 31–40 auf dem Antwortbogen.
+a ALS
+b BALD
+c BEIDE
+d DARUM
+e DIE
+f DURFTE
+g ERST
+h HÄTTE
+i KENNT
+j MUSSTE
+k SCHON
+l WÄRE
+m WENN
+n WISST
+o ÜBERHAUPT
+Hallo Benny, hallo Verena,
+diese kurze Notiz habe ich gestern im Internet gefunden und   31    gleich an 
+euch   32    denken. Es waren doch wunderbare Abende,   33    wir im letz -
+ten Urlaub in Griechenland verbracht haben. Eure Lieder und Bennys tolles Gitarrenspiel 
+sind mir in guter Erinnerung geblieben. Wie   34    es, hättet ihr nicht mal Lust, bei 
+so einem Songwettbewerb mitzumachen? 
+Ich kenne die Burg Tanneck   35    seit meiner Kindheit, als mich meine musikbe -
+geisterten Eltern zu den Festivals mitgenommen haben. Was ganz wichtig ist: Dieser 
+Songwettbewerb hat   36    nichts mit Kommerz und Vermarktung zu tun, wie man 
+es sonst aus dem Fernsehen   37   . 
+Es geht nur   38   , Spaß zu haben und zu singen! Schon allein die romantische 
+Burg ist eine Reise wert, auch   39    ihr nur den anderen Sängern zuhören wollt. 
+Lasst   40    was von euch hören!!!
+Bis dann, liebe Grüße aus Saarbrücken
+Astrid
+Songwettbewerb auf der Burg Tanneck
+vom 5. bis 7. September 
+Der Songwettbewerb findet statt für  
+– Sologesang
+– Sologesang mit Instrument
+– Gruppengesang (2–5 Teilnehmer)
+Professionelle Musiker dürfen nicht teilnehmen.
+Informationen zur Anmeldung und zum Ort unter: 
+www.burg-tanneck.de
+20210406_5044-B00-010401_JC.indd   1520210406_5044-B00-010401_JC.indd   15 06.04.2021   10:15:4106.04.2021   10:15:41
+
+===== PAGE 18 =====
+16
+ca. 30 Minuten Hörverstehen
+Hörverstehen
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Hörverstehen, Teil 1
+Sie hören nun fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören die Texte zweimal. 
+Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. 
+Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 41–45. 
+Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.
+41 Sie müssen in Basel einen anderen Zug nehmen. 
+42 Bayern München hat gewonnen.
+43 Sie sollen die Praxis unter der Nummer 31 45 69 anrufen. 
+44 Ihr Flug wird wegen Schlechtwetters über Wien umgeleitet.
+45 Ihr Freund kann sich erst zwei Stunden später mit Ihnen treffen.
+20210406_5044-B00-010401_JC.indd   1620210406_5044-B00-010401_JC.indd   16 06.04.2021   10:15:4106.04.2021   10:15:41
+
+===== PAGE 19 =====
+ca. 30 Minuten Hörverstehen
+17
+Hörverstehen
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Hörverstehen, Teil 2
+Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. 
+Sie hören das Gespräch zweimal. 
+Entscheiden Sie beim Hören, ob die Aussagen 46-55 richtig oder falsch sind. Markieren Sie Ihre Lösungen 
+auf dem Antwortbogen bei den Aufgaben 46-55. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich 
+falsch auf dem Antwortbogen.
+Lesen Sie jetzt die Aufgaben 46-55. Sie haben dazu eine Minute Zeit.
+46 Der Verein „Bücherwurm“ besteht seit ungefähr zwei Jahren.
+47 Die Bücherrunde schreibt jeden Monat kurze Kritiken über neue Bücher. 
+48 Der Verein bietet seinen Mitgliedern die Möglichkeit, sich mit Autoren zu unterhalten.
+49 Zur Kindergruppe kommen etwa drei bis zehn Kinder.
+50 Die Mitglieder bezahlen regelmäßig einen Beitrag.
+51 Die Autoren bekommen vom Verein eine kleine finanzielle Unterstützung.
+52 Am Anfang war der Verein nur für Frauen geplant.
+53 Der Verein hat jetzt mehr männliche als weibliche Mitglieder.
+54 Frau Schwaiger wünscht sich mehr Vereinsmitglieder aus künstlerischen Berufen.
+55 Frau Schwaiger hat kaum Zeit für ihre Hobbys.
+20210406_5044-B00-010401_JC.indd   1720210406_5044-B00-010401_JC.indd   17 06.04.2021   10:15:4106.04.2021   10:15:41
+
+===== PAGE 20 =====
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+18
+ca. 30 Minuten Hörverstehen
+Hörverstehen
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Hörverstehen, Teil 3
+Sie hören jetzt ein Radiointerview. Mehrere Personen sagen ihre Meinung zu einem Thema. Sie hören dieses 
+Interview nur einmal. Entscheiden Sie beim Hören, welche Aussage a–f am besten die Meinungen 56–60 
+wiedergibt. 
+Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 56–60.
+ 
+Lesen Sie jetzt die Aufgaben 56–60. Sie haben dazu 30 Sekunden Zeit.
+Beispiel: 
+Monika meint, dass …
+… wir bald nicht mehr selber fahren müssen.
+56 Kristin meint, dass … 
+57 Alex meint, dass …
+58 Julius meint, dass … 
+59 Sofie meint, dass …
+60 Ben meint, dass …
+ a … am Arbeitsplatz viel mehr Technik benutzt werden wird.
+ 
+ b … die Art, wie wir lernen, sich verändern wird. 
+ c … die elektronischen Geräte immer kleiner werden. 
+ d … jeder entweder einen Laptop oder ein Tablet besitzen wird. 
+ e … Technik zwar viele Nachteile, aber auch Vorteile hat. 
+ f … wir Zeiten ohne Telefone, Fernsehen und Computer brauchen werden.
+20210406_5044-B00-010401_JC.indd   1820210406_5044-B00-010401_JC.indd   18 06.04.2021   10:15:4106.04.2021   10:15:41
+
+===== PAGE 21 =====
+Der nächste T estteil ist  Schreiben.
+Für diesen T estteil stehen Ihnen insgesamt 60 Minuten zur Verfügung.
+Es gibt zwei Aufgaben.
+Sie müssen beide Aufgaben lösen.
+60 Minuten  Schriftlicher Ausdruck
+19
+Schriftlicher Ausdruck
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+20210406_5044-B00-010401_JC.indd   1920210406_5044-B00-010401_JC.indd   19 06.04.2021   10:15:4106.04.2021   10:15:41
+
+===== PAGE 22 =====
+20
+60 Minuten  Schriftlicher Ausdruck
+Schriftlicher Ausdruck
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Schriftlicher Ausdruck, Aufgabe 1
+Eine Freundin hat Ihnen den folgenden Brief geschrieben:
+Bevor Sie den Brief schreiben, überlegen Sie sich eine passende Reihenfolge der Punkte, eine 
+ passende Einleitung und einen passenden Schluss. Vergessen Sie nicht Datum und Anrede.
+Schreiben Sie mindestens 100 Wörter.
+Antworten Sie auf den Brief. Schreiben Sie etwas zu den folgenden Punkten:
+• Hotel / Übernachtungsmöglichkeit
+• Vorschlag zum Treffen
+• Reaktion auf Maras neuen Freund
+• Warum Sie lange nicht geschrieben haben
+... , den ... 
+Liebe(r) …
+wie geht es Dir? Warum hast Du in den letzten Wochen nicht mehr geschrieben? Leider 
+haben wir uns ja auch schon sehr lange nicht mehr gesehen. Doch das kann sich bald ändern. 
+Mein neuer Freund und ich haben in zwei Wochen Urlaub und möchten eine Reise mit dem 
+Auto machen.
+Dabei möchten wir Dich auch gerne treffen. Schließlich möchte ich Dir ja auch meinen Freund 
+vorstellen. Vielleicht hast Du eine Idee, wo wir uns treffen könnten. Kannst Du uns auch ein 
+schönes Hotel bei Euch in der Nähe empfehlen? Antworte mir bald!
+Herzliche Grüße
+Mara
+20210406_5044-B00-010401_JC.indd   2020210406_5044-B00-010401_JC.indd   20 06.04.2021   10:15:4106.04.2021   10:15:41
+
+===== PAGE 23 =====
+60 Minuten  Schriftlicher Ausdruck
+21
+Schriftlicher Ausdruck
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Schriftlicher Ausdruck, Aufgabe 2
+Sie wollen mit einem Freund/einer Freundin ein Konzert besuchen.
+Schreiben Sie eine kurze E-Mail an Ihre/n Freund/in und schlagen vor, was Sie gerne machen wollen und 
+warum.
+Schreiben Sie mindestens 60 Wörter.
+20210406_5044-B00-010401_JC.indd   2120210406_5044-B00-010401_JC.indd   21 06.04.2021   10:15:4106.04.2021   10:15:41
+
+===== PAGE 24 =====
+22
+ca. 15 Minuten Mündlicher Ausdruck
+Mündlicher Ausdruck
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Mündliche Prüfung
+Aufbau der Prüfung
+Vorbereitung 20 Minuten 
+Teil 1 Kontaktaufnahme ca. 3 Minuten 
+Teil 2 Gespräch über ein Thema ca. 6 Minuten 
+Teil 3 Gemeinsam eine Aufgabe lösen ca. 6 Minuten
+Vorbereitung (20 Minuten)
+Im Vorbereitungsraum erhalten die Teilnehmerinnen bzw. Teilnehmer alle Aufgabenblätter. Um sich auf die 
+Prüfung vorzubereiten, haben sie 20 Minuten Zeit.
+Die Teilnehmenden dürfen sich während der Vorbereitungszeit Notizen machen, die sie im Prüfungsge -
+spräch verwenden können. Dazu werden vom Prüfungszentrum gestempelte Blätter zur Verfügung gestellt, 
+die im Vorbereitungsraum bereitliegen müssen. Für ihre Vorbereitungen verwenden die Teilnehmenden 
+ausschließlich diese gestempelten Blätter. Auf den Aufgabenblättern dürfen keine Notizen gemacht wer-
+den. Die Teilnehmenden dürfen lediglich ihre Notizen in den Prüfungsraum mitnehmen. Während der 
+Prüfung sollten diese nicht vom Blatt abgelesen werden. Im Vorbereitungsraum muss eine Aufsichtsperson 
+sicher stellen, dass die Teilnehmenden während der Vorbereitungszeit nicht miteinander reden und keine 
+Hilfsmittel wie Wörterbücher, Handys oder sonstige elektronische Geräte etc. benutzen.
+Worauf kommt es in den Prüfungsteilen an?  
+Teil 1: Kontaktaufnahme (ca. 3 Minuten)
+Im ersten Teil der Mündlichen Prüfung haben die Teilnehmenden die Gelegenheit, sich mit ihrer Ge -
+sprächspartnerin bzw. ihrem Gesprächspartner bekanntzumachen. Sie sollen über sich erzählen und der 
+Gesprächspartnerin bzw. dem -partner Fragen stellen. Die Stichpunkte auf dem Aufgabenblatt dienen zur 
+Orientierung, wobei die Teilnehmenden auch über andere Themen sprechen können. Die Prüfenden kön-
+nen ein zusätzliches Thema, das nicht auf dem Aufgabenblatt steht, ansprechen.
+Teil 2: Gespräch über ein Thema (ca. 6 Minuten)
+Im zweiten Teil der Mündlichen Prüfung haben die Teilnehmenden unterschiedliche Aufgaben  blät ter zu 
+einem Thema. Zunächst informieren sie einander über diese Meinungen. Danach tauschen sie sich über 
+das Thema aus, wobei sie auch über ihre eigenen Erfahrungen berichten und ihre Ansichten äußern sollen.
+Teil 3: Gemeinsam eine Aufgabe lösen (ca. 6 Minuten)
+Im letzten Teil der Mündlichen Prüfung sollen die Teilnehmenden gemeinsam ein vorgegebenes Vorhaben 
+(Veranstaltung, Feier, Konzert, Ausstellung, Sportereignis etc.) organisieren. Dabei sollen sie selbst Ideen 
+und Vorschläge einbringen und auf Vorschläge reagieren. Sie sollen klären, was zu tun ist und wer welche 
+Aufgabe übernimmt.
+Was wird von den Teilnehmerinnen und Teilnehmern erwartet?
+Die Teilnehmenden sollen so miteinander reden und auf die Äußerungen der Partnerin oder des Partners 
+eingehen, dass ein möglichst lebendiges und authentisches Gespräch entsteht. Nachfragen und gegen -
+seitige Hilfestellung werden positiv bewertet.
+20210406_5044-B00-010401_JC.indd   2220210406_5044-B00-010401_JC.indd   22 06.04.2021   10:15:4106.04.2021   10:15:41
+
+===== PAGE 25 =====
+ca. 15 Minuten Mündlicher Ausdruck
+23
+Mündlicher Ausdruck
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Teilnehmende/r A/B/(C)
+Teil 1: Kontaktaufnahme
+Unterhalten Sie sich mit Ihrer Partnerin bzw. Ihrem Partner über folgende Themen:
+• Name
+• woher sie oder er kommt
+• wie sie oder er wohnt (Wohnung, Haus, Garten …)
+• Familie
+• wo sie oder er Deutsch gelernt hat
+• was sie oder er macht (Schule, Studium, Beruf …)
+• Sprachen (welche? wie lange? warum?)
+Die Prüfenden können außerdem noch weitere Fragen stellen.
+Mögliche Zusatzthemen für Prüfende sind
+– wie er oder sie das Wochenende verbringt
+– welche Hobbys er oder sie hat
+20210406_5044-B00-010401_JC.indd   2320210406_5044-B00-010401_JC.indd   23 06.04.2021   10:15:4206.04.2021   10:15:42
+
+===== PAGE 26 =====
+24
+ca. 15 Minuten Mündlicher Ausdruck
+Mündlicher Ausdruck
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Teilnehmende/r A
+Teil 2: Gespräch über ein Thema
+Sie haben in einer Zeitschrift etwas zum Thema „Ausziehen und alleine wohnen“ gelesen. 
+Berichten Sie Ihrer Partnerin bzw. Ihrem Partner, welche Informationen Sie haben.
+Ihre Partnerin bzw. Ihr Partner hat zum gleichen Thema andere Informationen und berichtet auch darüber.
+Unterhalten Sie sich danach über das Thema. Erzählen Sie von persönlichen Erfahrungen, stellen Sie Fragen 
+und reagieren Sie auf die Fragen Ihrer Partnerin bzw. Ihres Partners. 
+Lukas Bauer (18 Jahre, Auszubildender)
+„Pünktlich zu meinem 18. Geburts-
+tag bin ich ausgezogen. Ich habe 
+nun eine kleine Wohnung mit einem 
+Zimmer, einer Küche und einem 
+Bad. Zum Glück ist sie nicht so 
+teuer. Meine Eltern wollten eigent-
+lich nicht, dass ich ausziehe. Sie 
+sagten, ich solle erst meine Ausbil-
+dung beenden. Aber ich habe sie 
+überzeugt, dass ich meine Freiheit 
+brauche. Ich möchte endlich auf 
+eigenen Beinen stehen.“
+Ausziehen und alleine wohnen
+20210406_5044-B00-010401_JC.indd   2420210406_5044-B00-010401_JC.indd   24 06.04.2021   10:15:4206.04.2021   10:15:42
+
+===== PAGE 27 =====
+ca. 15 Minuten Mündlicher Ausdruck
+25
+Mündlicher Ausdruck
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Teilnehmende/r B 
+Teil 2: Gespräch über ein Thema
+Sie haben in einer Zeitschrift etwas zum Thema „Ausziehen und alleine wohnen“ gelesen. 
+Berichten Sie Ihrer Partnerin bzw. Ihrem Partner, welche Informationen Sie haben.
+Ihre Partnerin bzw. Ihr Partner hat zum gleichen Thema andere Informationen und berichtet auch darüber.
+Unterhalten Sie sich danach über das Thema. Erzählen Sie von persönlichen Erfahrungen, stellen Sie Fragen 
+und reagieren Sie auf die Fragen Ihrer Partnerin bzw. Ihres Partners. 
+„Meine Eltern hätten gar nichts dagegen, dass ich ausziehe. Sie würden mir sogar Geld für 
+die Miete geben. Aber was soll ich denn allein in einer kleinen, ungemütlichen Wohnung? Im 
+Haus meiner Eltern habe ich doch viel mehr Platz. Dort habe ich nicht nur mein eigenes 
+Zimmer, sondern auch die anderen Räume und den Garten. Das ist doch viel bequemer!“
+Jenny Waldrich (21 Jahre, Studentin)
+Ausziehen und alleine wohnen
+20210406_5044-B00-010401_JC.indd   2520210406_5044-B00-010401_JC.indd   25 06.04.2021   10:15:4306.04.2021   10:15:43
+
+===== PAGE 28 =====
+26
+ca. 15 Minuten Mündlicher Ausdruck
+Mündlicher Ausdruck
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Teilnehmende/r C
+Teil 2: Gespräch über ein Thema
+Sie haben in einer Zeitschrift etwas zum Thema „Ausziehen und alleine wohnen“ gelesen. 
+Berichten Sie Ihrer Partnerin bzw. Ihrem Partner, welche Informationen Sie haben.
+Ihre Partnerin bzw. Ihr Partner hat zum gleichen Thema andere Informationen und berichtet auch darüber.
+Unterhalten Sie sich danach über das Thema. Erzählen Sie von persönlichen Erfahrungen, stellen Sie Fragen 
+und reagieren Sie auf die Fragen Ihrer Partnerin bzw. Ihres Partners. 
+Ausziehen und alleine wohnen
+David Sell (20 Jahre, Student)
+„Eigentlich wollte ich gar nicht ausziehen, denn bei meinen Eltern habe ich mich wohlgefühlt. 
+Aber ich musste zum Studieren in eine andere Stadt ziehen und mir dort eine Wohnung 
+suchen. Zuerst fiel es mir schwer, mich um alles selbst zu kümmern. Waschen, kochen oder 
+putzen musste ich zuhause nie! Mittlerweile bin ich froh, allein zu wohnen. Ich bin nämlich 
+viel selbständiger geworden.“
+20210406_5044-B00-010401_JC.indd   2620210406_5044-B00-010401_JC.indd   26 06.04.2021   10:15:4406.04.2021   10:15:44
+
+===== PAGE 29 =====
+ca. 15 Minuten Mündlicher Ausdruck
+27
+Mündlicher Ausdruck
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+© telc gGmbH, Frankfurt a. M., telc Deutsch B1, 2021
+telc Hungary Deutsch B1 – Übungstest 1
+Teilnehmende/r A/B/(C)
+Teil 3: Gemeinsam eine Aufgabe lösen
+Gemeinsam mit den anderen Teilnehmern Ihres Deutschkurses wollen Sie einen Ausflug auf den  höchsten 
+Berg Deutschlands machen: die Zugspitze in den Alpen. Sie und Ihre Partnerin bzw. Ihr Partner haben sich 
+bereit erklärt, die Organisation zu übernehmen. Planen Sie gemeinsam den Ausflug.  Sie haben sich schon 
+diese Liste gemacht.
+– Wie reisen? Bus? Bahn?
+– Übernachten?
+– Im Reisebüro fragen?
+– Spezielle Kleidung einpacken?
+– Wer übernimmt welche Aufgabe?
+– Kosten?
+Entscheiden Sie zuerst, was Sie machen möchten und warum. 
+Tragen Sie Ihrem Partner Ihre Ideen vor und begründen Sie sie.
+Reagieren Sie auf die Ideen Ihres Partners bzw. Ihrer Partnerin und die Begründungen.
+Einigen Sie sich auf einen gemeinsamen Programmvorschlag.
+20210406_5044-B00-010401_JC.indd   2720210406_5044-B00-010401_JC.indd   27 06.04.2021   10:15:4506.04.2021   10:15:45
+
+===== PAGE 30 =====
+© telc gGmbH   # 10 44-S30 -0 0000 1
+www.telc.netAntwortbogen S30
+DEUTSCH B1
+6264348003
+Geburtsort  ·  Pl ace of Bi rth  ·  Luga r de nacim ie nto  ·  Li eu de  naissance  ·  Luogo di nascita  ·  Doğu m yeri  ·  /uni041C/uni0435/uni0441/uni0442/uni043E /uni0440/uni043E/uni0436/uni0434/uni0435/uni043D/uni0438/uni044F  
+. .
+Pr üfung sdat um  ·  Da te  of Exa mination  ·  Fecha del examen  ·  Da te  d ’ex amen  ·  Data dell’esame  ·  Sınav tarihi  ·  /uni0414a/uni0442/uni0430 /uni044D/uni043A/uni0437/uni0430/uni043C/uni0435/uni043D/uni0430
+. .2 0 1 6 0 7 1 7
+. .
+Geburt sdatum  ·  Date of Birth   ·  Fe cha de naci mi ento  ·  Date de na issa nce  ·  Data di  na sc ita  ·  Doğu m tari hi  ·  /uni0414/uni0435/uni043D/uni044C /uni0440/uni043E/uni0436/uni0434/uni0435/uni043D/uni0438/uni044F  
+. .19 95 0 42 3
+Beispiel: 23. April 1995
+Example: 23 April 1995
+Example: 17 July 2016
+Beispiel: 17. Juli 2016
+Familienname  ·  Surnam e  ·  Ap ellid o  ·  No m  ·  Cognome   ·  Soyadı  ·  /uni0424/uni0430/uni043C/uni0438/uni043B/uni0438/uni044F
+Vorname  ·  First Na me  ·  Nombre  ·  Prénom  ·  Nome  ·  Adı  ·  /uni0418/uni043C/uni044F  ·   
+001 - Deut sch 
+002 - English 
+003 - Fr ançais  
+004 - Esp añol 
+005 - It aliano  
+006 - Português  
+007-  Magyar  
+008-  Polski  
+009 - 
+010-  Ce ský jazyk 
+011 - Türkçe 
+- 012
+013
+000-  andere/othe r
+Mu tterspra che  ·  First Language   ·  Le ngua materna   ·  Langue maternel le  ·  Ma drelin gua  ·  An adili  ·  /uni0420/uni043E/uni0434/uni043D/uni043E/uni0439 /uni044F/uni0437/uni044B/uni043A  
+mä nnlich  ·  ma le  ·  mascul in o  ·  mas culin  ·  m aschile  ·  er kek  ·  /uni043C/uni0443/uni0436/uni0441/uni043A/uni043E/uni0439  
+weibli ch  ·  female  ·  femeni no  ·  fé minin  ·  femminile   ·  kadın  ·  /uni0436e/uni043D/uni0441/uni043A/uni0438/uni0439  
+Geschlecht  ·  Sex  ·  Sexo  ·  Sexe  ·  Sesso  ·  Cinsiyeti  ·  /uni041F/uni043E/uni043B  
+Prüfun gsze ntru m  ·  Ex ami nation Ce nt re   ·  Ce ntro ex ami nador   ·  Cent re  d ’ex am en  ·  Cent ro  d’ esame   ·  Sınav me rk ez i  ·  /uni042D/uni043A/uni0437/uni0430/uni043C/uni0435/uni043D/uni0430/uni0446/uni0438/uni043E/uni043D/uni043D/uni043E/uni0435 /uni0443/uni0447/uni0440/uni0435/uni0436/uni0434/uni0435/uni043D/uni0438/uni0435  
+/uni0420/uni0443/uni0441/uni0441/uni043A/uni0438/uni0439 /uni044F/uni0437/uni044B/uni043A - ≹䈝
+104 4
+20161011_1044-S30-000001_HF.indd   1 11.10.2016   14:11:4920210406_5044-B00-010401_JC.indd   2820210406_5044-B00-010401_JC.indd   28 06.04.2021   10:15:4506.04.2021   10:15:45
+
+===== PAGE 31 =====
+. .
+ab c
+ab c
+ab c
+ab c
+ab c
+ab c
+ab c
+ab c
+ab c
+ab c
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+Sprachbausteine
+ab cd ef gh ij kl mn o
+ab cd ef gh ij kl mn o
+ab cd ef gh ij kl mn o
+ab cd e f gh ij kl mn o
+ab cd ef gh ij kl mn o
+ab cd e f gh ij kl mn o
+ab cd ef gh ij kl mn o
+ab cd ef gh ij kl mn o
+ab cd ef gh ij kl mn o
+ab cd ef gh ij kl mn o
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+ab cd ef gh ij klx abc de fg hi jk lx
+Schriftliche Prüfung
+Leseverstehen
+11
+22
+33
+44
+55
+66
+77
+88
+99
+10 10
+1111
+2121
+1313
+4141
+1515
+16
+17
+18
+19
+20
+17
+18
+19
+20
+16
+1
+ab cd ef gh ij kl x
+ab cd ef gh ij kl x
+ab cd ef gh ij kl x
+ab cd ef gh ij kl x
+abc de fg hi jk lx
+abc de fg hi jk lx
+abc de fg hi jk lx
+abc de fg hi jk lx
+SNT MNT S Q P
+ab cd ef gh ij
+ab cd ef gh ij
+ab cd ef gh ij
+ab cd ef gh ij
+ab cd ef gh ij
+ab c
+ab c
+ab c
+ab c
+ab c
+Bitte trennen Sie nach „Leseverstehen“ und „Sprachbausteine“ dieses Blatt ab
+und geben Sie es der Prüfungsaufsicht.
+S30 – Seite 2
+1044
+7345348004
+2
+20161011_1044-S30-000001_HF.indd   2 11.10.2016   14:11:5220210406_5044-B00-010401_JC.indd   2920210406_5044-B00-010401_JC.indd   29 06.04.2021   10:15:4606.04.2021   10:15:46
+
+===== PAGE 32 =====
+Bitte trennen Sie nach „Hörverstehen“ dieses Blatt ab und geben Sie es der
+Prüfungsaufsicht.
+S30 – Seite 3
+Hörverstehen3
+41
+42
+43
+44
+45
++–
++–
++–
++–
++–
+41
+42
+43
+44
+45
+51
+52
+53
+54
+55
+51
+52
+53
+54
+55
++–
++–
++–
++–
++–
++–
++–
++–
++–
++–
+46
+47
+48
+49
+50
+46
+47
+48
+49
+50
+56
+57
+58
+59
+60
+56
+57
+58
+59
+60
+ab cd ef
+ab cd ef
+ab cd ef
+ab cd ef
+ab cd ef
+1044
+8891348001
+20161011_1044-S30-000001_HF.indd   3 11.10.2016   14:11:5320210406_5044-B00-010401_JC.indd   3020210406_5044-B00-010401_JC.indd   30 06.04.2021   10:15:4706.04.2021   10:15:47
+
+===== PAGE 33 =====
+Code Prüfer/in 1
+A BCD
+AB CD
+AB CD
+AB CD
+4
+3
+2
+1
+Teil 1
+A BCD
+A BCD
+AB CD
+AB CD
+4
+3
+2
+1
+Teil 2
+AB CD
+AB CD
+AB CD
+AB CD
+1
+2
+3
+4
+Teil 3
+Code Prüfer/in 2
+AB CD
+AB CD
+AB CD
+AB CD
+4
+3
+2
+1
+Teil 3
+AB CD
+AB CD
+AB CD
+AB CD
+4
+3
+2
+1
+Teil 2
+AB CD
+AB CD
+AB CD
+AB CD
+4
+3
+2
+1
+Teil 1
+Testversion
+Nur für Prüfer/innen!
+Mündliche Prüfung
+AB CD
+A BC D
+A BC D
+A BC D
+4
+3
+2
+1
+Teil 2
+AB CD
+AB CD
+A BCD
+A BCD
+4
+3
+2
+1
+Teil 3
+AB CD
+AB CD
+AB CD
+AB CD
+4
+3
+2
+1
+Teil 1
+S30 – Seite 4
+Familienname  ·  Surname  ·  Apellido  ·  Nom  ·  Cognome  ·  Soyadı  ·  /uni0424/uni0430/uni043C/uni0438/uni043B/uni0438/uni044F
+Vorname  ·  First Name  ·  Nombre  ·  Prénom  ·  Nome  ·  Adı  ·  /uni0418/uni043C/uni044F
+1044
+3465348003
+Prüfer/in 1Prüfer/in 2Endbewertung
+20161011_1044-S30-000001_HF.indd   4 11.10.2016   14:11:5520210406_5044-B00-010401_JC.indd   3120210406_5044-B00-010401_JC.indd   31 06.04.2021   10:15:4706.04.2021   10:15:47
+
+===== PAGE 34 =====
+4 Schreiben, Aufgabe 1
+S30 – Seite 5
+Für die
+Bewertung
+1 0 4 4
+4351348008
+Testversion  ·  Test Version  ·  Versión del examen  ·  Version d'examen  ·  Versione d'esame  ·  Test versiyonu  ·  Òåñòîâ àÿ âåðñèÿ
+Familienname  ·  Surname  ·  Apellido  ·  Nom  ·  Cognome  ·  Soyadı  ·  /uni0424/uni0430/uni043C/uni0438/uni043B/uni0438/uni044F
+Vorname  ·  First Name  ·  Nombre  ·  Prénom  ·  Nome  ·  Adı  ·  /uni0418/uni043C/uni044F
+Testversion  ·  Test Version  ·  Versión del examen  ·  Version d’examen  ·  Versione d’esame  ·   Sı nav sürümü  ·  /uni0422/uni0435 /uni0441/uni0442 /uni043E/uni0432/uni0430 /uni044F /uni0432 /uni0435/uni0440/uni0441/uni0438 /uni044F
+20161011_1044-S30-000001_HF.indd   5 11.10.2016   14:11:5620210406_5044-B00-010401_JC.indd   3220210406_5044-B00-010401_JC.indd   32 06.04.2021   10:15:4806.04.2021   10:15:48
+
+===== PAGE 35 =====
+Code Bewerter/in 1 Code Bewerter/in 2 Code telc Bewerter/in
+I
+IIII
+I
+IIIIII
+II
+I
+III
+4 Schreiben   Für Bewertende!
+Thema verfehlt?
+Zusatzpunkt  IV.1
+Zusatzpunkt IV.2
+telc Bewertung
+Zusatzpunkt  IV.2
+Zusatzpunkt IV.1
+Thema verfehlt?
+S30 – Seite 6
+Thema verfehlt?
+Zusatzpunkt IV.1
+Zusatzpunkt  IV.2
+Bewertung 1 Bewertung 2
+DCBADCBA
+DCBA
+DCBA
+DCBA
+DCBA
+DCBA
+DCBA
+DCBA
+Bestätigung
+Bewertung  2
+Bestätigung
+Bewertung  1
+neinja
+neinja
+neinja
+neinja
+neinja
+neinja
+neinja
+neinja
+neinja
+1044
+6910348001
+20161011_1044-S30-000001_HF.indd   6 11.10.2016   14:11:5620210406_5044-B00-010401_JC.indd   3320210406_5044-B00-010401_JC.indd   33 06.04.2021   10:15:4806.04.2021   10:15:48
+
+===== PAGE 36 =====
+Testversion  ·  Test Version  ·  Versión del examen  ·  Version d’examen  ·  Versione d’esame  ·   Sı nav sürümü  ·  /uni0422/uni0435/uni0441/uni0442/uni043E/uni0432/uni0430/uni044F /uni0432/uni0435/uni0440/uni0441/uni0438/uni044F
+Familienname  ·  Surname  ·  Apellido  ·  Nom  ·  Cognome  ·  Soyadı  ·  /uni0424/uni0430/uni043C/uni0438/uni043B/uni0438/uni044F
+Vorname  ·  First Name  ·  Nombre  ·  Prénom  ·  Nome  ·  Adı  ·  /uni0418/uni043C/uni044F
+4 Schreiben, Aufgabe 2
+S30 – Seite 7
+Liebe/Lieber
+Für die
+Bewertung
+1044
+7933348007
+20161011_1044-S30-000001_HF.indd   7 11.10.2016   14:11:5720210406_5044-B00-010401_JC.indd   3420210406_5044-B00-010401_JC.indd   34 06.04.2021   10:15:4906.04.2021   10:15:49
+
+===== PAGE 37 =====
+Code Bewerter/in 1 Code Bewerter/in 2 Code telc Bewerter/in
+I
+IIII
+I
+IIIIII
+II
+I
+III
+4
+Thema verfehlt?
+telc Bewertung
+Thema verfehlt?
+S30 – Seite 8
+Thema verfehlt?
+Bewertung 1 Bewertung 2
+DCBADCBA
+DCBA
+DCBA
+DCBA
+DCBA
+DCBA
+DCBA
+DCBA
+Bestätigung
+Bewertung  1
+Bestätigung
+Bewertung 2
+nienajnienaj ja nein
+1044
+8256348006
+Schreiben   Für Bewertende!
+20161011_1044-S30-000001_HF.indd   8 11.10.2016   14:11:5820210406_5044-B00-010401_JC.indd   3520210406_5044-B00-010401_JC.indd   35 06.04.2021   10:15:4906.04.2021   10:15:49
+
+===== PAGE 38 =====
+Bewertungskriterien Schriftlicher Ausdruck
+Die Bewertung des Subtests „Schreiben“ erfolgt durch telc lizenzierte Bewerterinnen und Bewerter. 
+Eine evtl. Bewertung 2 überstimmt Bewertung 1. In der telc Zentrale werden regelmäßig Stichproben 
+vorgenommen. Die telc Bewertung ist die Endbewertung.
+Kriterium I:  Behandlung des Schreibanlasses (Leitpunkte)
+Schreiben: Teil 1
+Bewertet wird die Berücksichtigung der Leitpunkte.
+A  Alle vier vorgegebenen Leitpunkte werden inhaltlich angemessen bearbeitet. 5
+B Drei Leitpunkte werden inhaltlich angemessen bearbeitet. 3
+C Zwei Leitpunkte werden inhaltlich angemessen bearbeitet. 1
+D Nur einer oder keiner der vorgegebenen Leitpunkte werden inhaltlich angemessen 
+bearbeitet.
+0
+Schreiben: Teil 2
+Bewertet wird die Erfüllung der Aufgabe als Ganzes. Die Schreibabsicht ist
+A voll verwirklicht. 5
+B im Großen und Ganzen verwirklicht. 3
+C kaum noch verwirklicht. 1
+D insgesamt nicht verwirklicht. 0
+Kriterium II:  Kommunikative Gestaltung
+Bewertet werden:
+1. die sinnvolle Anordnung der Leitpunkte
+2. die Verknüpfung der Sätze/Äußerungseinheiten
+3. die inhalts- und adressatenbezogene Ausdrucksweise
+4. typische T extsortenmerkmale
+Die kommunikative Gestaltung ist
+A voll angemessen. 5
+B im Großen und Ganzen angemessen. 3
+C kaum noch akzeptabel. 1
+D insgesamt nicht ausreichend. 0
+Kriterium III:  Formale Richtigkeit
+Bewertet werden Syntax, Morphologie und Orthographie. Der Brief enthält
+A keine oder nur vereinzelte Fehler. 5
+B Fehler, die das Verständnis nicht beeinträchtigen. 3
+C Fehler an zentralen Stellen, die das Verständnis erheblich beeinträchtigen. 1
+D so viele Fehler, dass der Text kaum noch verständlich ist. 0
+20210406_5044-B00-010401_JC.indd   3620210406_5044-B00-010401_JC.indd   36 06.04.2021   10:15:4906.04.2021   10:15:49
+
+===== PAGE 39 =====
+Informationen
+37
+telc Hungary Deutsch B1 – Übungstest 1
+Zusatzpunkte – Nur für Teil 1
+Zusatzpunkt IV.1  (Sprachliche Vielfalt; Wortschatz und Strukturen) wird für Leistungen in Wortschatz und 
+Syntax vergeben, wenn diese im oberen Bereich von B1 oder oberhalb B1 angesiedelt sind.
+Zusatzpunkt IV.2  (Umfang; inhaltliche Gestaltung) wird nicht vergeben für reine zusätzliche Textmenge 
+ohne Bezug zum Thema bzw. zu den Leitpunkten. Der Zusatzpunkt wird bei längeren Briefen vergeben, wenn 
+einzelne Leitpunkte besonders ausführlich realisiert sind, oder auf andere Aspekte der Aufgabenstellung 
+ausführlich eingegangen wird.
+Die Zusatzpunkte dürfen NICHT vergeben werden, wenn der Brief bereits mit der vollen Punktzahl oder 
+in einem der drei Kriterien mit C oder schlechter bewertet wurde.
+Wie wird bewertet?
+Bewertung der Schreibleistungen werden durch telc lizenzierte Bewerterinnen bzw. Bewerter 
+vorgenommen. Die Qualitätskontrolle der Bewertungen wird ebenfalls in der telc Zentrale in Frankfurt 
+am Main durchgeführt. Jeder Text (Schreiben, Teil 1 und Schreiben, Teil 2) kann mit maximal 15 Punkten 
+bewertet werden. Wenn Kriterium I und/oder Kriterium III die Bewertung “D” erhalten, wird der gesamte 
+Text mit 0 Punkten bewertet. 
+Errechnung der Punktzahl
+Jede der Schreibleistungen im Subtest Schreiben wird gemäß dieser drei Kriterien bewertet: 
+Behandlung des Schreibanlasses, Kommunikative Gestaltung,  Formale Richtigkeit. Die Punkte werden 
+folgendermaßen vergeben: 
+A=5 Punkte, B=3 Punkte, C=1 Punkt, D=0 Punkte
+Die Gesamtpunktzahl von Schreiben, Teil 1 wird mit 3 und die Gesamtpunktzahl von Schreiben, Teil 2 
+wird mit 2 multipliziert. Schreiben, Teil 1 kann maximal 45 Punkte und Schreiben, Teil 2 kann maximal 30 
+Punkte erhalten.
+Bewertungskriterien Mündlicher Ausdruck
+Die Mündliche Prüfung (Subtest „Mündlicher Ausdruck“) besteht aus drei Teilen. Jeder Teil wird nach 
+folgenden Kriterien bewertet: 
+I Ausdrucksfähigkeit
+II Aufgabenbewältigung
+III Formale Richtigkeit
+IV Aussprache und Intonation
+Kriterium I: Ausdrucksfähigkeit
+Bewertet werden die inhalts- und rollenbezogene Ausdrucksweise, der Wortschatz und die Verwirk lichung 
+der Sprechabsicht.
+Punkte
+Die Ausdrucksfähigkeit ist Teil 1 Teil 2 u. 3
+A voll angemessen. 4 8
+B im Großen und Ganzen angemessen. 3 6
+C kaum noch akzeptabel. 1 2
+D durchgehend nicht ausreichend. 0 0
+20210406_5044-B00-010401_JC.indd   3720210406_5044-B00-010401_JC.indd   37 06.04.2021   10:15:5006.04.2021   10:15:50
+
+===== PAGE 40 =====
+Informationen
+38
+telc Hungary Deutsch B1 – Übungstest 1
+II Aufgabenbewältigung
+Bewertet werden 
+• die Gesprächsbeteiligung
+• die Verwendung von Strategien (Diskursstrategien und falls erforderlich, Kompensationsstrategien)
+• die Flüssigkeit der Rede Punkte
+Die Aufgabenbewältigung Teil 1 Teil 2 u. 3
+A voll angemessen. 4 8
+B im Großen und Ganzen angemessen. 3 6
+C kaum noch akzeptabel. 1 2
+D durchgehend nicht ausreichend. 0 0
+III Formale Richtigkeit
+Bewertet werden Syntax und Morphologie. Punkte
+Der Teilnehmer bzw. die Teilnehmerin macht Teil 1 Teil 2 u. 3
+A keine oder nur vereinzelte Fehler. 4 8
+B Fehler, die das Verständnis nicht beeinträchtigen. 3 6
+C Fehler an zentralen Stellen, die das Verständnis erheblich 
+ beeinträchtigen.
+1 2
+D so viele Fehler, dass die Kommunikation zu scheitern droht bzw. 
+scheitert.
+0 0
+IV Aussprache und Intonation
+Bewertet werden Aussprache und Intonation.
+Punkte
+Abweichungen von Aussprache und Intonation Teil 1 Teil 2 u. 3
+A beeinträchtigen das Verständnis nicht. 3 6
+B erschweren gelegentlich das Verständnis. 2 4
+C erschweren das Verständnis erheblich. 1 2
+D machen das Verständnis (nahezu) unmöglich. 0 0
+Wie wird bewertet?
+Das Prüfungsgespräch wird von zwei Prüfenden bewertet, die eine telc Lizenz haben. Während des Ge -
+sprächs bewerten sie unabhängig voneinander die sprachliche Leistung der Prüfungsteilnehmenden. 
+Nachdem diese den Raum verlassen haben, gleichen die Prüfenden ihre Ergebnisse ab und einigen sich 
+auf eine gemeinsame Bewertung.
+Errechnung der Gesamtpunktzahl
+Die Teilnehmenden können in Teil 1 (Kontaktaufnahme) maximal 15 Punkte, und in den Teilen 2 (Gespräch 
+über ein Thema) und 3 (Gemeinsam eine Aufgabe lösen) jeweils maximal 30 Punkte erreichen. In der 
+gesamten Mündlichen Prüfung sind also 75 Punkte möglich. Dies entspricht einem Anteil von 23 Prozent 
+der Höchstpunktzahl von insgesamt 330.
+20210406_5044-B00-010401_JC.indd   3820210406_5044-B00-010401_JC.indd   38 06.04.2021   10:15:5006.04.2021   10:15:50
+
+===== PAGE 41 =====
+telc gGmbH, Bleichstraße 1, D-60313 Frankfurt am Main
+1
+Ausdrucksfähigkeit
+Expression
+Expresión
+Capacité d’expression
+Capacità espressiva
+Expressão
+Выразительность
+312
+B
+2
+Aufgabenbewältigung
+Task Management
+Cumplimiento tarea
+Réalisation de la tâche
+Padronanza del compito
+Resolução da tarefa
+Умение справляться
+с задачей
+3
+Formale Richtigkeit
+Language
+Corrección lingüística
+Correction linguistique
+Correttezza formale
+Língua
+Формальная
+правильность
+4
+Aussprache /Intonation
+Pronunciation /Intonation
+Pronunciación /Entonación
+Prononciation /Intonation
+Pronuncia/Intonazione
+Pronúncia/E ntoação
+Произношение и
+интонация
+312
+TEIL  •  PART  •  PAR TE  •  PART IE  
+PARTE   •  PARTE  •  ЧАСТЬ
+TEIL  •  PAR T  •  PAR TE  •  PAR TIE  
+PARTE   •  PARTE  •  ЧАСТЬ
+Vorname • First name • Nombre • Prénom
+Nome • Nome próprio • Им я
+Vorname • First name • Nombre • Prénom
+Nome • Nome próprio • Им я
+Nachname • Surname • Apellido • Nom
+Cognome • Apelido • Фамилия
+Nachname • Surname • Apellido • Nom
+Cognome • Apelido • Фамилия
+A
+Teilnehmende/r • Candidate Candidato • Candidat
+КандидатCandidato • Participante  
+Teilnehmende/r • Candidate Candidato • Candidat
+КандидатCandidato • Participante
+M10
+Prüfungszentrum • Examination centre • Centro examinador • Centre d’examen • Centro d’esame • Centro de examinação • Экзаменационное учреждение
+Datum • Date • Fecha • Date • Data • Data • Дата Prüfende/r • Examiner • Examinador • Examinateur • Esaminatore • Examinador • Экзаменатор
+AB CD AB CD AB CD AB CD AB CD AB CD
+AB CD AB CD AB CD AB CD AB CD AB CD
+AB CD AB CD AB CD AB CD AB CD AB CD
+AB CD AB CD AB CD AB CD AB CD AB CD
+20210406_5044-B00-010401_JC.indd   3920210406_5044-B00-010401_JC.indd   39 06.04.2021   10:15:5106.04.2021   10:15:51
+
+===== PAGE 42 =====
+Punkte und Gewichtung
+Subtest Aufgabe Punkte Punkte
+max.
+Gewichtung *
+Schriftliche Prüfung
+1 Leseverstehen
+Teil 1
+Teil 2
+Teil 3
+1–5
+6–10
+11–2 0
+25
+25
+25
+75 23 %
+2 Sprachbausteine
+Teil 1
+Teil 2
+21–30
+31–40
+15
+15
+30 8%
+4 Schriftlicher Ausdruck
+Halbformelles Schreiben 45
+75 23 %
+Persönliche E-Mail 30
+Teilergebnis Schriftliche Prüfung 180 55 %
+Mündliche Prüfung
+3 Hörverstehen
+Teil 1 41–45 25
+75 23 %Teil 2 46–55 25
+Teil 3 56–60 25
+5 Mündlicher Ausdruck
+Teil 1
+Teil 2
+Teil 3
+Kontaktaufnahme
+Gespräch über ein Thema
+Gemeinsam eine Aufgabe lösen
+15
+30
+30
+75 23 %
+Teilergebnis Mündliche Prüfung 150 45 %
+Teilergebnis I (Schriftliche Prüfung)
+Teilergebnis II (Mündliche Prüfung)
+180
+150
+Gesamtpunktzahl 330 100 %
+Informationen
+40
+telc Hungary Deutsch B1 – Übungstest 1
+20210406_5044-B00-010401_JC.indd   4020210406_5044-B00-010401_JC.indd   40 06.04.2021   10:15:5106.04.2021   10:15:51
+
+===== PAGE 43 =====
+* Die Prozentwerte sind gerundet.
+ 297–330   Punkte sehr gut   1
+ 264–296,5 Punkte gut    2
+ 231–263,5 Punkte befriedigend  3
+ 198–230,5 Punkte ausreichend  4
+   0–197,5 Punkte nicht bestanden  5
+Wer erhält ein Zertifikat?
+Um das Zertifikat telc Deutsch B1 zu erhalten, müssen die Teilnehmerinnen und Teilnehmer
+folgende Kriterien erfüllen:
+1)  Die Teilnehmerin/der Teilnehmer muss in der Gesamtprüfung mindestens 60% erreichen.
+2)  Die Teilnehmerin/der Teilnehmer muss  
+mindestens 40% im Subtest Leseverstehen,  
+mindestens 40% im Subtest Schriftlicher Ausdruck,  
+mindestens 40% im Subtest Hörverstehen und  
+mindestens 40% im Subtest Sprechen erreichen.
+Erreicht die Teilnehmerin/der Teilnehmer in einem oder mehreren Subtests weniger als 40% und/oder 
+weniger als 60% der Gesamtpunkte, so gilt die Komplexprüfung als nicht bestanden.
+Die Schriftliche Teilprüfung gilt als bestanden, wenn alle der folgenden Kriterien erfüllt sind:
+1)  Die Teilnehmerin/der Teilnehmer muss in der Schriftlichen Teilprüfung mindestens 60% erreichen.
+2)  Die Teilnehmerin/der Teilnehmer muss mindestens 40% im Subtest Leseverstehen und mindestens 
+40% im Subtest Schriftlicher Ausdruck erreichen.
+Die Mündliche Teilprüfung gilt als bestanden, wenn alle der folgenden Kriterien erfüllt sind:
+1)  Die Teilnehmerin/der Teilnehmer muss in der Mündlichen Teilprüfung mindestens 60% erreichen.
+2)  Die Teilnehmerin/der Teilnehmer muss  
+mindestens 40% im Subtest Hörverstehen und  
+mindestens 40% im Subtest Sprechen erreichen.
+Eine erreichte Leistung von weniger als 40% in einem der Subtests führt zu einem Nicht-Bestehen 
+entweder der Schriftlichen Prüfung oder der Mündlichen Prüfung oder, sollte dies in beiden Teilen der 
+Fall sein, zu einem Nicht-Bestehen der Gesamtprüfung.
+Die Endnote der Gesamtprüfung telc Hungary Deutsch B1 errechnet sich wie folgt:
+Informationen
+41
+telc Hungary Deutsch B1 – Übungstest 1
+20210406_5044-B00-010401_JC.indd   4120210406_5044-B00-010401_JC.indd   41 06.04.2021   10:15:5106.04.2021   10:15:51
+
+===== PAGE 44 =====
+Informationen
+42
+telc Hungary Deutsch B1 – Übungstest 1
+Wie läuft die Prüfung ab?  
+Ergebnismarkierung auf dem Antwortbogen S30
+Der Antwortbogen S30 ist ein Heft mit drei Blättern. Darauf werden alle Prüfungsergebnisse festgehalten. 
+Die Prüfungsteilnehmer und -teilnehmerinnen markieren ihre Lösungen für die Subtests „Leseverstehen“, 
+„Sprachbausteine“ und „Hörverstehen“ auf Seite 2–3. Die Prüfenden markieren auf Seite 4 das Ergebnis 
+der Mündlichen Prüfung. Die Bewertenden markieren auf Seite 6 und 8 das Ergebnis für den Subtest 
+„Schriftlicher Ausdruck“.
+Zum Ausfüllen der ovalen Markierungsfelder sowie der personen- und prüfungsbezogenen Datenfelder 
+sollte ein weicher Bleistift benutzt werden.
+6   
+  a b c
+7   
+  a b c
+8   
+  a b c
+Wo und wie werden die Tests ausgewertet?
+Die Testergebnisse werden in der Zentrale der telc gGmbH in Frankfurt am Main ermittelt. Die Auswertung 
+erfolgt elektronisch. Jeder Antwortbogen S30 wird gescannt und datenbankgestützt mit den hinter legten 
+richtigen Lösungen abgeglichen. Anhand der ermittelten Daten wird für jeden Teilnehmer und jede Teil -
+nehmerin das Testergebnis – aufgeschlüsselt nach Fertigkeiten – festgestellt. Auf dieser Basis wird das 
+Zertifikat ausgestellt. Zugleich dienen die Daten, die durch die elektronische Auswertung aller Testergeb-
+nisse ermittelt werden, der kontinuierlichen Überprüfung und Verbesserung der Testqualität. 
+telc Bewerter bzw. Bewerterinnen und Prüfer bzw. Prüferinnen
+Die Prüfenden von telc Deutsch B1, die die mündliche Leistung der Teilnehmenden beurteilen, haben eine 
+telc Prüferlizenz. Sie erhalten die telc Prüferlizenz durch die erfolgreiche Teilnahme an telc Prüferqualifi -
+zierungen. Voraussetzung für die Teilnahme sind Unterrichtserfahrung in Deutsch als Fremdsprache sowie 
+Kenntnis der Kompetenzstufen und des handlungsorientierten Ansatzes des Gemeinsamen europäischen 
+Referenzrahmens für Sprachen. Die telc Prüferlizenzen haben eine Gültigkeit von drei Jahren. Die Verlän-
+gerung um je weitere drei Jahre erfolgt durch eine erneute telc Qualifizierung (Auffrischung).
+Die Bewerterinnen und Bewerter, die die Schreibleistung der Teilnehmenden beurteilen, haben eine telc 
+Bewerterlizenz. Diese erhalten sie durch die erfolgreiche Teilnahme an einer telc Qualifizierung.
+20210406_5044-B00-010401_JC.indd   4220210406_5044-B00-010401_JC.indd   42 06.04.2021   10:15:5106.04.2021   10:15:51
+
+===== PAGE 45 =====
+Informationen
+43
+telc Hungary Deutsch B1 – Übungstest 1
+Schriftliche Prüfung
+Die Schriftliche Prüfung dauert 180 Minuten und besteht aus den Subtests „Leseverstehen“, „Sprachbau-
+steine“ und „Schriftlicher Ausdruck“. Der Subtest „Hörverstehen“ kann vor oder nach dem Subtest „Schrift-
+licher Ausdruck“ durchgeführt werden. Die Fertigkeit „Hören“ wird später zur Mündlichen Prüfung hinzu-
+addiert. 
+Vor Beginn der Prüfung füllen die Teilnehmenden die Datenfelder auf Seite 1, 4 und 5 auf dem Antwort-
+bogen S30 aus. Um Missverständnisse zu vermeiden, schreibt die Prüfungsaufsicht den Namen des Prü-
+fungszentrums, die Datumsangabe (JJJJMMTT) und die 6-stellige Testversion an die Tafel. Die Prüfungs-
+aufsicht informiert die Teilnehmenden, dass keine Hilfsmittel wie Wörterbücher, Handys oder sonstige 
+elektronische Geräte erlaubt sind (Prüfungsordnung §§ 15 u. 16).
+Nachdem die Teilnehmenden den Antwortbogen S30 ausgefüllt haben, teilt die Prüfungsaufsicht die 
+Testhefte aus. Ab diesem Moment stehen den Teilnehmenden 90 Minuten für die Subtests „Leseverstehen“ 
+und „Sprachbausteine“ zur Verfügung. Die Uhrzeit für Beginn und Ende dieses Prüfungsabschnitts sollte 
+für alle Teilnehmenden gut sichtbar vermerkt werden. Am Ende der beiden Subtests sammelt die Prüfungs-
+aufsicht Blatt 1 des Antwortbogens S30 ein. 
+Der Subtest „Hörverstehen“ beginnt mit dem Abspielen der Tonaufnahmen. Am Ende des Subtests „Hör-
+verstehen“ trennen die Teilnehmenden Seite 3 des Antwortbogens S30 ab, händigen das Blatt der Prü -
+fungsaufsicht aus und fahren sofort mit dem Subtest „Schriftlicher Ausdruck“ fort. Nach 60 Minuten 
+sammelt die Prüfungsaufsicht die Seiten 5, 6, 7 und 8 des Antwortbogens S30 sowie die Testhefte und 
+eventuelle Notizen der Teilnehmenden ein. Die Schriftliche Prüfung ist damit beendet.
+Mündliche Prüfung
+Die Prüfung wird in der Regel als Paarprüfung durchgeführt, d. h., pro Prüfungsdurchgang wird eine Zwei-
+ergruppe gebildet. Bei einer ungeraden Anzahl von Teilnehmenden wird eine Prüfungsgruppe aus drei 
+Teilnehmenden gebildet, wobei pro Prüfungstermin nur eine Dreiergruppe erlaubt ist. Für eine Paarprüfung 
+ist eine Dauer von ca. 15 Minuten vorgesehen. Bei einer Prüfung mit drei Teilnehmenden hingegen dauert 
+das Prüfungsgespräch circa 20 Minuten.
+Die bzw. der Prüfungsverantwortliche entscheidet über die geeignete Zusammensetzung der Prüfungs -
+gruppen. Die Mündliche Prüfung wird von zwei telc lizenzierten Prüfenden durchgeführt.
+Vor der Prüfung sollte ein Zeitplan erstellt werden, der für jeden Prüfungsdurchgang 20 Minuten vorsieht. 
+Da jeweils eine Vorbereitungszeit von 20 Minuten vor der Prüfung vorgesehen ist, sind für das erste Paar 
+20 Minuten einzuplanen, bevor die Prüfung beginnt.
+Aufbau der Prüfung
+Vorbereitung      20 Minuten 
+Teil 1 Kontaktaufnahme   ca. 3 Minuten
+Teil 2 Gespräch über ein Thema  ca. 6 Minuten
+Teil 3 Gemeinsam eine Aufgabe lösen ca. 6 Minuten
+Vorbereitung (20 Minuten)
+Im Vorbereitungsraum erhalten die Teilnehmerinnen bzw. Teilnehmer alle Aufgabenblätter. Um sich auf die 
+Prüfung vorzubereiten, haben sie 20 Minuten Zeit.
+Die Teilnehmenden dürfen sich während der Vorbereitungszeit Notizen machen, die sie im Prüfungsge -
+spräch verwenden können. Dazu werden vom Prüfungszentrum gestempelte Blätter zur Verfügung gestellt, 
+die im Vorbereitungsraum bereitliegen müssen. Für ihre Vorbereitungen verwenden die Teilnehmenden 
+20210406_5044-B00-010401_JC.indd   4320210406_5044-B00-010401_JC.indd   43 06.04.2021   10:15:5106.04.2021   10:15:51
+
+===== PAGE 46 =====
+Informationen
+44
+telc Hungary Deutsch B1 – Übungstest 1
+ausschließlich diese gestempelten Blätter. Auf den Aufgabenblättern dürfen keine Notizen gemacht wer-
+den. Die Teilnehmenden dürfen lediglich ihre Notizen in den Prüfungsraum mitnehmen. Während der 
+Prüfung sollten diese nicht vom Blatt abgelesen werden.
+Im Vorbereitungsraum muss eine Aufsichtsperson sicherstellen, dass die Teilnehmenden während der 
+Vorbereitungszeit nicht miteinander reden und keine Hilfsmittel wie Wörterbücher, Handys oder sonstige 
+elektronische Geräte etc. benutzen.
+Teil 1 Kontaktaufnahme (ca. 3 Minuten)
+Im ersten Teil der Mündlichen Prüfung haben die Teilnehmenden die Gelegenheit, sich mit ihrer Gesprächs-
+partnerin bzw. ihrem Gesprächspartner bekanntzumachen. Sie sollen über sich erzählen und der Ge -
+sprächspartnerin bzw. dem -partner Fragen stellen. Die Stichpunkte auf dem Aufgabenblatt dienen zur 
+Orientierung, wobei die Teilnehmenden auch über andere Themen sprechen können. Die Prüfenden kön-
+nen ein zusätzliches Thema, das nicht auf dem Aufgabenblatt steht, ansprechen.
+Teil 2 Gespräch über ein Thema (ca. 6 Minuten)
+Im zweiten Teil der Mündlichen Prüfung haben die Teilnehmenden verschiedene Aufgabenblätter zu einem 
+Thema. Zunächst informieren sie einander über diese Meinungen. Danach tauschen sie sich über das 
+Thema aus, wobei sie auch über ihre eigenen Erfahrungen berichten und ihre Ansichten äußern sollen.
+Teil 3 Gemeinsam eine Aufgabe lösen (ca. 6 Minuten)
+Im letzten Teil der Mündlichen Prüfung sollen die Teilnehmenden gemeinsam ein vorgegebenes Vorhaben 
+(Veranstaltung, Feier, Konzert, Ausstellung, Sportereignis etc.) organisieren. Dabei sollen sie selbst Ideen 
+und Vorschläge einbringen und auf Vorschläge reagieren. Sie sollen klären, was zu tun ist und wer welche 
+Aufgabe übernimmt.
+Was wird von den Teilnehmerinnen und Teilnehmern erwartet?
+Die Teilnehmenden sollen so miteinander reden und auf die Äußerungen der Partnerin oder des Partners 
+eingehen, dass ein möglichst lebendiges und authentisches Gespräch entsteht. Nachfragen und gegen -
+seitige Hilfestellungen werden positiv bewertet.
+Was tun die Prüferinnen und Prüfer?
+In allen Prüfungsteilen kommt es darauf an, dass die Teilnehmenden ein möglichst natürliches Gespräch 
+führen. Der gewünschte Gesprächsverlauf sollte durch die richtige Sitzordnung unterstützt werden. So 
+sollten sich die Teilnehmenden gegenseitig gut im Blick haben, damit sie möglichst wenig versucht sind, 
+in Richtung der Prüfenden zu sprechen. Die Entfernung zwischen den Teilnehmenden und Prüfenden 
+sollte so groß sein, dass das Gespräch zwischen den Teilnehmenden nicht von den Prüfenden, die ihre 
+Bewertungen vornehmen, gestört wird.
+Die Prüferinnen und Prüfer achten darauf, dass die Zeitvorgaben eingehalten werden, und leiten von einem 
+Prüfungsteil zum nächsten über. Eine Prüferin bzw. ein Prüfer übernimmt die Rolle der Moderatorin bzw. 
+des Moderators (Interlokutor). Die bzw. der andere Prüfende hat die Rolle der Beobachterin bzw. des Be-
+obachters (Assessor). Es wird empfohlen, die Rollenverteilung zwischen Interlokutor und Assessor während 
+eines Prüfungsgesprächs beizubehalten.
+Die Prüferin bzw. der Prüfer, die/der als Interlokutor das Gespräch leitet, stellt den Teilnehmenden die 
+zweite Prüferin bzw. den zweiten Prüfer und sich selbst vor. Danach erläutert sie/er kurz, dass die Münd-
+liche Prüfung aus drei Teilen besteht, und beginnt mit dem ersten Teil der Prüfung.
+20210406_5044-B00-010401_JC.indd   4420210406_5044-B00-010401_JC.indd   44 06.04.2021   10:15:5106.04.2021   10:15:51
+
+===== PAGE 47 =====
+Informationen
+45
+telc Hungary Deutsch B1 – Übungstest 1
+Wenn die Teilnehmenden den ersten Teil der Mündlichen Prüfung – Kontaktaufnahme  – abgeschlossen 
+haben, leitet der Interlokutor zum zweiten Teil – Gespräch über ein Thema – und im Anschluss daran zum 
+dritten Teil – Gemeinsam eine Aufgabe lösen – über.
+Der Redeanteil des Interlokutors ist während des gesamten Prüfungsgesprächs möglichst gering. Er 
+schreitet nur dann ein, wenn eine oder einer der Teilnehmenden im Gespräch zu stark dominiert oder sich 
+nicht aktiv beteiligt. In diesem Fall spricht er die Teilnehmerin bzw. den Teilnehmer mit dem geringeren 
+Redeanteil direkt an, um sie oder ihn in das Gespräch einzubeziehen.
+Sollte das Gespräch aufgrund von Missverständnissen oder zu großen sprachlichen Defiziten an einem 
+Punkt stocken oder abbrechen, greift der Interlokutor vorsichtig ein und bringt es wieder in Gang. Geeig-
+net sind vor allem offene Fragen wie „Was genau meinen Sie damit?“, „Könnten Sie das näher erklären?“ 
+oder auch das Wiederholen bzw. Aufgreifen von Aussagen der Teilnehmenden.
+Bewertungen und Beschlussfassung
+Während des Prüfungsgesprächs steht beiden Prüfenden je ein Bewertungsbogen M10 zur Verfügung. 
+Darauf halten sie unabhängig voneinander ihre jeweiligen Bewertungen fest. Jeder Prüfungsteil wird nach 
+den vier Bewertungskriterien für den Mündlichen Ausdruck bewertet. Nachdem die Teilnehmenden den 
+Raum verlassen haben, vergleichen die Prüfenden ihre Bewertungen und einigen sich auf eine Endbewer-
+tung. Im Anschluss daran übertragen sie ihre eigenen Bewertungen sowie die gemeinsame Bewertung 
+mit einem Bleistift auf den Antwortbogen S30 der/des Teilnehmenden. Für die Beschlussfassung und 
+Übertragung auf den S30 stehen den Prüfenden ca. 5 Minuten zur Verfügung.
+Es ist den Teilnehmenden erlaubt, ihre in der Vorbereitungszeit gemachten Notizen während des Prüfungs-
+gesprächs zu benutzen, doch darf nicht vom Blatt abgelesen werden. Sollte dieser Fall eintreten, muss 
+einer der Prüfenden darauf hinweisen, dass die Prüfungsaufgabe darin besteht, sich frei miteinander zu 
+unterhalten.
+PUNKTE UND GEWICHTUNG SIEHE S. 40 
+20210406_5044-B00-010401_JC.indd   4520210406_5044-B00-010401_JC.indd   45 06.04.2021   10:15:5106.04.2021   10:15:51
+
+===== PAGE 48 =====
+Informationen
+46
+telc Hungary Deutsch B1 – Übungstest 1
+Leseverstehen
+1 h 
+2 f
+3 c
+4 j
+5 g
+6 a
+7 c
+8 c
+9 b
+10 b
+11 d
+12 l
+13 i
+14 x
+15 f
+16 x
+17 e
+18 c
+19 b
+20 j
+Lösungsschlüssel
+Sprachbausteine
+21 b
+22 c
+23 b
+24 a
+25 a
+26 a
+27 b
+28 a
+29 b
+30 b
+31 j
+32 c
+33 e
+34 l
+35 k
+36 o
+37 i
+38 d
+39 m
+40 b
+Hörverstehen
+41 –
+42 +
+43 –
+44 –
+45 +
+46 +
+47 –
+48 +
+49 –
+50 +
+51 –
+52 +
+53 –
+54 –
+55 –
+56 b
+57 a
+58 c
+59 f
+60 e
+20210406_5044-B00-010401_JC.indd   4620210406_5044-B00-010401_JC.indd   46 06.04.2021   10:15:5106.04.2021   10:15:51
+
+===== PAGE 49 =====
+Informationen
+47
+telc Hungary Deutsch B1 – Übungstest 1
+Hörverstehen, Teil 1
+41
+Sie sitzen im Zug und wollen nach Bern. Da hören Sie fol -
+gende Durchsage:
+Verehrte Damen und Herren, in Kürze erreichen wir Basel 
+Badischer Bahnhof. Sie haben Anschluss nach Weil am 
+Rhein um 16:49 Uhr auf Gleis 6, nach Lörrach Zell um 16:54 
+Uhr auf Gleis 9, nach Bad Säckingen Waldshut um 16:57 
+Uhr auf Gleis 8. Reisende nach Zürich Luzern Kur Bern, 
+werden gebeten im Zug zu bleiben.
+42
+Sie wollen wissen, wie das Fußballspiel zwischen den Züri-
+cher Grashoppers und dem FC Bayern München ausge -
+gangen ist. Sie hören folgende Nachricht im Radio:
+Wir kommen jetzt zu den Fußballresultaten von gestern, 
+Mittwoch. FC Zürich gegen Glasgow Rangers 1:2, Servette 
+gegen Valencia 1:1, Grashoppers gegen Bayern München 
+2:5. Damit ist kein Schweizer Club mehr in einem europäi -
+schen Wettbewerb dabei. – Tennis: Qualifikation ...
+43
+Sie kommen nach Hause. Auf Ihrem Anrufbeantworter hö-
+ren Sie folgende Nachricht:
+Guten Tag, hier ist die Praxis von Dr. Seiber. Es tut uns leid, 
+aber wir können Ihren Termin am Donnerstag um 9:30 Uhr 
+nicht einhalten. Könnten Sie uns bitte zurückrufen, damit 
+wir einen neuen Termin vereinbaren? Sie erreichen uns un-
+ter der Nummer 315469. Ich danke Ihnen recht herzlich und 
+auf Wiederhören. 
+44
+Sie warten auf Ihren Lufthansa-Flug nach Athen und hören 
+folgende Durchsage:
+Der Lufthansa-Flug Nummer 5940 nach Wien hat wegen 
+Schlechtwetters zwanzig Minuten Verspätung. Lufthansa 
+bedauert diese Verspätung und bittet die Passagiere in den 
+Warteräumen zu verbleiben. Passagiere gebucht auf Luft -
+hansa-Flug 3294 nach Athen werden gebeten, sich zu Aus-
+gang A4 zu begeben. Achtung, letzter Aufruf für den LTU-
+Flug Nummer 2418 nach Amsterdam. 
+45
+Sie kommen nach Hause. Auf Ihrem Anrufbeantworter hö-
+ren Sie folgende Nachricht:
+Hallo, ich bin’s. Schade, dass du nicht da bist. Du, ich schaff’s 
+nicht um sieben bei dir vorbeizukommen und dich abzuho -
+len. Ich würde aber trotzdem gerne mit dir etwas essen 
+gehen. Können wir uns nicht um neun direkt bei dem neuen 
+Mexikaner treffen? Kennst du den? Also, du fährst mit der 
+Linie 2 bis zur Langgasse, gehst dann geradeaus bis zum 
+Gartenweg und beim Gartenweg biegst du rechts ab. Da ist 
+dann gleich der Mexikaner. Das ist ganz einfach zu finden. 
+Okay, ich bin um neun dort. Ich freu mich schon, bis später.
+Hörverstehen, Teil 2
+[Sprecher] Herzlich Willkommen, liebe Hörerinnen und 
+Hörer bei Treffpunkt Radio, unserer wöchentlichen Sen -
+dung. Heute zu Gast im Studio, Frau Ulla Schweiger, Buch-
+händlerin und Mitbegründerin des Vereins „Bücherwurm“. 
+Herzlich willkommen, Frau Schweiger. 
+[Frau Schweiger] Guten Tag.
+[Sprecher] Frau Schweiger, vor etwa zwei Jahren haben 
+Sie den Verein „Bücherwurm“ gegründet. Wie kamen Sie 
+eigentlich auf diese Idee?
+[Frau Schweiger] Ja, also, da ich als Buchhändlerin täglich 
+mit Menschen zusammenkomme, die sich für Bücher inte -
+ressieren, die gerne mit mir über Bücher diskutieren möch-
+ten und ich gemerkt hab’, dass da ein Informationsbedarf 
+da ist, hab’ ich mir gemeinsam mit zwei Kolleginnen über -
+legt, eine Bücherrunde zu organisieren, die sich einmal im 
+Monat trifft, um über gelesene Bücher zu diskutieren oder 
+Erfahrungen auszutauschen, Tipps einzuholen und so wei -
+ter. Naja, und so haben wir dann zu dritt den Verein „Bü -
+cherwurm“ gegründet.
+[Sprecher] Was machen Sie so in diesem Verein? Was sind 
+die Bereiche denn, die Sie zum Beispiel abdecken?
+[Frau Schweiger] Wir verstehen uns erstens als Kontakt-
+stelle für alle Bücherliebhaber, wo man die neuesten Infor-
+mationen am Büchermarkt bekommt und wo man Gleich -
+gesinnte kennenlernt.
+[Sprecher] Aber das Hauptaufgabengebiet des Vereins 
+hat sich im letzten Jahr ja noch ausgeweitet. 
+[Frau Schweiger] Ja, richtig, ja. Äh, jetzt im zweiten Jahr 
+haben wir gemerkt, dass das Interesse an einem monatli -
+chen Treffpunkt zwar sehr groß ist, dass wir unseren Mit -
+gliedern aber noch mehr als Diskussionsmöglichkeiten und 
+Erfahrungsaustausch untereinander bieten müssten. Naja, 
+und dann sind wir auf die Idee gekommen, Büchersemina -
+re und Vorträge von Autoren zu organisieren, bei denen 
+interessierte Leser direkt mit dem Autor sprechen können. 
+Außerdem haben wir eine Kindergruppe, die „Bücherwürm-
+chen“, eingerichtet. Da kommen Kinder zwischen 3 und 10 
+Jahren einmal in der Woche in unsere Vereinsräumlichkei-
+ten. Sie können sich dort mit einem netten Buch in eine 
+Ecke zurückziehen oder sich von einer eigens engagierten 
+Betreuungsperson eine Geschichte vorlesen lassen. Und 
+diese Bücherstunden sind bei den Kleinen wirklich sehr 
+beliebt. 
+[Sprecher] Aber so viel Arbeit kann doch nicht umsonst, 
+also ohne finanzielle Entlohnung, gemacht werden, oder?
+[Frau Schweiger] Naja, eigentlich schon. Also, das einzige 
+Geld, das wir einnehmen, sind die monatlichen Mitgliedsge-
+bühren. Das sind 7 € pro Monat und Mitglied und, äh, bei 
+den Veranstaltungen bekommen wir manchmal freiwillige 
+Spenden, aber das ist eben wirklich nur freiwillig. Den Re -
+ferenten und Autoren, die wir eingeladen haben, müssen 
+Hörtexte
+20210406_5044-B00-010401_JC.indd   4720210406_5044-B00-010401_JC.indd   47 06.04.2021   10:15:5106.04.2021   10:15:51
+
+===== PAGE 50 =====
+Informationen
+48
+telc Hungary Deutsch B1 – Übungstest 1
+wir zum Glück auch nichts bezahlen, die machen ihre Le -
+sungen gratis. Naja, die haben halt gesehen, wieviel Spaß 
+es den Mitgliedern macht und wie groß das Interesse an 
+Literatur ist, und daher kommen viele Schriftsteller gerne 
+auch ein zweites Mal ohne Bezahlung. 
+[Sprecher] Und wer sind nun eigentlich Ihre Mitglieder? 
+Ausschließlich Buchhändlerinnen mit Betonung auf Händ -
+lerinnen, also nur Frauen, oder? 
+[Frau Schweiger] Nein, nein, also am Anfang wollten wir 
+schon einen Treffpunkt nur für weibliche Literaturfans 
+schaffen, wo Frauen zusammenkommen, die eben im Buch-
+handel tätig sind. Aber auch für andere Frauen, die gern 
+lesen und sich für Bücher interessieren und im ersten hal -
+ben Jahr waren die Mitglieder unseres Vereins daher auch 
+ausschließlich weiblich. Als sich die Idee unseres Vereins 
+aber in unserem Freundeskreis herumgesprochen hat, was 
+wir so tun und so weiter, da sind auch viele Anfragen von 
+männlichen Kollegen aus der Branche gekommen und 
+auch von Freunden und Ehemännern unserer weiblichen 
+Mitglieder. Und nun, da wir uns als offenen Verein verste -
+hen, in dem sich Menschen mit denselben Interessen tref -
+fen können, war halt auch die Mitgliedschaft von Männern 
+überhaupt kein Problem für uns. Und heute haben wir einen 
+weiblichen Anteil von, hm naja, ungefähr 60 % gegenüber 
+40 % Männern. Das sind doch ganz schön viele Männer 
+geworden. 
+[Sprecher] Hm, ja, das ist schon etwas. Und wie kann man 
+Mitglied werden? Gibt es da bestimmte Aufnahmekriterien? 
+[Frau Schweiger] Nein, also, wir haben da keine großarti -
+gen Aufnahmekriterien. Das einzige Kriterium ist, dass man 
+sich für Bücher interessiert und sich gerne mit Menschen 
+trifft und diskutiert. Soll ja schließlich kein, ah, quasi elitärer 
+Kreis für ausgewählte Personen sein, sondern, äh, jeder 
+kann in den Verein eintreten. Angefangen von der Buch -
+händlerin bis hin zur Hausfrau, Studentin, dem kleinen 
+Bankangestellten oder dem freischaffenden Künstler.
+[Sprecher] Aha. Sagen Sie, Frau Schweiger, eine private 
+Frage hätte ich noch. Sie sind ja, wie man so schön sagt, 
+die klassische Powerfrau. Als vollbeschäftigte Buchhänd -
+lerin nebenbei noch einen Verein zu betreuen – die Arbeit 
+ist ja doch recht aufwändig. Wie schaffen Sie es da, beruf -
+liches und privates Leben miteinander zu kombinieren?
+[Frau Schweiger] Ja, das ist wirklich eine gute Frage. Ah, 
+also eigentlich schaffe ich es ganz gut, mit meinem Beruf 
+als Buchhändlerin die Vereinsarbeit und meine Familie zu 
+kombinieren. Mein Sohn, er ist jetzt dreizehn, und mein 
+Mann lesen auch gern. Das heißt, wir haben somit ein Hob-
+by gemeinsam. Und am Wochenende machen wir als Aus -
+gleich alle drei viel Sport.
+[Sprecher] Na, das ist ganz schön viel. Also, vielen Dank, 
+Frau Schweiger, für das interessante Gespräch. Ich wün -
+sche Ihnen natürlich noch von allen Herzen viel Erfolg mit 
+dem Verein. 
+[Frau Schweiger] Ja, danke. Das können wir gut 
+gebrauchen. 
+[Sprecher] Ich verabschiede mich nun von Ihnen und bis 
+zum nächsten Mal. Auf Wiederhören. 
+Hörverstehen, Teil 3
+[Sprecherin] Guten Morgen, liebe Zuhörer, willkommen zu 
+unserer Hörerdiskussion. Unser Thema heute ist „Wie sieht 
+die Zukunft in zwanzig Jahren aus?“.
+Monika, möchten Sie vielleicht beginnen unseren Hörern zu 
+erzählen, wie Sie sich unser Leben in zwanzig Jahren vorstellen?
+[Monika] Also ich denke auf jeden Fall, dass die Technik sich 
+immer weiter entwickeln wird. Dabei denke ich zum Beispiel 
+an die Automobilindustrie. Es gibt ja jetzt schon Autos, die von 
+alleine einparken können. Dabei bin ich mir sicher, dass wir in 
+einigen Jahren voll automatisierte Autos haben werden, die 
+über Computer gesteuert werden, so dass man nur noch ein -
+steigen und den Bordcomputer anschalten muss. 
+[Sprecherin] Was meinen Sie dazu, Kristin?
+[Kristin] In meinem Studium benutze ich jetzt schon ein virtu-
+elles Klassenzimmer oder Chats und Blogs zur Zusammenar-
+beit mit Anderen. In den nächsten Jahrzehnten werden Zeit 
+und Raum für die Kommunikation noch unwichtiger werden. 
+In zwanzig Jahren werden Studenten sich über ihr Handy oder 
+Tablet-Computer in eine virtuelle Universität einloggen und 
+überall und jederzeit mit dem ganzen System arbeiten können. 
+[Sprecherin] Und wie ist es bei Ihnen, Alex?
+[Alex] In Unternehmen wird es sicher auch ganz anders aus -
+sehen. Ich könnte mir vorstellen, dass Firmen Kommunikati -
+onsinseln einrichten, wo sich Kollegen und Kunden als Teams 
+treffen. Natürlich würde es dort digitale Wandflächen für Skiz-
+zen und Ideen geben. Und Serviceroboter werden technische 
+Hilfe bereitstellen und Getränke servieren. 
+[Sprecherin] Tja, und nun zu Ihnen, Julius. 
+[Julius] Ich glaube, dass in zwanzig Jahren niemand mehr ei -
+nen herkömmlichen Computer oder einen Laptop haben wird. 
+Auch Tablets werden wir dann wahrscheinlich total altmodisch 
+finden. Stattdessen werden wir alle Informationen mit Daten -
+brillen abrufen. Damit werden wir nicht nur surfen und Fotos 
+machen, sondern auch fernsehen und telefonieren. Und ir -
+gendwann brauchen wir dazu auch keine Brillen mehr, son -
+dern machen alles über einen winzigen Mikrochip, den wir 
+unter der Haut tragen. 
+[Sprecherin] Und wie ist Ihre Meinung dazu, Sofie?
+[Sofie] Also, ich weiß nicht. Noch mehr Technologien in unse-
+rem Leben halte ich für unmöglich. Und ich will das auch gar 
+nicht! Die Menschen sind doch jetzt schon mit vielen elektro -
+nischen Entwicklungen überfordert. Wenn es so weitergeht, 
+werden wir schon bald eine Rückbewegung erleben. Ich glau-
+be, wir werden die 24- Stunden- Erreichbarkeit zurücknehmen 
+und Medienpausen einplanen. 
+[Sprecherin] Und wie sehen Sie das, Ben? 
+[Ben] Ich glaube auch, dass es irgendwann mit dem Techno -
+logiewahn genug sein wird. Immer mehr elektronische Geräte 
+und immer weniger zwischenmenschlicher Kontakt hat meiner 
+Meinung nach schlimme Auswirkungen auf unsere Kommuni-
+kationsfähigkeit und unser Sozialleben. Der Mensch ist 
+schließlich kein Computer. Aber natürlich gibt es auch Positi -
+ves daran. Was ich mir zum Beispiel für mich gut vorstellen 
+kann, ist ein Büro, das papierlos ist. Das wäre allein schon aus 
+ökologischen Gründen toll.
+[Sprecherin] Ich bedanke mich bei unseren Hörern für ihre 
+Meinungen zum Thema „Wie wird die Zukunft in zwanzig Jah-
+ren aussehen?“.
+20210406_5044-B00-010401_JC.indd   4820210406_5044-B00-010401_JC.indd   48 06.04.2021   10:15:5106.04.2021   10:15:51
+
+===== PAGE 51 =====
+Unsere Sprachenzertifikate
+Übungstests zu allen Prüfungen kostenlos unter www.telc.net  
+ITALIANO
+ITALIANO
+ITALIANO
+telc Italiano B2
+telc Italiano B1
+telc Italiano A2
+telc Italiano A1
+A1
+A1
+A1
+A2
+A2
+A2
+B2
+B2
+B2
+B1
+B1
+B1
+PУССКИЙ 
+PУССКИЙ 
+PУССКИЙ 
+ЯЗЫК
+ЯЗЫК
+ЯЗЫК
+telc  Русский язык B2
+telc  Русский язык B1
+telc  Русский язык A2
+telc  Русский язык A1
+A1
+A1
+A1
+A2
+A2
+A2
+B2
+B2
+B2
+B1
+B1
+B1
+PORTUGUÊS
+PORTUGUÊS
+PORTUGUÊS
+telc Português B1  
+B1
+B1
+B1
+FRANÇAIS
+FRANÇAIS
+FRANÇAIS
+telc Français B2
+telc Français B1
+telc Français B1 Ecole
+telc Français B1 
+pour la Profession
+telc Français A2
+telc Français A2 Ecole
+telc Français A1
+telc Français A1 Junior
+A2
+A2
+A2
+B2
+B2
+B2
+B1
+B1
+B1
+A1
+A1
+A1
+ENGLISH
+ENGLISH
+ENGLISH
+C1
+C1
+C1
+C2
+C2
+C2
+B1
+B1
+B1
+A2·B1
+A2·B1
+A2·B1
+A2
+A2
+A2
+A1
+A1
+A1
+B2·C1
+B2·C1
+B2·C1
+B2
+B2
+B2
+B1·B2
+B1·B2
+B1·B2
+telc English  C2
+telc English C1
+telc English B2·C1 Business
+telc English B2 ·C1 University
+telc English B2
+telc English B2 School 
+telc English B2 Business
+telc English B2 Technical
+telc English B1·B2
+telc English B1 ·B2  School
+telc English B1 ·B2 Business
+telc English B1
+telc English B1 School
+telc English B1 Business
+telc English B1 Hotel and 
+Restaurant
+telc English A2·B1
+telc English A2·B1 School
+telc English A2·B1 Business
+telc English A2
+telc English A2 School
+telc English A1
+telc English A1 Junior
+TÜRKÇE
+TÜRKÇE
+TÜRKÇE
+telc Türkçe C1
+telc Türkçe B2
+telc Türkçe B2 Okul
+telc Türkçe B1
+telc Türkçe B1 Okul
+telc Türkçe A2
+telc Türkçe A2 Okul
+telc Türkçe A2 İlkokul
+telc Türkçe A1
+C1
+C1
+C1
+B2
+B2
+B2
+B1
+B1
+B1
+A1
+A1
+A1
+A2
+A2
+A2
+اﻟﻠﻐﺔ اﻟﻌﺮﺑﯿﺔ
+اﻟﻠﻐﺔ اﻟﻌﺮﺑﯿﺔ
+اﻟﻠﻐﺔ اﻟﻌﺮﺑﯿﺔ
+B1
+B1
+B1
+ telcاﻟﻠﻐﺔ اﻟﻌﺮﺑﯿﺔ B1  
+ESPAÑOL
+ESPAÑOL
+ESPAÑOL
+telc Español B2
+telc Español B2 Escuela
+telc Español B1
+telc Español B1 Escuela
+telc Español A2·B1 Escuela
+telc Español A2
+telc Español A2 Escuela
+telc Español A1
+telc Español A1 Escuela
+telc Español A1 Júnior
+A2
+A2
+A2
+B2
+B2
+B2
+B1
+B1
+B1
+A1
+A1
+A1
+A2·B1
+A2·B1
+A2·B1
+JĘZYK POLSKI
+JĘZYK POLSKI
+JĘZYK POLSKI
+telc Język polski B1 ·B2  Szkoła  
+B1·B2
+B1·B2
+B1·B2
+DEUTSCH
+DEUTSCH
+DEUTSCH
+C1
+C1
+C1
+C2
+C2
+C2
+B1·B2
+B1·B2
+B1·B2
+B2·C1
+B2·C1
+B2·C1
+B1
+B1
+B1
+B2
+B2
+B2
+A2·B1
+A2·B1
+A2·B1
+A2
+A2
+A2
+A1
+A1
+A1
+telc Deutsch C2
+telc Deutsch C1
+telc Deutsch C1 Beruf
+telc Deutsch C1 Hochschule
+telc Deutsch B2·C1 Beruf 
+telc Deutsch B2·C1 Medizin 
+telc Deutsch B2 ·C1 Medizin
+Fachsprachprüfung
+telc Deutsch B2+ Beruf
+telc Deutsch B2 Medizin 
+Zugangsprüfung
+telc Deutsch B2
+telc Deutsch B1 ·B2 Beruf
+telc Deutsch B1 ·B2 Pﬂ  ege 
+telc Deutsch B1+ Beruf 
+Zertiﬁ  kat Deutsch 
+Zertiﬁ  kat Deutsch für 
+Jugendliche 
+Deutsch-Test für Zuwanderer
+telc Deutsch A2+ Beruf 
+Start Deutsch 2 
+telc Deutsch A2 Schule
+Start Deutsch 1 
+telc Deutsch A1 
+für Zuwanderer
+telc Deutsch A1 Junior
+20161101_3704-F02-120003_HF_Produktuebersicht_hoch_Deutsch.indd   1 01.11.2016   12:15:3420210406_5044-B00-010401_JC.indd   4920210406_5044-B00-010401_JC.indd   49 06.04.2021   10:15:5206.04.2021   10:15:52
+
+===== PAGE 52 =====
+Prüfungsvorbereitung
+ ÜBUNGSTEST 1  
+telc H UNGARY DEUTSCH  B1
+Standardisiert, objektiv in der Bewertung, transparent in den Anforderungen – 
+das sind die unverwechselbaren Qualitätsmerkmale der telc Sprachprüfungen. 
+Klar verständliche Aufgabenstellungen, ein festes Anforderungsprofil in Gestalt 
+von Lernzielen und allgemein verbindliche Bewertungsricht linien sichern diesen 
+hohen Anspruch in allen telc Sprachprüfungen. Dieser Übungstest dient 
+der wirklichkeits getreuen Simulation der Prüfung telc Hungary Deutsch B1 
+unter inhaltlichen und organisatorischen Gesichtspunkten, zur Vorbereitung 
+von Prüfungs teilnehmenden, zum Üben, zur Schulung von Prüfenden, zur allge-
+meinen Information.
+www.telc.net
+5044-B00-010401
+20210406_5044-B00-010401_JC.indd   5020210406_5044-B00-010401_JC.indd   50 06.04.2021   10:15:5406.04.2021   10:15:54

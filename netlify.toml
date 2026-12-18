@@ -1,0 +1,4 @@
+[build]
+  publish = "telc-b1-upload"
+
+# GitHub Actions builds the site. Deploy with --no-build to publish that output.

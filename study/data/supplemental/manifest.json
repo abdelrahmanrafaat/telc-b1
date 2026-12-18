@@ -1,0 +1,107 @@
+[
+  {
+    "source": "000-final /19- Alex und cora  /Alex und cora  (2) (1)_231016_173139_231202_175435.pdf",
+    "text": "study/data/supplemental/alex-und-cora-2-1-231016-173139-231202-1-fbdadf10.txt",
+    "pages": 14,
+    "ocr_pages": 10,
+    "text_pages": 4
+  },
+  {
+    "source": "000-final /19- Alex und cora  /‎⁨نموذج Alex und cora كامل⁩.pdf",
+    "text": "study/data/supplemental/alex-und-cora-3ed249da.txt",
+    "pages": 13,
+    "ocr_pages": 12,
+    "text_pages": 1
+  },
+  {
+    "source": "000-final /20-Marianne/Marinne.pdf",
+    "text": "study/data/supplemental/marinne-dead96df.txt",
+    "pages": 7,
+    "ocr_pages": 7,
+    "text_pages": 0
+  },
+  {
+    "source": "000-final /22- Laura/MARA (hören is diffrent).pdf",
+    "text": "study/data/supplemental/mara-ho-ren-is-diffrent-cac122af.txt",
+    "pages": 16,
+    "ocr_pages": 2,
+    "text_pages": 14
+  },
+  {
+    "source": "Telc/Barbara 1.pdf",
+    "text": "study/data/supplemental/barbara-1-59278b8f.txt",
+    "pages": 26,
+    "ocr_pages": 26,
+    "text_pages": 0
+  },
+  {
+    "source": "Telc/Barbara.pdf",
+    "text": "study/data/supplemental/barbara-61901989.txt",
+    "pages": 26,
+    "ocr_pages": 26,
+    "text_pages": 0
+  },
+  {
+    "source": "Telc/Laura.pdf",
+    "text": "study/data/supplemental/laura-653bc0af.txt",
+    "pages": 48,
+    "ocr_pages": 3,
+    "text_pages": 45
+  },
+  {
+    "source": "Telc/Mara (2).pdf",
+    "text": "study/data/supplemental/mara-2-44f1d834.txt",
+    "pages": 52,
+    "ocr_pages": 4,
+    "text_pages": 48
+  },
+  {
+    "source": "Telc/Marc.pdf",
+    "text": "study/data/supplemental/marc-8357c9b6.txt",
+    "pages": 48,
+    "ocr_pages": 3,
+    "text_pages": 45
+  },
+  {
+    "source": "Telc/Michaela 1.pdf",
+    "text": "study/data/supplemental/michaela-1-3c9e9ad6.txt",
+    "pages": 26,
+    "ocr_pages": 26,
+    "text_pages": 0
+  },
+  {
+    "source": "Telc/Michaela.pdf",
+    "text": "study/data/supplemental/michaela-c7b7aea7.txt",
+    "pages": 26,
+    "ocr_pages": 26,
+    "text_pages": 0
+  },
+  {
+    "source": "Telc/TELC_Ubungstest_2_Zertifikat_Deutsch_B1_Uberarbeitete_Auflage_2019.pdf",
+    "text": "study/data/supplemental/telc-ubungstest-2-zertifikat-deutsch-b1--31f7221a.txt",
+    "pages": 26,
+    "ocr_pages": 26,
+    "text_pages": 0
+  },
+  {
+    "source": "mondlich/b1 telc teil 2 sprechen.pdf",
+    "text": "study/data/supplemental/b1-telc-teil-2-sprechen-b89a51e0.txt",
+    "pages": 2,
+    "ocr_pages": 0,
+    "text_pages": 2
+  },
+  {
+    "source": "scheiben/letter1.pdf",
+    "text": "study/data/supplemental/letter1-fbcc68df.txt",
+    "pages": 3,
+    "ocr_pages": 0,
+    "text_pages": 3
+  },
+  {
+    "source": "scheiben/schreiben 19 thema telc b1.pdf",
+    "text": "study/data/supplemental/schreiben-19-thema-telc-b1-1c02b8b5.txt",
+    "pages": 4,
+    "ocr_pages": 0,
+    "text_pages": 4
+  }
+]

@@ -1,0 +1,231 @@
+{
+  "id": "listening-10",
+  "questionsVerified": true,
+  "keyVerified": true,
+  "parts": [
+    {
+      "number": 1,
+      "startSeconds": 0,
+      "questions": [
+        {
+          "number": 41,
+          "statement": "Die Sprecherin hat immer Streit mit ihrer Mutter, wenn sie zu lange telefoniert.",
+          "answer": "f",
+          "en": "The woman always argues with her mother when she talks on the phone too long.",
+          "evidence": {
+            "de": "ganz besonders regt sich meine Mutter auf wenn ich zu sp nach Hause komme dann geht sie echt die Wende hoch"
+          }
+        },
+        {
+          "number": 42,
+          "statement": "Dem Sprecher gefällt es nicht, dass er jeden Tag sein Zimmer aufräumen muss.",
+          "answer": "f",
+          "en": "The man dislikes having to tidy his room every day.",
+          "evidence": {
+            "de": "ganz plötzlich kommen sie auf die Idee dass man mal wieder im Haus helfen sollte dann sagen sie ich soll mein Zimmer aufräumen aber dalli"
+          }
+        },
+        {
+          "number": 43,
+          "statement": "Die Sprecherin mag es gar nicht, dass sie oft von ihrer Mutter gestört wird.",
+          "answer": "r",
+          "en": "The woman really dislikes being disturbed frequently by her mother.",
+          "evidence": {
+            "de": "ich mag es nicht wenn meine Mutter ständig ins Zimmer kommt und etwas von mir will"
+          }
+        },
+        {
+          "number": 44,
+          "statement": "Den Sprecher stört es, dass sich seine Eltern so viele Sorgen um ihn machen.",
+          "answer": "r",
+          "en": "The man is bothered by how much his parents worry about him.",
+          "evidence": {
+            "de": "mich stört es dass meine Eltern so ängstlich sind"
+          }
+        },
+        {
+          "number": 45,
+          "statement": "Die Sprecherin passt nicht gern auf die kleinen Geschwister auf.",
+          "answer": "f",
+          "en": "The woman does not like looking after her younger siblings.",
+          "evidence": {
+            "de": "mein Vater hält mich immer noch für ein Baby bis 10 Uhr wach bleiben das ist aber reichlich spät für eine 13-Jährige sagt er aber wenn ich auf meine kleinen Geschwister aufpassen soll bin ich plötzlich wieder seine große"
+          }
+        }
+      ],
+      "endSeconds": 315.04,
+      "audio": "resources/listening/listening-10-teil-1.m4a",
+      "transcript": {
+        "de": "modelltest 10 Hörverstehen Teil 1 sie hören fünf kurze Texte sie hören diese Texte nur einmal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim Hören R gleich richtig wenn nein markieren Sie F g=ich falsch lesen Sie jetzt zuerst die Aufgaben Nummer 41 bis 45 sie haben dazu 30 Sekunden Zeit\n\nhören Sie nun die Interviews welche Probleme habt ihr mit euren Eltern das wollten wir von deutschen Jugendlichen wissen hören Sie hier was manche von darauf geantwortet haben Nummer 41 welche Probleme ich mit meinen Eltern habe mit meiner Mutter vor allem bei jedem Streit erinnert sie sich an etwas was schon vor langer Zeit passiert ist und gar nichts mit unserem Streit zu tun hat als ich z.B neulich mit meiner Freundin telefoniert habe hat sie gesagt ich wusste dass das nicht aufhört wenn du ein eigenes Zimmer hast was hat denn das Telefon mit meinem Zimmer zu tun ganz besonders regt sich meine Mutter auf wenn ich zu sp nach Hause komme dann geht sie echt die Wende\n\nhoch Nummer 42 ich finde die Erwachsenen verlieren sehr schnell die Geduld sie behaupten z.B dass sie etwas schon 50 mal gesagt haben dabei stimmt das überhaupt nicht ganz plötzlich kommen sie auf die Idee dass man mal wieder im Haus helfen sollte dann sagen sie ich soll mein Zimmer aufräumen aber dalli dazu kann ich nur sagen etwas Geduld hat noch keinem geschadet wir müssen unsererseits ja schließlich auch ewig warten bis sie endlich mal Zeit für uns haben\n\nNummer 33 ich mag es nicht wenn meine Mutter ständig ins Zimmer kommt und etwas von mir will ich liege auf dem Bett und lese und da sagt sie hol doch mal die Natalie das ist meine kleine Schwester vom Kindergarten ab dabei bin ich noch nicht mal mit den Hausaufgaben fertig oder wenn ich sie frage ob ich in der Küche helfen soll heißt es nee lass mal 10 Minuten später schreit sie rum würdest du mir freundlicherweise endlich beim Aufräumen\n\nhelfen Nummer 44 irgendwie verstehe ich dass Erwachsene of haben und nicht anders können als genervt zu sein aber mich stört es dass meine Eltern so ängstlich sind z.B beim Snowboard fahren oder skaten pass auf dass Dir nichts passiert jammern sie vielleicht liegt es daran dass sie Ärzte sind und dauernd mit Leuten zu tun haben die einen Unfall hatten oder wenn ich weggehe heißt es komm nicht so spät abends ist es gefährlich draußen\n\nNummer 45 mein Vater hält mich immer noch für ein Baby bis 10 Uhr wach bleiben das ist aber reichlich spät für eine 13-Jährige sagt er aber wenn ich auf meine kleinen Geschwister aufpassen soll bin ich plötzlich wieder seine große meine Mutter hat manchmal nicht genug Vertrauen zu mir mit diesem chaotischen Mädchen freundest du dich bitte nicht an bestimmt sie einfach dabei weiß ich selbst wer okay ist und wer\n\nnicht",
+        "en": "Model test 10 listening comprehension part 1 you hear five short texts you hear these texts only once you have to solve five tasks for each task you have to determine did I hear that in the text or not if yes mark R right when listening if no mark F g=I wrong now first read tasks number 41 to 45 you have 30 seconds to do this\n\nNow listen to the interviews, what problems do you have with your parents, what we wanted to know from German young people, hear here what some of them answered Number 41 what problems I have with my parents, with my mother, especially with every argument, she remembers something that happened a long time ago and has nothing to do with our argument, for example, when I was recently on the phone with my friend, she said I knew that it wouldn't stop when you had your own room, what does the phone have to do with my room? My mother gets particularly upset when When I get home late, things really turn around\n\nup number 42 I think the adults lose patience very quickly. They claim, for example, that they have already said something 50 times, but that is not true at all. All of a sudden they get the idea that we should help around the house again, then they say I should clean my room, but all I can say is that a little patience has never hurt anyone. After all, we have to wait forever until they finally have time for us\n\nNumber 33 I don't like it when my mother constantly comes into the room and wants something from me. I lie on the bed and read and she says go get Natalie, she's my little sister from kindergarten and I haven't even finished my homework yet or when I ask her if I should help in the kitchen she says no, let's go. 10 minutes later she's screaming. Would you kindly help me finally clean up\n\nhelp number 44 somehow I understand that adults often have and can't help but be annoyed, but it bothers me that my parents are so anxious, e.g. when snowboarding or skating, make sure nothing happens to you, they complain maybe it's because they are doctors and are constantly dealing with people who have had accidents or when I go away they say don't come that late at night it's dangerous outside\n\nNumber 45 my father still thinks I'm a baby stay awake until 10 a.m. that's pretty late for a 13 year old he says but when I'm supposed to look after my little siblings I'm suddenly his big one again my mother sometimes doesn't trust me enough do you please don't become friends with this chaotic girl definitely she just knows who is okay and who\n\nnot"
+      }
+    },
+    {
+      "number": 2,
+      "startSeconds": 315.04,
+      "questions": [
+        {
+          "number": 46,
+          "statement": "Im Stadtzentrum von Essen gibt es viel Natur.",
+          "answer": "f",
+          "en": "There is plenty of nature in Essen's city centre.",
+          "evidence": {
+            "de": "wir sind hier am Stadtrand von Essen wo man die Natur in die Stadt geholt hat"
+          }
+        },
+        {
+          "number": 47,
+          "statement": "Heute wohnen alle Kinder in Essen in Hochhäusern.",
+          "answer": "f",
+          "en": "All children in Essen now live in high-rise buildings.",
+          "evidence": {
+            "de": "heute kennen viele Kinder in der Großstadt ja nur Autos hochräuser und Lärm"
+          }
+        },
+        {
+          "number": 48,
+          "statement": "Jeden Tag kommen 30 bis 50 Jugendliche auf die Jugendfarm.",
+          "answer": "f",
+          "en": "Thirty to fifty young people visit the youth farm every day.",
+          "evidence": {
+            "de": "oft kommen 30 bis 50 Jugendliche nach der Schule zu uns und kümmern sich dann um die Tiere"
+          }
+        },
+        {
+          "number": 49,
+          "statement": "Die Kinder mögen am liebsten Pferde.",
+          "answer": "r",
+          "en": "The children like horses best.",
+          "evidence": {
+            "de": "also Schafe Hühner Gänse Schweine Hunde und Pferde die sind übrigens besonders beliebt"
+          }
+        },
+        {
+          "number": 50,
+          "statement": "Jedes Kind kann sich sein Tier allein aussuchen.",
+          "answer": "f",
+          "en": "Each child can choose their own animal without help.",
+          "evidence": {
+            "de": "meine Mitarbeiter und die Kinder besprechen dann gemeinsam wer welches Tier bekommt"
+          }
+        },
+        {
+          "number": 51,
+          "statement": "Die Tiere auf der Jugendfarm haben einen Namen.",
+          "answer": "r",
+          "en": "The animals on the youth farm have names.",
+          "evidence": {
+            "de": "jedes Tier bekommt dann auch einen Namen ein Schaf heißt z.B Sonntag weil es an einem Sonntag geboren wurde"
+          }
+        },
+        {
+          "number": 52,
+          "statement": "Die Kinder brauchen Hilfe bei der Pflege der Tiere.",
+          "answer": "r",
+          "en": "The children need help looking after the animals.",
+          "evidence": {
+            "de": "natürlich erklären wir den Kindern vorher immer genau was zu tun ist denn woher sollen sie auch wissen was jedes Tier benötigt"
+          }
+        },
+        {
+          "number": 53,
+          "statement": "Die Arbeit auf der Jugendfarm ist ziemlich anstrengend.",
+          "answer": "f",
+          "en": "The work on the youth farm is quite strenuous.",
+          "evidence": {
+            "de": "ganz und gar nicht das macht ihnen großen Spaß und ist eine gute Erholung nach so vielen Stunden in der Schule oder über den Hausaufgaben"
+          }
+        },
+        {
+          "number": 54,
+          "statement": "Auf der Jugendfarm kann man auch tanzen.",
+          "answer": "r",
+          "en": "You can also dance at the youth farm.",
+          "evidence": {
+            "de": "dann treffen wir uns im großen Farmhaus da wird dann erzählt getanzt und gespielt"
+          }
+        },
+        {
+          "number": 55,
+          "statement": "Schulklassen können zwei Wochen lang das Leben auf der Jugendfarm kennenlernen.",
+          "answer": "r",
+          "en": "School classes can spend two weeks experiencing life on the youth farm.",
+          "evidence": {
+            "de": "bei uns können sich auch interessierte Klassen für 14-tägige Kurse anmelden damit sie sich mit dem bäuerlichen Leben vertraut machen"
+          }
+        }
+      ],
+      "endSeconds": 854.28,
+      "audio": "resources/listening/listening-10-teil-2.m4a",
+      "transcript": {
+        "de": "modelltest 10 Hörverstehen Teil 2 sie hören nun ein Gespräch dazu sollen sie zehn Aufgaben lösen sie hören diesen Text zweimal bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie f= falsch lesen Sie jetzt die Aufgaben\n\nNummer 46 bis 55 sie haben dazu eine Minute Zeit\n\nhören Sie jetzt das\n\nGespräch heute sind wir an einem ganz besonderen Ort zu Besuch wir sind hier am Stadtrand von Essen wo man die Natur in die Stadt geholt hat wir begrüßen Herrn griesmann Leiter des Bauernhofs Jugendfarm für Kinder und Jugendliche guten Tag Herr griesmann guten Tag sagen sie wie sind sie eigentlich auf die Idee gekommen die Jugendfarm zu gründen ja also ich bin selbst auf einem Bauernhof aufgewachsen und hatte als Kind immer Kontakt zur Natur heute kennen viele Kinder in der Großstadt ja nur Autos hochräuser und Lärm und Tiere haben sie nur in Bilderbüchern gesehen da habe ich mir gedacht es wäre doch schön wenn sie die Tiere auch mal anfassen könnten und sehen könnten wie die wirklich sind und können sich die Kinder für ihre Idee begeistern oder wollen Sie nur vor dem Computer oder Fernseher sitzen wie die Erwachsenen immer klagen sie können sich gar nicht vorstellen wie toll die Kinder es hier finden oft kommen 30 bis 50 Jugendliche nach der Schule zu uns und kümmern sich dann um die Tiere das heißt sie füttern und pflegen sie oder geh mit den Hunden spazieren was für Tiere gibt es denn eigentlich auf ihrer Farm na alle die man auf einem normalen Bauernhof sehen kann also Schafe Hühner Gänse Schweine Hunde und Pferde die sind übrigens besonders beliebt und wer bestimmt wer sich um welches Tier kümmert wer will kann Pater eines Tieres werden das heißt dass drei oder vier Jugendliche die Verantwortung für ein Tier haben meine Mitarbeiter und die Kinder besprechen dann gemeinsam wer welches Tier bekommt die Voraussetzung ist dass man drei vier Mal die Woche Zeit hat manche Kinder haben sogar mehrere Patentiere jedes Tier bekommt dann auch einen Namen ein Schaf heißt z.B Sonntag weil es an einem Sonntag geboren wurde aber die Großstadtkinder wissen doch gar nicht wie sie mit den Tieren umgehen müssen oder dafür sind wir ja hier also meine Mitarbeiter und ich wir sind alle gelernte Sozialpädagogen und Erzieher wir passen auf dass es den Tieren gut geht und dass den Jugendlichen nichts passiert und natürlich erklären wir den Kindern vorher immer genau was zu tun ist denn woher sollen sie auch wissen was jedes Tier benötigt ist es den Kindern nicht so anstrengend auch in ihrer Freizeit etwas tun zu müssen ganz und gar nicht das macht ihnen großen Spaß und ist eine gute Erholung nach so vielen Stunden in der Schule oder über den Hausaufgaben und außerdem ist es ja oft auch so dass nichts auf der Farm zu tun ist dann treffen wir uns im großen Farmhaus da wird dann erzählt getanzt und gespielt na toll kann eigentlich jedes Kind hierherkmen wenn es 11 Jahre alt ist ja und worauf ich noch hinweisen möchte bei uns können sich auch interessierte Klassen für 14-tägige Kurse anmelden damit sie sich mit dem bäuerlichen Leben vertraut machen wenn Sie zwei Wochen bei uns gearbeitet haben dann sehen sie ihren eigenen Lebensstil und ihre Umwelt mit anderen Augen als zuvuhr das ist bestimmt für alle eine Erfahrung die sich lohnt Herr griesmann vielen Dank für das Interview war mir eine Freude auf Wiedersehen hören Sie nun das Gespräch noch einmal und überprüfen Sie Ihre\n\nAntworten heute sind wir an einem ganz besonderen Ort zu Besuch wir sind hier am Stadtrand von Essen wo man die Natur in die Stadt geholt hat wir begrüßen Herrn griesmann Leiter des Bauernhofs Jugendfarm für Kinder und Jugendliche guten Tag Herr griesmann guten Tag sagen sie wie sind sie eigentlich auf die Idee gekommen die Jugendfarm zu gründen ja also ich bin selbst auf einem Bauernhof aufgewachsen und hatte als Kind immer Kontakt zur Natur heute kennen viele Kinder in der Großstadt ja nur Autos hochräuser und Lärm und Tiere haben sie nur in Bilderbüchern gesehen da habe ich mir gedacht es wäre doch schön wenn sie die Tiere auch mal anfassen könnten und sehen könnten wie die wirklich sind und können sich die Kinder für ihre Idee begeistern oder wollen Sie nur vor dem Computer oder Fernseher sitzen wie die Erwachsenen immer klagen sie können sich gar nicht vorstellen wie toll die Kinder es hier finden oft kommen 30 bis 50 Jugendliche nach der Schule zu uns und kümmern sich dann um die Tiere das heißt sie füttern und pflegen sie oder gehen mit den Hunden spazieren was für Tiere gibt es denn eigentlich auf ihrer Farm na alle die man auf einem normalen Bauernhof sehen kann also Schafe Hühner Gänse Schweine Hunde und Pferde die sind übrigens besonders beliebt und wer bestimmt wer sich um welches Tier kümmert wer will kann Pater eines Tieres werden das heißt dass drei oder vier Jugendliche die Verantwortung für ein Tier haben meine Mitarbeiter und die Kinder besprechen dann gemeinsam wer welches Tier bekommt die Voraussetzung ist dass man drei vier Mal die Woche Zeit hat manche Kinder haben sogar mehrere Patentiere jedes Tier bekommt dann auch einen Namen ein Schaf heißt z.B Sonntag weil es an einem Sonntag geboren wurde aber die Großstadtkinder wissen doch gar nicht wie sie mit den Tieren umgehen müssen oder dafür sind wir ja hier also meine Mitarbeiter und ich wir sind alle gelernte Sozialpädagogen und Erzieher wir passen auf dass es den Tieren gut geht und dass den Jugendlichen nichts passiert und natürlich erklären wir den Kindern vorher immer genau was zu tun ist denn woher sollen sie auch wissen was jedes Tier benötigt ist es den kindernn nicht so anstrengend auch in ihrer Freizeit etwas tun zu müssen ganz und gar nicht das macht ihnen großen Spaß und ist eine gute Erholung nach so vielen Stunden in der Schule oder über den Hausaufgaben und außerdem ist es ja oft auch so dass nichts auf der Farm zu tun ist dann treffen wir uns im großen Farmhaus da wird dann erzählt getan und gespielt na toll kann eigentlich jedes Kind hierherkmen wenn es 11 Jahre alt ist ja und worauf ich noch hinweisen möchte bei uns können sich auch interessierte Klassen für 14-tägige Kurse anmelden damit sie sich mit dem beuerlichen Leben vertraut machen wenn Sie zwei Wochen bei uns gearbeitet haben dann sehen sie ihren eigenen Lebensstil und ihre Umwelt mit anderen Augen als zuvorr das ist bestimmt für alle eine Erfahrung die sich lohnt Herr griesmann vielen Dank für das Interview war mir eine Freude Wiedersehen",
+        "en": "Model test 10 listening comprehension part 2 you now hear a conversation about it you have to solve ten tasks you hear this text twice in each task you have to determine did I hear that in the text or not if yes mark R right the first time you listen or afterwards if no mark f = wrong now read the tasks\n\nNumbers 46 to 55 you have one minute to do this\n\nnow hear this\n\nConversation today we are visiting a very special place we are here on the outskirts of Essen where nature has been brought into the city we welcome Mr. Griesmann head of the farm youth farm for children and young people good day Mr. Griesmann good afternoon say how did you actually come up with the idea of setting up the youth farm yes I grew up on a farm myself and was always in contact with nature as a child today many children in the big city only know cars and noise and animals they have only seen in picture books so I thought so It would be nice if you could touch the animals and see what they're really like and can the children get excited about your idea or do you just want to sit in front of the computer or TV like the adults always complain? They can't even imagine how great the children think it is here. Often 30 to 50 young people come to us after school and then look after the animals, that is, they feed and look after them or go for a walk with the dogs. What kind of animals are there on their farm? All of them that you can see on a normal farm, i.e. sheep, chickens Geese, pigs, dogs and horses, by the way, they are particularly popular and who decides who takes care of which animal. Whoever wants to can become the father of an animal. This means that three or four young people are responsible for an animal. My staff and the children then discuss together who gets which animal. The prerequisite is that you have time three four times a week. Some children even have several sponsored animals. Each animal then also gets a name. A sheep is called Sunday because it was born on a Sunday, but the city children don't know how to deal with the animals or we are for that Yes, here are my colleagues and I, we are all trained social workers and educators, we make sure that the animals are doing well and that nothing happens to the young people and of course we always explain to the children exactly what needs to be done beforehand because how are they supposed to know what each animal needs? It's not so tiring for the children to have to do something in their free time, it's a lot of fun for them and it's a good way to relax after so many hours at school or doing homework and what's more, it's often the case that there's nothing to do on the farm. Then we meet up In the big farmhouse there is storytelling, dancing and playing. Well, it's great that every child can come here when they are 11 years old, yes and what I would like to point out, interested classes can also register with us for 14-day courses so that they can familiarize themselves with farm life. If you have worked with us for two weeks then you will see your own lifestyle and your environment with different eyes than before. That is definitely an experience that is worth it for everyone, thank you very much, Mr. Griesmann\n\nIt was a pleasure for me to do the interview. Goodbye, now listen to the conversation again and check yours\n\nAnswers Today we are visiting a very special place, we are here on the outskirts of Essen where nature has been brought into the city. We welcome Mr. Griesmann, head of the farm It would be nice if you could touch the animals and see what they are really like and can the children get excited about your idea or do you just want to sit in front of the computer or TV like the adults always complain? They can't even imagine how great the children have it here. Often 30 to 50 young people come to us after school and then look after the animals, that is, they feed and look after them or go for a walk with the dogs. What kind of animals are there on their farm? All of them that you can see on a normal farm, i.e. sheep, chickens Geese, pigs, dogs and horses, by the way, they are particularly popular and who decides who takes care of which animal. Whoever wants to can become the father of an animal. This means that three or four young people are responsible for an animal. My staff and the children then discuss together who gets which animal. The prerequisite is that you have time three four times a week. Some children even have several sponsored animals. Each animal then also gets a name. A sheep is called Sunday because it was born on a Sunday, but the city children don't know how to deal with the animals or we are for that Yes, here are my employees and I, we are all trained social educators and educators, we make sure that the animals are well and that nothing happens to the young people and of course we always explain to the children exactly what needs to be done beforehand because how are they supposed to know what each animal needs? It's not so tiring for the children to have to do something in their free time, it's a lot of fun for them and it's a good way to relax after so many hours at school or doing homework and what's more, it's often the case that there's nothing to do on the farm We meet in the big farmhouse and then we talk and play. Well, it's great that any child can come here when they're 11 years old. Yes, and what I would like to point out, interested classes can also register with us for 14-day courses so that they can familiarize themselves with everyday life. If you've worked with us for two weeks, then you'll see your own lifestyle and your environment with different eyes than before. That's definitely an experience that's worth it for everyone, Mr. Griesmann. Thank you very much for the interview"
+      }
+    },
+    {
+      "number": 3,
+      "startSeconds": 854.28,
+      "questions": [
+        {
+          "number": 56,
+          "statement": "Nicht nur die Sportler, sondern auch die Besucher können im Boot fahren.",
+          "answer": "r",
+          "en": "Visitors as well as athletes can ride in the boat.",
+          "evidence": {
+            "de": "an beiden Tagen kann man sich eingehend über den Rudersport informieren und selbst einmal in ein Boot steigen"
+          }
+        },
+        {
+          "number": 57,
+          "statement": "Stellenanzeigen gibt es im Münchner Merkur an zwei Tagen in der Woche.",
+          "answer": "r",
+          "en": "Job advertisements appear in the Münchner Merkur on two days each week.",
+          "evidence": {
+            "de": "Stellenanzeigen der Münchner merkurzeitung Veröffentlichungen mittwochs und samstags ohne textwechsel und innerhalb einer Woche"
+          }
+        },
+        {
+          "number": 58,
+          "statement": "Auf der Veranstaltung kann man auch Kinderbücher kaufen.",
+          "answer": "f",
+          "en": "You can also buy children's books at the event.",
+          "evidence": {
+            "de": "ein Wasserbett und die neue Riesenrutsche von mobilspiel werden sicher alle Kinderherzen erfreuen eröffnet wird die Veranstaltung durch den Kinderbuchautor ali Mitgutsch"
+          }
+        },
+        {
+          "number": 59,
+          "statement": "Alle können an dem Internet-Einführungskurs teilnehmen.",
+          "answer": "r",
+          "en": "Everyone can attend the introductory internet course.",
+          "evidence": {
+            "de": "interneteinführung für Jung und Alt an zwei Abenden 8 und 15 Juni"
+          }
+        },
+        {
+          "number": 60,
+          "statement": "Der Schulverbund berät auf Wunsch jeden persönlich.",
+          "answer": "r",
+          "en": "The school association offers individual advice on request.",
+          "evidence": {
+            "de": "vereinbaren Sie mit uns ein persönliches Beratungsgespräch"
+          }
+        }
+      ],
+      "endSeconds": 1391.6,
+      "audio": "resources/listening/listening-10-teil-3.m4a",
+      "transcript": {
+        "de": "modelltest 10 Hörverstehen Teil 3 sie hören jetzt fünf kurze Texte sie hören diese Texte zweimal dazu sollen sie F Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F g= falsch lesen Sie jetzt die Aufgabe 56 hören Sie jetzt den Text in einem österreichischen Radiosender hören Sie folgende Ankündigung beim Tag des Rudersports auf den Neusiedl See wird den Besuchern so einiges geboten an beiden Tagen kann man sich eingehend über den Rudersport informieren und selbst einmal in ein Boot steigen außerdem findet am Samstag um 14 Uhr am Südufer ein Rennen statt bei dem Segler und Ruderer gleichzeitig auf die 10 km lange Strecke gehen und am Sonntag um 15 Uhr beginnt die große demonstrationsregat sie hören jetzt den Text noch einmal in einem österreichischen Radiosender hören Sie folgende Ankündigung beim Tag des Rudersports auf den neusiedle wird den Besuchern so einiges geboten an beiden Tagen kann man sich eingehend über den Rudersport informieren und selbst einmal in ein Boot steigen außerdem findet am Samstag um 14 Uhr am Südufer ein Rennen statt bei dem Segler und Ruderer gleichzeitig auf die 10 km lange Strecke gehen und am Sonntag um 15 Uhr beginnt die große demonstrationsregatta lesen Sie jetzt die Aufgabe 57 hören Sie jetzt den Text sie hören im Radio folgende Werbung nutzen Sie jetzt das superangegebot für Stellenanzeigen der Münchner merkurzeitung Veröffentlichungen mittwochs und samstags ohne textwechsel und innerhalb einer Woche Einzelpreis für Mittwoch 5,35 für Samstag 6 € als Doppel mit einer Ersparnis von über 29% nur 8 €. sie hören jetzt den Text noch einmal sie hören im Radio folgende Werbung nutzen Sie jetzt das superangegebot für Stellenanzeigen der Münchner merkurzeitung Veröffentlichungen mitwochs und samstags ohne textwechsel und innerhalb einer Woche Einzelpreis für Mittwoch 5,35 für Samstag 6 €. als Doppel mit einer Ersparnis von über 29% nur 8 € lesen Sie jetzt die Aufgabe 58 hören Sie jetzt den Text das wochenendmagazin im Radio kündigt an spielen und toben können Ihre lieben Kleinen am 15 Mai zwischen 14 und 18 Uhr auf 600 Mr im Rosengarten ein Wasserbett und die neue Riesenrutsche von mobilspiel werden sicher alle Kinderherzen erfreuen eröffnet wird die Veranstaltung durch den Kinderbuchautor ali Mitgutsch bei sehr schlechtem Wetter fällt die Veranstaltung aus Infos beim regentelefon unter 08914427 der retritt ist frei sie hören jetzt den Text noch einmal das wochenendmagazin im Radio kündigt an spielen und toben können Ihre lieben Kleinen am 15 Mai zwischen 14 und 18 Uhr auf 600 quadratm im Rosengarten ein Wasserbett und die neue Riesenrutsche von mobilspiel werden sicher alle Kinderherzen erfreuen eröffnet wird die Veranstaltung durch den Kind Buchautor ali Mitgutsch bei sehr schlechtem Wetter fällt die Veranstaltung aus Infos beim regentelefon unter 08912354 27 der reintritt ist frei lesen Sie jetzt die Aufgabe 59 hören Sie jetzt den Text in einer Sendung über verschiedene Weiterbildungsmöglichkeiten hören sie in der sabelakademie für Wirtschaft finden auch in diesem Sommer wieder sonderseminare statt diesmal geht es um den Computer und das Internet interneteinführung für Jung und Alt an zwei Abenden 8 und 15 Juni Aufbaukurs planen erstellen und publizieren einer Homepage vier Abende 10 17 24 Juni und 1 Juli Sabel Akademie für Wirtschaft schwantaler Straße 51 bis 55 Telefon 089 53 98 05 17 sie hören jetzt den Text noch einmal in einer Sendung über verschiedene Weiterbildungsmöglichkeiten hören Sie in der sabelakademie für Wirtschaft finden auch in diesem Sommer wieder sonderseminare statt diesmal geht es um den Computer und das Internet interneteinführung für Jung und Alt an zwei Abenden 8 und 15 Juni Aufbaukurs planen erstellen und publizieren einer Homepage vier Abende 10 17 24 Juni und 1 Juli Sabel Akademie für Wirtschaft schwalerstraße 51 bis 55 Telefon 089 53 98 0517 lesen Sie jetzt die Aufgabe 60 hören Sie jetzt den Text in einer Radiosendung zum Thema Erziehung hören Sie folgenden Tipp für eineute ildung ist es nie zu früh der Schulverbund München hilft Neigungen zu erkennen Begabungen zu pflegen und Talente zu fördern im Gymnasium in der Realschule in der Wirtschaftsschule individuell familiär leistungsorientiert vereinbaren Sie mit uns ein persönliches Beratungsgespräch Erziehung ist die wertvollste Investition fordern Sie Informationen unter 0 9 29 7029 oder 089 29 33 33 an sie hören jetzt den Text noch einmal in einer Radiosendung zum Thema Erziehung hören Sie folgenden Tipp für eine gute Ausbildung ist es nie zu früh der Schulverbund München hilft Neigungen zu erkennen Begabungen zu pflegen und Talente zu fördern im Gymnasium in der Realschule in der Wirtschaftsschule individuell familiär leistungsorientiert vereinbaren Sie mit uns ein persönliches Beratungsgespräch Erziehung ist die wertvollste Investition fordern Sie Informationen unter 089 29 7029 oder 08 9 29 33 33 an Ende des modelltests 10",
+        "en": "model test 10 listening comprehension part 3 you now hear five short texts you hear these texts twice you have to solve F tasks for each task you have to determine did I hear that in the text or not if yes mark R right the first time you hear it or after that if no mark F g= wrong now read task 56 now listen to the text on an Austrian radio station listen to the following announcement on the rowing day on Lake Neusiedl there is a lot on offer for visitors on both days Find out more about the sport of rowing and get into a boat yourself. There will also be a race on Saturday at 2 p.m. on the south bank in which sailors and rowers will go on the 10 km long route at the same time and the big demonstration regat will begin on Sunday at 3 p.m. You will now hear the text again on an Austrian radio station On Saturday at 2 p.m. there will be a race on the south bank in which sailors and rowers go on the 10 km long route at the same time and on Sunday at 3 p.m. the big demonstration regatta begins. Read task 57 now. Listen to the text. You will hear the following advertisement on the radio. Take advantage of the super offer for job advertisements from the Münchner merkurzeitung. Publications on Wednesdays and Saturdays without text changes and within a week. Single price for Wednesday 5.35 for Saturday €6 as a double with a saving of over 29% just €8. you now hear the text again you hear the following advertisement on the radio now take advantage of the super offer for job advertisements from the Münchner merkurzeitung publications on Wednesdays and Saturdays without text change and within a week single price for Wednesday 5.35 € for Saturday 6 €. as a double with a saving of over 29% only 8 € read task 58 now listen to the text the weekend magazine on the radio announces your little ones can play and run around on May 15th between 2 p.m. and 6 p.m. on 600 m in the rose garden a water bed and the new giant slide from mobilspiel are sure to delight all children's hearts the event will be opened by the children's book author Ali Mitgutsch in very bad weather the event will be canceled Information on the rain telephone on 08914427 the retritt is free you can now hear the text again the weekend magazine on the radio announces the announcement your little ones can play and run around on May 15th between 2 p.m. and 6 p.m. on 600 square meters in the rose garden a water bed and the new giant slide from mobilspiel are sure to delight all children's hearts the event will be opened by the child book author Ali Mitgutsch in very bad weather the event will be canceled information on the rain telephone on 08912354 27 entry is free read task 59 now listen to the text in a program about various further training opportunities you will be holding special seminars again this summer at the Sabel Academy for Business, this time it's about the computer and the Internet internet introduction for young and old on two evenings June 8th and 15th plan advanced course create and publish a homepage four\n\nEvenings 10 17 24 June and 1 July Sabel Academy for Economics Schwantaler Straße 51 to 55 Telephone 089 53 98 05 17 You will now hear the text again in a program about various further training opportunities. You will hear special seminars taking place again in the Sabel Academy for Economics this summer. This time it is about the computer and the Internet Internet introduction for young and old on two evenings June 8th and 15th Plan an advanced course create and publish a homepage four evenings 10 17 24 June and 1 July Sabel Academy for Economics schwalerstraße 51 to 55 Telephone 089 53 98 0517 now read task 60 now listen to the text in a radio program on the subject of education listen to the following tip for a good education it is never too early the Munich school association helps to recognize tendencies, to cultivate gifts and to promote talents in high school in the secondary school in the business school individual family performance-oriented arrange a personal consultation with us education is the most valuable investment request information on 0 9 29 7029 or 089 29 33 33 you will now hear the text again in a radio program on the subject of education listen to the following tip for a good education it is never too early the Munich school association helps to recognize tendencies, cultivate gifts and promote talents in high school in the secondary school in the business school individual family performance-oriented arrange a personal consultation with us Education is the most valuable investment request information on 089 29 7029 or 08 9 29 33 33 at the end of the model test 10"
+      }
+    }
+  ],
+  "transcriptSource": {
+    "file": "resources/listening/captions/listening-10.de.vtt",
+    "sha256": "6598655da1b144d4763dd78b2c522877c7f0b20886b13b0928c11d8a988e6d1d",
+    "format": "vtt",
+    "language": "de",
+    "autoGenerated": true,
+    "cueCount": 423
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "id": "listening-05",
+  "questionsVerified": true,
+  "keyVerified": true,
+  "parts": [
+    {
+      "number": 1,
+      "startSeconds": 0,
+      "questions": [
+        {
+          "number": 41,
+          "statement": "Die Sprecherin macht Bungee-Jumping.",
+          "answer": "f",
+          "en": "The woman goes bungee jumping.",
+          "evidence": {
+            "de": "diese Sportarten finde ich furchtbar sie machen mir einfach viel zu viel Angst wenn ich zum Beispiel beim Bungee Jumping zusie wird mir schlecht ich will mein Leben nicht aufs Spiel setzen"
+          }
+        },
+        {
+          "number": 42,
+          "statement": "Der Sprecher macht schon seit 20 Jahren Extremsport.",
+          "answer": "f",
+          "en": "The man has been doing extreme sports for twenty years.",
+          "evidence": {
+            "de": "während du fehlst siehst du dein ganzes Leben noch einmal vor dir in wenigen Minuten erlebst du noch mal alles was in den letzten 20 Jahren passiert ist"
+          }
+        },
+        {
+          "number": 43,
+          "statement": "Der Sprecher mag Extremsport nicht.",
+          "answer": "r",
+          "en": "The man does not like extreme sports.",
+          "evidence": {
+            "de": "Extremsport interessiert mich gar nicht ich habe zwar keine Angst aber ich sehe auch nicht ein warum ich mich in so eine Gefahr begeben soll"
+          }
+        },
+        {
+          "number": 44,
+          "statement": "Die Sprecherin hält nichts von Extremsport.",
+          "answer": "r",
+          "en": "The woman thinks little of extreme sports.",
+          "evidence": {
+            "de": "sie riskieren ihr Leben das halte ich einfach für blöd"
+          }
+        },
+        {
+          "number": 45,
+          "statement": "Der Sprecher hat schon oft Extremsport gemacht.",
+          "answer": "f",
+          "en": "The man has done extreme sports many times.",
+          "evidence": {
+            "de": "Extremsport ich habe es hier noch nie welchen gemacht aber ich möchte so eine extreme Sportart wirklich mal mal ausprobieren"
+          }
+        }
+      ],
+      "endSeconds": 300.12,
+      "audio": "resources/listening/listening-05-teil-1.m4a",
+      "transcript": {
+        "de": "modelltest 5 Hörverstehen Teil 1 sie hören fünf kurze Texte sie hören diese Texte nur einmal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim Hören R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt zuerst die Aufgaben\n\nNummer 41 bis 45 sie haben dazu 30 Sekunden Zeit\n\nhören Sie nun die Interviews spektakuläre und gefährliche Sportarten sogenannte Extremsportarten werden immer beliebter wir haben einige Leute danach gefragt wie Sie darüber denken hören sie nun einige Stellungnahmen\n\nNummer 41 nee da kann ich nicht über meinen Schatten springen diese Sportarten finde ich furchtbar sie machen mir einfach viel zu viel Angst wenn ich zum Beispiel beim Bungee Jumping zusie wird mir schlecht ich will mein Leben nicht aufs Spiel setzen mir sind weniger gefährliche Sportarten wie zum Beispiel Handball oder so viel lieber\n\nNummer 42 ich glaube dass die extremen Sportarten das aufregendste sind was es gibt manchmal gehe ich Fallschirmspringen und ich garantiere euch das ist super einfach fantastisch während du fehlst siehst du dein ganzes Leben noch einmal vor dir in wenigen Minuten erlebst du noch mal alles was in den letzten 20 Jahren passiert ist wirklich verrückt\n\nNummer 43 diese Sportarten also Extremsport interessiert mich gar nicht ich habe zwar keine Angst aber ich sehe auch nicht ein warum ich mich in so eine Gefahr begeben soll selbst wenn ich die Gelegenheit dazu hätte würde ich es nicht ausprobieren ich glaube sowas würde mir einfach keinen Spaß machen\n\nNummer 44 also ich verstehe die Leute die von diesen Sportarten so begeistert sind überhaupt nicht ich halte sie für Fanatiker die nicht wissen wie gefährlich das ist wahrscheinlich lieben sie das Leben nicht und haben keine Ziele wie andere Menschen sie riskieren ihr Leben das halte ich einfach für blöd\n\nNummer 45 Extremsport ich habe es hier noch nie welchen gemacht aber ich möchte so eine extreme Sportart wirklich mal mal ausprobieren na klar ich habe schon große Angst aber manche Dinge muss man eben einmal erlebt haben die Gefahr dass einem etwas Schlimmes passiert na ja überall kann einem doch was passieren",
+        "en": "Model test 5 listening comprehension part 1 you hear five short texts you hear these texts only once you have to solve five tasks for each task you have to determine did I hear that in the text or not if yes mark R as correct when listening if no mark F as incorrect now read the tasks first\n\nNumbers 41 to 45 you have 30 seconds to do this\n\nnow listen to the interviews spectacular and dangerous sports so-called extreme sports are becoming more and more popular we asked some people what they think about them now listen to some statements\n\nNumber 41, no, I can't jump over my shadow. I find these sports terrible. They just scare me way too much when I watch bungee jumping, for example. They make me sick. I don't want to put my life at risk. I much prefer less dangerous sports like handball or something like that\n\nNumber 42 I believe that extreme sports are the most exciting thing there is. Sometimes I go skydiving and I guarantee you it's just fantastic. While you're missing you see your whole life again in front of you in a few minutes you relive everything that has happened in the last 20 years\n\nNumber 43 I'm not interested in extreme sports at all. I'm not afraid, but I don't see why I should put myself in such danger. Even if I had the opportunity, I wouldn't try it out. I just don't think I would enjoy something like that\n\nNumber 44 I don't understand the people who are so enthusiastic about these sports at all. I think they are fanatics who don't know how dangerous it is. They probably don't love life and don't have goals like other people. They risk their lives. I just think that's stupid\n\nNumber 45 Extreme sports I've never done one here before but I really want to try out such an extreme sport, of course I'm very scared but some things you just have to experience once, the risk of something bad happening to you, well something can happen to you anywhere"
+      }
+    },
+    {
+      "number": 2,
+      "startSeconds": 300.12,
+      "questions": [
+        {
+          "number": 46,
+          "statement": "Sabine hat einen jüngeren Bruder.",
+          "answer": "f",
+          "en": "Sabine has a younger brother.",
+          "evidence": {
+            "de": "ich habe noch einen Bruder der ist ein Jahr älter als ich"
+          }
+        },
+        {
+          "number": 47,
+          "statement": "Sabines Bruder spielt schon länger Squash als sie.",
+          "answer": "r",
+          "en": "Sabine's brother has been playing squash longer than she has.",
+          "evidence": {
+            "de": "meine ganze Familie war Squash verrückt Vater Mutter und mein Bruder und ich durfte immer nur zusehen da bin ich ihnen dann so lange auf die Nerven gegangen bis ich mit sechs Jahren auch mitspielen durfte"
+          }
+        },
+        {
+          "number": 48,
+          "statement": "Sabine spielt auch gegen ältere Sportlerinnen.",
+          "answer": "r",
+          "en": "Sabine also plays against older sportswomen.",
+          "evidence": {
+            "de": "das bin ich auch heute noch wenn ich gegen ältere Sportlerinnen Spiele die in der Weltrangliste ganz oben stehen"
+          }
+        },
+        {
+          "number": 49,
+          "statement": "Sabines Lehrerin war immer mit auf den Turnieren.",
+          "answer": "f",
+          "en": "Sabine's teacher always accompanied her to tournaments.",
+          "evidence": {
+            "de": "meine Lehrerin und der Direktor hatten viel Verständnis für mich denn ich war ja oft weg auf Turnieren"
+          }
+        },
+        {
+          "number": 50,
+          "statement": "Sabine fährt viermal im Jahr auf Meisterschaften und Turniere.",
+          "answer": "f",
+          "en": "Sabine attends championships and tournaments four times a year.",
+          "evidence": {
+            "de": "zweimal im Jahr auf Europameisterschaften und zweimal im Jahr auf Weltmeisterschaften und dann noch die kleineren Turniere"
+          }
+        },
+        {
+          "number": 51,
+          "statement": "Nach der Schule hat Sabine eine Firma eröffnet.",
+          "answer": "f",
+          "en": "Sabine started a company after leaving school.",
+          "evidence": {
+            "de": "seit meinem Realschulabschluss arbeite ich in der Firma meiner Eltern sie haben eine squash-anlage"
+          }
+        },
+        {
+          "number": 52,
+          "statement": "Eine Herren-Bundesliga gibt es nur in anderen Ländern.",
+          "answer": "f",
+          "en": "There is a men's national league only in other countries.",
+          "evidence": {
+            "de": "du willst jetzt ein Jahr lang in der herren-bundesliga spielen warum in anderen Ländern ist das normal die Topspielerin in der Weltrangliste machen das auch ich will dadurch noch besser werden weil die Männer härter spielen"
+          }
+        },
+        {
+          "number": 53,
+          "statement": "Sabine hört gern Techno beim Training.",
+          "answer": "f",
+          "en": "Sabine likes listening to techno while training.",
+          "evidence": {
+            "de": "wenn ich vom Training kaputt bin dann höre ich gerne Musik mir gefällt eigentlich alles außer Techno"
+          }
+        },
+        {
+          "number": 54,
+          "statement": "Sabine isst nur italienische und indische Gerichte.",
+          "answer": "f",
+          "en": "Sabine eats only Italian and Indian dishes.",
+          "evidence": {
+            "de": "ich esse wahnsinnig gern indisch und Italienisch zum Glück macht das nicht so dick"
+          }
+        },
+        {
+          "number": 55,
+          "statement": "Bei einer Diät nimmt Sabine zwei bis drei Kilo ab.",
+          "answer": "r",
+          "en": "Sabine loses two to three kilos when she goes on a diet.",
+          "evidence": {
+            "de": "dann mache ich mal ein paar Tage Diät und trinke nur Obstsäfte bis die zwei drei Kilo wieder weg sind"
+          }
+        }
+      ],
+      "endSeconds": 791.6,
+      "audio": "resources/listening/listening-05-teil-2.m4a",
+      "transcript": {
+        "de": "modelltest 5 Hörverstehen Teil 2 sie hören nun ein Gespräch dazu sollen sie 10 Aufgaben lösen sie hören diesen Text zweimal bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgaben Nummer 46 bis 55 sie haben dazu eine Minute Zeit\n\nhören Sie jetzt das Gespräch\n\neine deutsche Zeitung hatte die Steffi Graf des Squash genannt Sabine schöne hat in ihrem Sport schon viel erreicht zehnmal deutsche Jugendmeisterin achtmal deutsche damenmeisterin und heute Nummer 7 auf der Welt Rangliste ich freue mich Dich heute hier im Studio begrüßen zu dürfen guten Tag Sabine guten Tag Sabine erzähl uns doch erst einmal etwas über dich ja also ich bin 1974 geboren und zwar am 27 Januar ich habe noch einen Bruder der ist ein Jahr älter als ich mit dem verstehe ich mich wirklich prima sag mal Sabine wie hast du denn eigentlich mit dem Squash angefangen ja das war so meine ganze Familie war Squash verrückt Vater Mutter und mein Bruder und ich durfte immer nur zusehen da bin ich ihnen dann so lange auf die Nerven gegangen bis ich mit sechs Jahren auch mitspielen durfte und wann kam der erste Erfolg mit neuen war ich zum ersten Mal dort Jugendmeisterin das fand ich natürlich toll als ich zehn war habe ich dann angefangen ernsthaft zu trainieren wann hast du gedacht dass Squash mehr als nur ein Hobby für dich ist somit 14 als ich zum ersten Mal deutsche damenmeisterin wurde da habe ich gegen viel ältere gewonnen da war ich natürlich ganz schön stolz drauf und das bin ich auch heute noch wenn ich gegen ältere Sportlerinnen Spiele die in der Weltrangliste ganz oben stehen du musst es natürlich viel trainieren sind dadurch deine Leistungen in der Schule schlechter geworden nein ich war eigentlich immer ganz gut in der Schule meine Lehrerin und der Direktor hatten viel Verständnis für mich denn ich war ja oft weg auf Turnieren ich war damals schon im jugendnationalteam und dem damen-nationalteam aber ich habe immer versucht in der Schule gute Zensuren zu halten was war dein Lieblingsfach Englisch ich kann besser Englisch als Deutsch durch das viele Reisen spreche ich natürlich viel Englisch zweimal im Jahr auf Europameisterschaften und zweimal im Jahr auf Weltmeisterschaften und dann noch die kleineren Turniere und was machst du jetzt beruflich seit meinem Realschulabschluss arbeite ich in der Firma meiner Eltern sie haben eine squash-anlage vom Squash spielen allein kann ich leider nicht leben in Deutschland gibt es zu viele andere Sportarten und Sportler die Erfolg haben du willst jetzt ein Jahr lang in der herren-bundesliga spielen warum in anderen Ländern ist das normal die Topspielerin in der Weltrangliste machen das auch ich will dadurch noch besser werden weil die Männer härter spielen du bist also ziemlich viel unterwegs bleibt dir denn dann noch Zeit für ein Hobby naja nicht gerade viel aber wenn ich vom Training kaputt bin dann höre ich gerne Musik mir gefällt eigentlich alles außer Techno für dich als Sportlerin ist es sicher wichtig auf dein Gewicht zu achten hältst du Diät na ein bisschen muss ich schon aufpassen ich esse wahnsinnig gern indisch und Italienisch zum Glück macht das nicht so dick aber wenn ich sehe dass ich zugenommen habe dann mache ich mal ein paar Tage Diät und trinke nur Obstsäfte bis die zwei drei Kilo wieder weg sind Sabine wir wünschen dir weiterhin viel Erfolg vielen Dank für das Interview tschüss hören Sie nun das Gespräch noch einmal und überprüfen Sie Ihre Antworten eine deutsche Zeitung hatte die Steffi Graf des Squash genannt Sabine schöne hat in ihrem Sport schon viel erreicht zehnmal deutsche Jugendmeisterin acht Mal deutsche damenmeisterin und heute\n\nNummer 7 auf der Welt Rangliste ich freue mich Dich heute hier im Studio begrüßen zu dürfen guten Tag Sabine guten Tag Sabine erzähl uns doch erst einmal etwas über dich ja also ich bin 1974 geboren und zwar am 27 Januar ich habe noch einen Bruder der ist ein Jahr älter als ich mit dem verstehe ich mich wirklich prima sag mal Sabine wie hast du denn eigentlich mit dem Squash angefangen ja das war so meine ganze Familie war Squash verrückt Vater Mutter und mein Bruder und ich durfte immer nur zusehen da bin ich ihn dann so lange auf die Nerven gegangen bis ich mit sechs Jahren auch mitspielen durfte und wann kam der erste Erfolg mit neuen war ich zum ersten Mal deutsche Jugendmeisterin das fand ich natürlich toll als ich zehn war habe ich dann angefangen ernsthaft zu trainieren wann hast du gedacht dass Squash mehr als nur ein Hobby für dich ist somit 14 als ich zum ersten Mal deutsche damenmeisterin wurde da habe ich gegen viel ältere gewonnen da war ich natürlich ganz schön stolz drauf und das bin ich auch heute noch wenn ich gegen ältere Sportlerinnen Spiele die in der Weltrangliste ganz oben stehen du musst es natürlich viel trainieren sind dadurch deine Leistungen in der Schule schlechter geworden nein ich war eigentlich immer ganz gut in der Schule meine Lehrerin und der Direktor hatten viel Verständnis für mich denn ich war ja oft weg auf Turnieren ich war damals schon im jugendnationalteam und dem damen-nationalteam aber ich habe immer versucht in der Schule gute Zensuren zu halten was war dein Lieblingsfach Englisch ich kann besser Englisch als Deutsch durch das viele Reisen spreche ich natürlich viel Englisch zweimal im Jahr auf Europameisterschaften und zweimal im Jahr auf Weltmeisterschaften und dann noch die kleineren Turniere und was machst du jetzt beruflich seit meinem Realschulabschluss arbeite ich in der Firma meiner Eltern sie haben eine squash-anlage vom Squash spielen allein kann ich leider nicht leben in Deutschland gibt es zu viele andere Sportarten und Sportler die Erfolg haben du willst jetzt ein Jahr lang in der herren-bundesliga spielen warum in anderen Ländern ist das normal die Topspielerinnen der Weltrangliste machen das auch ich will dadurch noch besser werden weil die Männer härter spielen du bist also ziemlich viel unterwegs bleibt dir denn dann noch Zeit für ein Hobby na ja nicht gerade viel aber wenn ich vom Training kaputt bin dann höre ich gerne Musik mir gefällt eigentlich alles außer Techno für dich als Sportlerin ist es sicher wichtig auf dein Gewicht zu achten hältst du Diät na ein bisschen muss ich schon aufpassen ich esse wahnsinnig gern indisch und Italienisch zum Glück macht das nicht so dick aber wenn ich sehe dass ich zugenommen habe dann mache ich mal ein paar Tage Diät und trinke nur Obstsäfte bis die zwei drei Kilo wieder weg sind Sabine wir wünschen dir weiterhin viel Erfolg vielen Dank für das Interview tschüss",
+        "en": "Model test 5 listening comprehension part 2 you now hear a conversation about it you have to solve 10 tasks you hear this text twice in each task you have to determine did I hear that in the text or not if yes mark R right the first time you listen or after that if no mark F wrong now read the tasks number 46 to 55 you have one minute to do this\n\nlisten to the conversation now\n\nA German newspaper had called Steffi the Count of Squash Sabine Schöne has already achieved a lot in her sport, ten times German youth champion, eight times German women's champion and today number 7 in the world rankings. I'm looking forward to welcoming you here in the studio today. Good day Sabine, good day Sabine. First of all, tell us a little about yourself, yes, I was born in 1974 on January 27th. I have another brother who is a year older than me. I get along really well with him you actually started playing squash, yes, that's how my whole family was crazy about squash, father, mother and my brother and I was always only allowed to watch, so I got on their nerves until I was six years old and was allowed to play and when did the first success with new ones come? I was the youth champion there for the first time. Of course I thought that was great. When I was ten I started training seriously I won a lot of older ones, of course I was pretty proud of it and I still am today when I play against older athletes who are at the top of the world rankings. Of course you have to train a lot and as a result your performance at school got worse. No, I actually always did quite well at school. My teacher and the director had a lot of understanding for me because I was often away at tournaments. I was already in the youth national team and the women's national team back then but I always tried to get good grades at school. What was your favorite subject? English I can do better English as German because of all the traveling I naturally speak a lot of English twice a year at the European Championships and twice a year at the World Championships and then the smaller tournaments and what do you do for a living now that I've graduated from secondary school I've been working in my parents' company they have a squash facility they have a squash facility I unfortunately can't make a living from playing squash alone in Germany there are too many other sports and athletes who are successful you now want to play in the men's Bundesliga for a year why is that normal in other countries the top players in the world rankings do that too I want to get even better because the men play harder. You're on the move quite a bit, so you still have time for a hobby. Well, not much, but when I'm exhausted from training, I like to listen to music. I actually like everything except techno. For you as an athlete, it's certainly important to watch your weight\n\nFruit juices until the two and three kilos are gone again Sabine, we wish you continued success, thank you for the interview, goodbye, listen to the conversation again and check your answers. A German newspaper called Steffi Graf des Squash. Sabine Schöne has already achieved a lot in her sport. She is ten times German youth champion, eight times German women's champion and today\n\nNumber 7 in the world ranking I'm happy to welcome you here in the studio today good day Sabine good day Sabine first tell us something about yourself yes I was born in 1974 on January 27th I have another brother who is a year older than me I get along really well with him tell me Sabine how did you actually start with squash yes that's how my whole family was crazy about squash father mother and my brother and I was only allowed to watch him for so long got on my nerves until I was allowed to play at the age of six and when did the first success with new ones come? I was the German youth champion for the first time. Of course I thought that was great. When I was ten I started training seriously. When did you think that squash was more than just a hobby for you? So when I was 14 when I became the German women's champion for the first time I won against much older people. Of course I was pretty proud of it and I still am today when I play against older athletes who are at the top of the world rankings. Of course you have to If you train a lot, your performance at school became worse. No, I actually always did quite well at school. My teacher and the director had a lot of understanding for me because I was often away at tournaments. I was already in the youth national team and the women's national team back then, but I always tried to keep good grades at school. What was your favorite subject? Now professionally since I graduated from secondary school, I work in my parents' company. They have a squash facility. I unfortunately can't make a living from playing squash alone. In Germany there are too many other sports and athletes who are successful. You now want to play in the men's Bundesliga for a year. Why is that normal in other countries? The top players in the world rankings do that too. I want to get even better because the men play harder I like listening to music, I actually like everything except techno. For you as an athlete, it's certainly important to watch your weight. Are you on a diet? Well, I have to be a little careful. I really like to eat Indian and Italian. Fortunately, it doesn't make me so fat, but when I see that I've gained weight, I go on a diet for a few days and only drink fruit juice until the two or three kilos are gone. Sabine, we wish you continued success, thank you for the interview. Bye"
+      }
+    },
+    {
+      "number": 3,
+      "startSeconds": 791.6,
+      "questions": [
+        {
+          "number": 56,
+          "statement": "Kinder unter 11 Jahren zahlen extra.",
+          "answer": "f",
+          "en": "Children under eleven pay extra.",
+          "evidence": {
+            "de": "der Komplettpreis gilt für zwei Erwachsene mit maximal zwei Kindern bis einschließlich 11 Jahre"
+          }
+        },
+        {
+          "number": 57,
+          "statement": "Am Montag ist das Museum geschlossen.",
+          "answer": "r",
+          "en": "The museum is closed on Mondays.",
+          "evidence": {
+            "de": "Öffnungszeiten Dienstag 14 bis 22 Uhr Mittwoch bis Sonntag 10 bis 18 Uhr"
+          }
+        },
+        {
+          "number": 58,
+          "statement": "Die Bücher bekommt man meist schon am nächsten Tag.",
+          "answer": "r",
+          "en": "You usually receive the books the very next day.",
+          "evidence": {
+            "de": "wenn sie jetzt bestellen erhalten Sie Ihre Bücher gleich am nächsten Tag in Ausnahmefällen spätestens am übernächsten Tag"
+          }
+        },
+        {
+          "number": 59,
+          "statement": "Die Veranstaltung ist für Kinder. Für Schulklassen ist sie auch offen.",
+          "answer": "r",
+          "en": "The event is for children and is also open to school classes.",
+          "evidence": {
+            "de": "apollonissimo heißt eine Veranstaltung die Kindern die antike näher bringen will mit Bild und Erzählung Klang und Tanz Speisen und Getränken die Veranstaltung findet am Sonntag ab 14 Uhr in der Glyptothek am Königsplatz statt der Eintritt beträgt für Erwachsene 5 € und für Kinder unter 12 Jahren 4 Euro Führungen für Schulklassen können auf Wunsch vereinbart werden"
+          }
+        },
+        {
+          "number": 60,
+          "statement": "Das Doppelbettsofa gibt es in vielen Farben.",
+          "answer": "f",
+          "en": "The sofa bed is available in many colours.",
+          "evidence": {
+            "de": "jugendliches Doppelbett Sofa in blauem Leder Liegefläche 150 x 200 cm fertig verpackt zum Mitnehmen nur 312 Euro"
+          }
+        }
+      ],
+      "endSeconds": 1479.84,
+      "audio": "resources/listening/listening-05-teil-3.m4a",
+      "transcript": {
+        "de": "modelltest 5 Hörverstehen Teil 3 sie hören jetzt fünf kurze Texte sie hören diese Texte zweimal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgabe 56 hören Sie jetzt den Text\n\nsie hören im Radio das Reisemagazin mit den neuesten Informationen und Angeboten [Musik] Zimmermanns besonderes Reiseangebot für die Zeit vom ersten mai bis zum 31 Oktober Urlaub in den Alpen zum Sonderpreis eine Woche im Drei-Sterne-Hotel mit Halbpension kostet jetzt nur 333 Euro der Komplettpreis gilt für zwei Erwachsene mit maximal zwei Kindern bis einschließlich 11 Jahre eigene Anreise information und Buchung unter 0180 5 0 4 0 1 0 0 Zimmermann macht's möglich sie hören jetzt den Text noch einmal sie hören im Radio das Reisemagazin mit den neuesten Informationen und Angeboten [Musik] Zimmermanns besonderes Reiseangebot für die Zeit vom ersten mai bis zum 31 Oktober Urlaub in den Alpen zum Sonderpreis eine Woche im Drei-Sterne-Hotel mit Halbpension kostet jetzt nur 333 Euro der Komplettpreis gilt für zwei Erwachsene mit maximal zwei Kindern bis einschließlich 11 Jahre eigene Anreise information und Buchung unter 0180 5 0 4 0 1 0 0 Zimmermann macht's möglich lesen Sie jetzt die Aufgabe 57 hören Sie jetzt den Text\n\nsie rufen im Bremer Landesmuseum für Kunst-\n\ndie Ausstellung 100 Jahre Sport im Rampenlicht läuft noch bis zum zweiten fünften Öffnungszeiten Dienstag 14 bis 22 Uhr Mittwoch bis Sonntag 10 bis 18 Uhr weitere Informationen unter der Nummer 0421 3613575 ich wiederhole sie hören jetzt den Text noch einmal sie rufen im Bremer Landesmuseum für Kunst und Kulturgeschichte an und bekommen folgende Auskunft\n\ndie Ausstellung 100 Jahre Sport im Rampenlicht läuft noch bis zum 2.5 Öffnungszeiten Dienstag 14 bis 22 Uhr Mittwoch bis Sonntag 10 bis 18 Uhr weitere Informationen unter der Nummer 0421 3613575 lesen Sie jetzt die Aufgabe 58 hören Sie jetzt den Text\n\nsie sind Mitglied eines Buchclubs und wollen sich über die Möglichkeiten einer telefonischen Buchbestellung informieren sie rufen deshalb an\n\nguten Tag verehrter Kunde sie sind mit dem automatischen Bestellservice des Buchclubs Bartels verbunden für Ihre Bestellung drücken Sie bitte Taste 5 Ihres Telefons geben Sie jetzt Ihre Mitgliedsnummer ein nach dem Tonzeichen erfolgt die Eingabe der Bestellnummer und der Anzahl der gewünschten Artikel fertig wenn sie jetzt bestellen erhalten Sie Ihre Bücher gleich am nächsten Tag in Ausnahmefällen spätestens am übernächsten Tag sie erreichen uns persönlich montags bis freitags von 8 bis 18 Uhr samstags von 10 bis 14 Uhr unter der Rufnummer 01805 41 52 33 oder in einer der vielen club- sie sind Mitglied eines Buchclubs und wollen sich über die Möglichkeiten einer telefonischen Buchbestellung informieren sie rufen deshalb an\n\nguten Tag verehrter Kunde sie sind mit dem automatischen Bestellservice des Buchclubs Bartels verbunden für Ihre Bestellung drücken Sie bitte Taste 5 Ihres Telefons geben Sie jetzt Ihre Mitgliedsnummer ein nach dem Tonzeichen erfolgt die Eingabe der Bestellnummer und der Anzahl der gewünschten Artikel fertig wenn sie jetzt bestellen erhalten Sie Ihre Bücher gleich am nächsten Tag in Ausnahmefällen spätestens am übernächsten Tag sie erreichen uns persönlich montags bis freitags von 8 bis 18 Uhr samstags von 10 bis 14 Uhr unter der Rufnummer 01805 41 52 33 oder in einer der vielen club-filialen in ihrer Stadt lesen Sie jetzt die Aufgabe 59 hören Sie jetzt den Text\n\nim Radio hören Sie folgende Ankündigung apollonissimo heißt eine Veranstaltung die Kindern die antike näher bringen will mit Bild und Erzählung Klang und Tanz Speisen und Getränken die Veranstaltung findet am Sonntag ab 14 Uhr in der Glyptothek am Königsplatz statt der Eintritt beträgt für Erwachsene 5 € und für Kinder unter 12 Jahren 4 Euro Führungen für Schulklassen können auf Wunsch vereinbart werden hier gelten ermäßigte Preise rufen Sie uns rechtzeitig an sie erreichen uns werktags von 9 bis 16 Uhr samstags und sonntags von 9 bis 12 Uhr sie hören jetzt den Text noch einmal im Radio hören Sie folgende Ankündigung apollonissimo heißt eine Veranstaltung die Kinder die antike näher bringen will mit Bild und Erzählung Klang und Tanz Speisen und Getränken die Veranstaltung findet am Sonntag ab 14 Uhr in der Glyptothek am Königsplatz statt der Eintritt beträgt für Erwachsene fünf Euro und für Kinder unter 12 Jahren 4 Euro Führungen für Schulklassen können auf Wunsch vereinbart werden hier gelten ermäßigte Preise rufen Sie uns rechtzeitig an sie erreichen uns werktags von 9 bis 16 Uhr samstags und sonntags von 9 bis 12 Uhr lesen Sie jetzt die Aufgabe 60 hören Sie jetzt den Text\n\nim Kaufhaus hören Sie folgende Durchsage heute in unserer möbelabteilung Riesenauswahl große Leistung super Preise hier unsere Angebote Sofa mit großem Bettkasten Velourstoff 90 x 200 cm 255 Euro Jugendzimmer 5-teilig bestehend aus Kleiderschrank Schreibtisch Regal mit Glastür bettkastenschrank und umbauliege für nur 37 Euro jugendliches Doppelbett Sofa in blauem Leder Liegefläche 150 x 200 cm fertig verpackt zum Mitnehmen nur 312 Euro Speisezimmer sie hören jetzt den Text noch einmal im Kaufhaus hören Sie folgende Durchsage [Musik] heute in unserer möbelabteilung Riesenauswahl große Leistung super Preise hier unsere Angebote Sofa mit großem Bettkasten Velourstoff 90 x 200 cm 255 Euro Jugendzimmer fünfteilig bestehend aus Kleiderschrank Schreibtisch Regal mit Glastür bettkastenschrank und umbauliege für nur 370 Euro jugendliches Doppelbett Sofa in blauem Leder Liegefläche 150 x 200 cm fertig verpackt zum Mitnehmen nur 312 Euro Speisezimmer\n\nEnde des modelltests 5",
+        "en": "Model test 5 listening comprehension part 3 you now hear five short texts you hear these texts twice you have to solve five tasks in each task you have to determine did I hear that in the text or not if yes, mark R right the first time or after listening, if no mark F wrong now read task 56 now listen to the text\n\nYou listen to the travel magazine on the radio with the latest information and offers [Music] Zimmermann's special travel offer for the period from May 1st to October 31st. Holiday in the Alps at a special price. A week in a three-star hotel with half board now only costs 333 euros. The complete price is valid for two adults with a maximum of two children up to and including 11 years you hear the text again on the radio, the travel magazine with the latest information and offers [music] Zimmermann's special travel offer for the period from May 1st to October 31st. Holiday in the Alps at a special price. One week in a three-star hotel with half board now only costs 333 euros. The complete price is valid for two adults with a maximum of two children up to and including 11 years Now read task 57 and now listen to the text\n\nthey call in the Bremen State Museum of Art\n\nThe exhibition 100 Years of Sport in the Spotlight runs until the second fifth opening hours Tuesday 2 p.m. to 10 p.m. Wednesday to Sunday 10 a.m. to 6 p.m. further information on the number 0421 3613575 I repeat you now hear the text again you call the Bremen State Museum for Art and Cultural History and get the following information\n\nThe exhibition 100 Years of Sport in the Spotlight runs until May 2nd, opening hours Tuesday 2 p.m. to 10 p.m. Wednesday to Sunday 10 a.m. to 6 p.m. further information on 0421 3613575 read task 58 now listen to the text now\n\nYou are a member of a book club and want to find out about the options for ordering books over the phone, so you call\n\nHello, dear customer, you are connected to the Bartels book club's automatic ordering service. To place your order, please press button 5 on your telephone. Now enter your membership number. After the beep, enter the order number and the number of items you want. If you order now, you will receive your books the next day. In exceptional cases, no later than the day after that. You can reach us personally on the telephone number Monday to Friday from 8 a.m. to 6 p.m. Saturday from 10 a.m. to 2 p.m 01805 41 52 33 or in one of the many clubs - you are a member of a book club and want to find out about the options for ordering books over the phone, so you call\n\nHello, dear customer, you are connected to the Bartels book club's automatic ordering service. To place your order, please press button 5 on your telephone. Now enter your membership number. After the beep, enter the order number and the number of items you want. If you order now, you will receive your books the next day. In exceptional cases, no later than the day after that. You can reach us personally on the telephone number Monday to Friday from 8 a.m. to 6 p.m. Saturday from 10 a.m. to 2 p.m 01805 41 52 33 or in one of the many club branches in your city now read task 59 and now hear the text\n\non the radio you will hear the following announcement apollonissimo is the name of an event that aims to bring children closer to antiquity with pictures and narration, sound and dance, food and drinks. The event takes place on Sunday from 2 p.m. in the Glyptothek on Königsplatz. Admission is €5 for adults and €4 for children under 12. Tours for school classes can be arranged upon request. Reduced prices apply here. Call us in good time. You can reach us on weekdays from 9 a.m. to 4 p.m. on Saturdays and Sundays from 9 a.m. to 12 p.m. you will now hear the text again on the radio you will hear the following announcement apollonissimo is the name of an event that aims to bring children closer to antiquity with pictures and narration sound and dance food and drinks the event takes place on Sunday from 2 p.m. in the Glyptothek on Königsplatz the entrance fee is five euros for adults and 4 euros for children under 12 years of age to 4 p.m. on Saturdays and Sundays from 9 a.m. to 12 p.m. read task 60 now and listen to the text\n\nin the department store you will hear the following announcement today in our furniture department huge selection great performance great prices here our offers sofa with large bed box velor fabric 90 x 200 cm 255 euros youth room 5-part consisting of wardrobe desk shelf with glass door bed box cupboard and convertible lounger for only 37 euros youthful double bed sofa in blue leather lying area 150 x 200 cm ready packed to take away only 312 euros dining room you will now hear the text again In the department store you will hear the following announcement [music] today in our furniture department huge selection great performance great prices here our offers sofa with large bed box velor fabric 90 x 200 cm 255 euros youth room five-part consisting of wardrobe desk shelf with glass door bed box cupboard and convertible lounger for only 370 euros youthful double bed sofa in blue leather lying area 150 x 200 cm ready packed to take away only 312 euros dining room\n\nEnd of model testing 5"
+      }
+    }
+  ],
+  "transcriptSource": {
+    "file": "resources/listening/captions/listening-05.de.vtt",
+    "sha256": "0c257a27835f457c0bbd3df80f8f0e21676c721a0ae4c74b0408fd485bac457b",
+    "format": "vtt",
+    "language": "de",
+    "autoGenerated": true,
+    "cueCount": 433
+  }
+}

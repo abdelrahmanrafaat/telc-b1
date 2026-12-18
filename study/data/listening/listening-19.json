@@ -1,0 +1,242 @@
+{
+  "id": "listening-19",
+  "questionsVerified": true,
+  "keyVerified": true,
+  "parts": [
+    {
+      "number": 1,
+      "startSeconds": 0,
+      "endSeconds": 358.4,
+      "audio": "resources/listening/listening-19-teil-1.m4a",
+      "questions": [
+        {
+          "number": 41,
+          "statement": "Die Sprecherin macht mit ihren Kolleginnen Sport.",
+          "answer": "r",
+          "en": "The speaker does sports with her colleagues.",
+          "evidence": {
+            "de": "Bei uns im Büro haben wir eine Laufgruppe. Neben dem Büro gibt es einen schönen Park und wir sind fünf Kolleginnen, die zusammen während der Mittagspause dort joggen gehen. Das machen wir ziemlich regelmäßig, also zwei bis dreimal pro Woche. Die Bewegung tut mir gut. Ich bin dann am Nachmittag viel wacher und konzentrierter bei der Arbeit. Laufen ist nicht nur mein Hobby, sondern mein Lieblingssport."
+          }
+        },
+        {
+          "number": 42,
+          "statement": "Der Sprecher spielt am Wochenende gerne Fußball.",
+          "answer": "f",
+          "en": "The speaker likes to play football on weekends.",
+          "evidence": {
+            "de": "Sport? Also, ich liebe Fußball. Früher war ich ziemlich sportlich und habe auch gerne gespielt. Heute mache ich das nicht mehr, weil ich nach einer schweren Verletzung mein Bein nicht mehr gut bewegen kann. Ich bin aber ein großer Fan vom FC Bayern München und interessiere mich für alle Spiele des Vereins. Am Wochenende sehe ich mir die Fußballspiele im Fernsehen an. Das macht mir auch großen Spaß."
+          }
+        },
+        {
+          "number": 43,
+          "statement": "Die Sprecherin findet Sport wichtig für ihre Gesundheit.",
+          "answer": "r",
+          "en": "The speaker believes sport is important for her health.",
+          "evidence": {
+            "de": "Früher hatte ich oft Rückenschmerzen, aber seitdem ich Sport treibe, geht es mir viel besser. Bei uns im Fitnessstudio gibt es viele Übungsmöglichkeiten und sogar ein Schwimmbad. Das ist super. Schwimmen macht mir Spaß und ist gut für meinen Rücken. Der tut mir jetzt viel seltener weh. Seit ich regelmäßig trainiere, fühle ich mich insgesamt fit und bin weniger krank."
+          }
+        },
+        {
+          "number": 44,
+          "statement": "Die Sprecherin hat keine Zeit, Sport zu treiben.",
+          "answer": "f",
+          "en": "The speaker has no time to do sports.",
+          "sourceAnswer": "r",
+          "answerNote": "Corrected source key: she exercises every day despite travelling for work.",
+          "evidence": {
+            "de": "Ich bin berufstätig und muss für meine Arbeit oft reisen. Aber trotzdem versuche ich mich jeden Tag zu bewegen. Im Internet gibt es kurze Videos mit Sportübungen. Die kann ich überall machen, auch während der Mittagspause im Büro oder im Hotelzimmer. Ich habe da meine Lieblingsübungen. Die mache ich jeden Tag. Außerdem fahre ich mit dem Fahrrad zur Arbeit. Man muss ja nicht stundenlang ins Fitnessstudio gehen. [musik]"
+          }
+        },
+        {
+          "number": 45,
+          "statement": "Der Sprecher hatte noch nie Spaß an Sport.",
+          "answer": "r",
+          "en": "The speaker has never enjoyed sports.",
+          "sourceAnswer": "f",
+          "answerNote": "Corrected source key: he describes sport at school as stressful and still has no interest in it.",
+          "evidence": {
+            "de": "Schon früher, als ich in der Schule war, war der Sportunterricht nur Stress für mich. Ich war immer unsportlich und beim Laufen der Langsamste. Das war mir früher richtig unangenehm. Die anderen Kinder haben immer über mich gelacht. Auch heute ich keine Lust zu laufen oder in ein Fitnessstudio zu gehen. Eigentlich ist das schade, denn Sport ist ja wichtig für die Gesundheit."
+          }
+        }
+      ],
+      "transcript": {
+        "de": "Telc, Deutsch B1 Zertifikat Deutsch Hörverstehen, Teil 1 Sie hören nun fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41 bis 45 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 41 bis 45. Markieren Sie Plus gleich richtig und Minus gleich falsch auf dem Antwortbogen. Lesen Sie jetzt die Aufgaben 41 bis 45. Sie haben dazu 30 Sekunden Zeit.\n\n[musik] Hören Sie nun die Interviews. Heute beschäftigen wir uns mit der Frage, wie wichtig ist Ihnen Sport in Ihrem Leben? Und fragen Menschen in München. Hören Sie einige Antworten dazu.\n\nNummer 41 Bei uns im Büro haben wir eine Laufgruppe. Neben dem Büro gibt es einen schönen Park und wir sind fünf Kolleginnen, die zusammen während der Mittagspause dort joggen gehen. Das machen wir ziemlich regelmäßig, also zwei bis dreimal pro Woche. Die Bewegung tut mir gut. Ich bin dann am Nachmittag viel wacher und konzentrierter bei der Arbeit. Laufen ist nicht nur mein Hobby, sondern mein Lieblingssport.\n\nNummer 42. Sport? Also, ich liebe Fußball. Früher war ich ziemlich sportlich und habe auch gerne gespielt. Heute mache ich das nicht mehr, weil ich nach einer schweren Verletzung mein Bein nicht mehr gut bewegen kann. Ich bin aber ein großer Fan vom FC Bayern München und interessiere mich für alle Spiele des Vereins. Am Wochenende sehe ich mir die Fußballspiele im Fernsehen an. Das macht mir auch großen Spaß.\n\nNummer 43. Früher hatte ich oft Rückenschmerzen, aber seitdem ich Sport treibe, geht es mir viel besser. Bei uns im Fitnessstudio gibt es viele Übungsmöglichkeiten und sogar ein Schwimmbad. Das ist super. Schwimmen macht mir Spaß und ist gut für meinen Rücken. Der tut mir jetzt viel seltener weh. Seit ich regelmäßig trainiere, fühle ich mich insgesamt fit und bin weniger krank.\n\nNummer 44. Ich bin berufstätig und muss für meine Arbeit oft reisen. Aber trotzdem versuche ich mich jeden Tag zu bewegen. Im Internet gibt es kurze Videos mit Sportübungen. Die kann ich überall machen, auch während der Mittagspause im Büro oder im Hotelzimmer. Ich habe da meine Lieblingsübungen. Die mache ich jeden Tag. Außerdem fahre ich mit dem Fahrrad zur Arbeit. Man muss ja nicht stundenlang ins Fitnessstudio gehen.\n\n[musik]\n\nNummer 45. Schon früher, als ich in der Schule war, war der Sportunterricht nur Stress für mich. Ich war immer unsportlich und beim Laufen der Langsamste. Das war mir früher richtig unangenehm. Die anderen Kinder haben immer über mich gelacht. Auch heute ich keine Lust zu laufen oder in ein Fitnessstudio zu gehen. Eigentlich ist das schade, denn Sport ist ja wichtig für die Gesundheit.\n\nEnde des Tests Hörverstehen Teil 1.",
+        "en": "Telc, German B1 Certificate German Listening Comprehension, Part 1 You will now hear five short texts. To do this, you have to solve five tasks. You only hear these texts once. As you listen, decide whether statements 41 to 45 are true or false. Mark your answers on the answer sheet for questions 41 to 45. Mark plus equals correct and minus equals incorrect on the answer sheet. Now read tasks 41 to 45. You have 30 seconds to do this. [music] Now listen to the interviews. Today we're looking at the question, how important is sport to you in your life? And people in Munich ask. Hear some answers. Number 41 We have a running group in our office. There is a beautiful park next to the office and five of us colleagues go jogging there together during our lunch break. We do this fairly regularly, two to three times a week. The movement is good for me. I'm much more awake and focused at work in the afternoon. Running is not just my hobby, but my favorite sport. Number 42. Sports? Well, I love football. I used to be quite sporty and enjoyed playing. Today I don't do that anymore because I can no longer move my leg well after a serious injury. But I am a big fan of FC Bayern Munich and am interested in all of the club's games. At the weekend I watch the football games on TV. I really enjoy that too. Number 43. I used to have a lot of back pain, but since I started exercising I feel much better. Our gym has lots of exercise options and even a swimming pool. That's great. I enjoy swimming and it's good for my back. It hurts me much less often now. Since I've been training regularly, I've felt fitter overall and been sick less. Number 44. I work and have to travel often for my work. But I still try to move every day. There are short videos with sports exercises on the Internet. I can do this anywhere, even during my lunch break in the office or in the hotel room. I have my favorite exercises there. I do that every day. I also ride my bike to work. You don't have to go to the gym for hours. [music] Number 45. Even before, when I was at school, physical education classes were just stressful for me. I was always unathletic and the slowest when running. That used to make me really uncomfortable. The other children always laughed at me. Even today I don't feel like running or going to a gym. That's actually a shame, because sport is important for your health. End of the listening comprehension test part 1."
+      }
+    },
+    {
+      "number": 2,
+      "startSeconds": 358.4,
+      "endSeconds": 1163.8,
+      "audio": "resources/listening/listening-19-teil-2.m4a",
+      "questions": [
+        {
+          "number": 46,
+          "statement": "Der Fahrlehrer meint, dass man nur bis zum Alter von 70 Jahren noch Auto fahren sollte.",
+          "answer": "f",
+          "en": "The driving instructor says that you should only drive a car until you are 70 years old.",
+          "evidence": {
+            "de": "Das bedeutet, dass ich mit Leuten ab 17 Jahren, aber manchmal auch mit über 70-Jährigen unterwegs bin. 70 Jahre? Ist es überhaupt eine gute Idee, in dem Alter noch Auto zu fahren? Na ja, das kommt auf die Person an, aber wenn die Reaktionen noch gut sind, warum sollte man dann nicht mehr selbst fahren? Warum sind Sie denn eigentlich Fahrlehrer geworden, Herr Thomsen? Das ist eine gute Frage. Als"
+          }
+        },
+        {
+          "number": 47,
+          "statement": "Herr Thomsen wollte schon immer als Fahrlehrer arbeiten.",
+          "answer": "f",
+          "en": "Mr. Thomsen always wanted to work as a driving instructor.",
+          "evidence": {
+            "de": "Als Lehrer zu arbeiten hat mich früher nie interessiert. Ich war zuerst Busfahrer. Aber als ein Freund eine Fahrschule eröffnet hat, habe ich die Ausbildung zum Fahrlehrer gemacht. Jetzt macht mir dieser Beruf wirklich viel Spaß. Was gefällt Ihnen denn am besten bei Ihrer Arbeit? Es ist toll, viele unterschiedliche Menschen, auch aus anderen Ländern kennenzulernen und man hört oft interessante Sachen. Außerdem bin ich selbst schon immer sehr gern"
+          }
+        },
+        {
+          "number": 48,
+          "statement": "Dem Fahrlehrer gefällt der Kontakt zu verschiedenen Personen.",
+          "answer": "r",
+          "en": "The driving instructor likes the contact with different people.",
+          "evidence": {
+            "de": "Es ist toll, viele unterschiedliche Menschen, auch aus anderen Ländern kennenzulernen und man hört oft interessante Sachen. Außerdem bin ich selbst schon immer sehr gern Auto gefahren und jetzt kann ich anderen Menschen das Fahren beibringen. Was gefällt Ihnen denn nicht an Ihrem Beruf? Aufregend sind die Fahrprüfungen. Ich bin selbst immer sehr nervös und hoffe, dass alle die Prüfung bestehen. Oh ja, das glaube ich. Ich musste meine Fahrprüfung"
+          }
+        },
+        {
+          "number": 49,
+          "statement": "Die Journalistin hat ihre Fahrprüfung beim ersten Mal bestanden.",
+          "answer": "f",
+          "en": "The journalist passed her driving test the first time.",
+          "evidence": {
+            "de": "Ich musste meine Fahrprüfung dreimal machen, bis ich sie endlich geschafft habe. Aber heute können Sie ja Autofahren. Ja, da haben Sie recht. Erzählen Sie uns doch, wie Ihr typischer Arbeitstag aussieht. Ich bin die meiste Zeit im Auto unterwegs. Als Fahrlehrer darf man allerdings pro Tag nicht länger als 8 Stunden Fahrunterricht geben. Zusätzlich übernehme ich zweimal pro Woche abends den Theorieunterricht. Der findet immer im Kursraum statt und"
+          }
+        },
+        {
+          "number": 50,
+          "statement": "Der Fahrlehrer unterrichtet täglich im Kursraum.",
+          "answer": "f",
+          "en": "The driving instructor teaches daily in the course room.",
+          "evidence": {
+            "de": "Zusätzlich übernehme ich zweimal pro Woche abends den Theorieunterricht. Der findet immer im Kursraum statt und wir sprechen dabei über die Verkehrsregeln. Das sind dann lange Arbeitstage. Mit wie vielen Schülerinnen und Schülern fahren Sie ungefähr am Tag? Also, normalerweise sehe ich vier bis sechs Schüler pro Tag, denn wir fahren in der Stadt 90 Minuten lang mit einem Fahrschüler. Bei Autobahn- oder Nachtfahrten braucht man 120 Minuten Zeit. Wie"
+          }
+        },
+        {
+          "number": 51,
+          "statement": "Eine Trainingseinheit auf der Autobahn dauert länger als in der Stadt.",
+          "answer": "r",
+          "en": "A training session on the highway takes longer than in the city.",
+          "evidence": {
+            "de": "normalerweise sehe ich vier bis sechs Schüler pro Tag, denn wir fahren in der Stadt 90 Minuten lang mit einem Fahrschüler. Bei Autobahn- oder Nachtfahrten braucht man 120 Minuten Zeit."
+          }
+        },
+        {
+          "number": 52,
+          "statement": "Die meisten Fahrschülerinnen und Fahrschüler haben Freude am Fahrunterricht.",
+          "answer": "r",
+          "en": "Most driving students enjoy driving lessons.",
+          "evidence": {
+            "de": "Nur wenigen machen die Fahrstunden keinen Spaß. Angst haben sie nur, wenn sie die Fahrprüfung machen. Aber ich versuche, sie vorher zu beruhigen. Dann sind Sie bestimmt ein sehr freundlicher Fahrlehrer. Mein Fahrlehrer war damals oft unfreundlich und hat geschimpft, wenn man beim Fahren etwas falsch gemacht hat. Das vergesse ich nie. Ich war froh, als ich meinen Führerschein hatte und keine Fahrstunden mehr brauchte. Wie reagieren Sie denn bei"
+          }
+        },
+        {
+          "number": 53,
+          "statement": "Die Journalistin hat negative Erinnerungen an ihren Fahrlehrer.",
+          "answer": "r",
+          "en": "The journalist has negative memories of her driving instructor.",
+          "evidence": {
+            "de": "Mein Fahrlehrer war damals oft unfreundlich und hat geschimpft, wenn man beim Fahren etwas falsch gemacht hat. Das vergesse ich nie. Ich war froh, als ich meinen Führerschein hatte und keine Fahrstunden mehr brauchte. Wie reagieren Sie denn bei Fehlern? Es ist ja mein Beruf, jemandem zu zeigen, wie man Auto fährt. Fehler sind ganz normal. Gestern habe ich aber selbst einen Schreck bekommen. Eine Fahrschülerin ist plötzlich so schnell"
+          }
+        },
+        {
+          "number": 54,
+          "statement": "Gestern hat Herr Thomsen eine gefährliche Situation erlebt.",
+          "answer": "r",
+          "en": "Yesterday Mr. Thomsen experienced a dangerous situation.",
+          "evidence": {
+            "de": "Gestern habe ich aber selbst einen Schreck bekommen. Eine Fahrschülerin ist plötzlich so schnell auf die Autobahn gefahren, dass wir fast einen Unfall hatten. Das war eine aufregende Fahrstunde. Oh je, hoffentlich passiert das nicht oft. Aber sie haben ja gesagt, dass sie ihren Beruf eigentlich gerne ausüben. Zum Schluss noch ein Tipp für unsere Hörerinnen und Hörer. Was braucht man, um sich für den Fahrunterricht anzumelden? Das ist eine"
+          }
+        },
+        {
+          "number": 55,
+          "statement": "Den Erste-Hilfe-Kurs muss man in der Fahrschule machen.",
+          "answer": "f",
+          "en": "You have to take the first aid course at driving school.",
+          "evidence": {
+            "de": "Man kann diesen aber auch vorher bei einer anderen Institution machen. Vielen Dank, Herr Thomsen, für diese Informationen und das interessante Gespräch. Ich wünsche eine gute Fahrt. Hören Sie nun das Gespräch zum zweiten Mal und überprüfen Sie Ihre Antworten. Heute spreche ich mit Thorsten Thomsen über seine Arbeit. Er ist Fahrlehrer bei einer Fahrschule in Kiel und zeigt jungen Menschen, wie man Auto fährt. Guten Tag, Herr Thomsen. Guten"
+          }
+        }
+      ],
+      "transcript": {
+        "de": "Hörverstehen Teil 2. Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46 bis 55 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 46 bis 55. Markieren Sie plus gleich richtig und minus gleich falsch auf dem Antwortbogen. Lesen Sie jetzt die Aufgaben 46 bis 55. Sie haben dazu eine Minute Zeit.\n\nHören Sie jetzt das Gespräch. Heute spreche ich mit Thorsten Thomsen über seine Arbeit. Er ist Fahrlehrer bei einer Fahrschule in Kiel und zeigt jungen Menschen, wie man Auto fährt. Guten Tag, Herr Thomsen. Guten Tag. Sie sprechen von jungen Menschen, aber ich fahre mit sehr unterschiedlichen Leuten, z.B. auch mit Personen, die lange nicht mehr mit dem Auto gefahren sind und wieder mehr Übung brauchen. Das bedeutet, dass ich mit Leuten ab 17 Jahren, aber manchmal auch mit über 70-Jährigen unterwegs bin. 70 Jahre? Ist es überhaupt eine gute Idee, in dem Alter noch Auto zu fahren? Na ja, das kommt auf die Person an, aber wenn die Reaktionen noch gut sind, warum sollte man dann nicht mehr selbst fahren? Warum sind Sie denn eigentlich Fahrlehrer geworden, Herr Thomsen? Das ist eine gute Frage. Als Lehrer zu arbeiten hat mich früher nie interessiert. Ich war zuerst Busfahrer. Aber als ein Freund eine Fahrschule eröffnet hat, habe ich die Ausbildung zum Fahrlehrer gemacht. Jetzt macht mir dieser Beruf wirklich viel Spaß. Was gefällt Ihnen denn am besten bei Ihrer Arbeit? Es ist toll, viele unterschiedliche Menschen, auch aus anderen Ländern kennenzulernen und man hört oft interessante Sachen. Außerdem bin ich selbst schon immer sehr gern Auto gefahren und jetzt kann ich anderen Menschen das Fahren beibringen. Was gefällt Ihnen denn nicht an Ihrem Beruf? Aufregend sind die Fahrprüfungen. Ich bin selbst immer sehr nervös und hoffe, dass alle die Prüfung bestehen. Oh ja, das glaube ich. Ich musste meine Fahrprüfung dreimal machen, bis ich sie endlich geschafft habe. Aber heute können Sie ja Autofahren. Ja, da haben Sie recht. Erzählen Sie uns doch, wie Ihr typischer Arbeitstag aussieht. Ich bin die meiste Zeit im Auto unterwegs. Als Fahrlehrer darf man allerdings pro Tag nicht länger als 8 Stunden Fahrunterricht geben. Zusätzlich übernehme ich zweimal pro Woche abends den Theorieunterricht. Der findet immer im Kursraum statt und wir sprechen dabei über die Verkehrsregeln. Das sind dann lange Arbeitstage. Mit wie vielen Schülerinnen und Schülern fahren Sie ungefähr am Tag? Also, normalerweise sehe ich vier bis sechs Schüler pro Tag, denn wir fahren in der Stadt 90 Minuten lang mit einem Fahrschüler. Bei Autobahn- oder Nachtfahrten braucht man 120 Minuten Zeit. Wie gehen Sie mit besonders ängstlichen Fahrschülerinnen und Fahrschülern um? Da gibt es gar nicht so viele. Nur wenigen machen die Fahrstunden keinen Spaß. Angst haben sie nur, wenn sie die Fahrprüfung machen. Aber ich versuche, sie vorher zu beruhigen. Dann sind Sie bestimmt ein sehr freundlicher Fahrlehrer. Mein Fahrlehrer war damals oft unfreundlich und hat geschimpft, wenn man beim Fahren etwas falsch gemacht hat. Das vergesse ich nie. Ich war froh, als ich meinen Führerschein hatte und keine Fahrstunden mehr brauchte. Wie reagieren Sie denn bei Fehlern? Es ist ja mein Beruf, jemandem zu zeigen, wie man Auto fährt. Fehler sind ganz normal. Gestern habe ich aber selbst einen Schreck bekommen. Eine Fahrschülerin ist plötzlich so schnell auf die Autobahn gefahren, dass wir fast einen Unfall hatten. Das war eine aufregende Fahrstunde. Oh je, hoffentlich passiert das nicht oft. Aber sie haben ja gesagt, dass sie ihren Beruf eigentlich gerne ausüben. Zum Schluss noch ein Tipp für unsere Hörerinnen und Hörer. Was braucht man, um sich für den Fahrunterricht anzumelden? Das ist eine gute Frage. Man benötigt für die Anmeldung einen Personalausweis oder Reisepass, ein Passbild und eine Bescheinigung über einen Sehtest. Ein Erste-Hilfe-Kurs wird bei uns in der Fahrschule angeboten. Man kann diesen aber auch vorher bei einer anderen Institution machen. Vielen Dank, Herr Thomsen, für diese Informationen und das interessante Gespräch. Ich wünsche eine gute Fahrt.\n\nHören Sie nun das Gespräch zum zweiten Mal und überprüfen Sie Ihre Antworten. Heute spreche ich mit Thorsten Thomsen über seine Arbeit. Er ist Fahrlehrer bei einer Fahrschule in Kiel und zeigt jungen Menschen, wie man Auto fährt. Guten Tag, Herr Thomsen. Guten Tag. Sie sprechen von jungen Menschen, aber ich fahre mit sehr unterschiedlichen Leuten, z.B. auch mit Personen, die lange nicht mehr mit dem Auto gefahren sind und wieder mehr Übung brauchen. Das bedeutet, dass ich mit Leuten ab 17 Jahren, aber manchmal auch mit über 70-Jährigen unterwegs bin. 70 Jahre? Ist es überhaupt eine gute Idee, in dem Alter noch Auto zu fahren? Na ja, das kommt auf die Person an, aber wenn die Reaktionen noch gut sind, warum sollte man dann nicht mehr selbst fahren? Warum sind Sie denn eigentlich Fahrlehrer geworden, Herr Thomsen? Das ist eine gute Frage. Als Lehrer zu arbeiten hat mich früher nie interessiert. Ich war zuerst Busfahrer, aber als ein Freund eine Fahrschule eröffnet hat, habe ich die Ausbildung zum Fahrlehrer gemacht. Jetzt macht mir dieser Beruf wirklich viel Spaß. Was gefällt Ihnen denn am besten bei Ihrer Arbeit? Es ist toll, viele unterschiedliche Menschen, auch aus anderen Ländern, kennenzulernen und man hört oft interessante Sachen. Außerdem bin ich selbst schon immer sehr gern Auto gefahren und jetzt kann ich anderen Menschen das Fahren beibringen. Was gefällt Ihnen denn nicht an Ihrem Beruf? Aufregend sind die Fahrprüfungen. Ich bin selbst immer sehr nervös und hoffe, dass alle die Prüfung bestehen. Oh ja, das glaube ich. Ich musste meine Fahrprüfung dreimal machen, bis ich sie endlich geschafft habe. Aber heute können Sie ja Autofahren. Ja, da haben Sie recht. Erzählen Sie uns doch, wie Ihr typischer Arbeitstag aussieht. Ich bin die meiste Zeit im Auto unterwegs. Als Fahrlehrer darf man allerdings pro Tag nicht länger als 8 Stunden Fahrunterricht geben. Zusätzlich übernehme ich zweimal pro Woche abends den Theorieunterricht. Der findet immer im Kursraum statt und wir sprechen dabei über die Verkehrsregeln. Das sind dann lange Arbeitstage. Mit wie vielen Schülerinnen und Schülern fahren Sie ungefähr am Tag? Also, normalerweise sehe ich vier bis sechs Schüler pro Tag, denn wir fahren in der Stadt 90 Minuten lang mit einem Fahrschüler. Bei Autobahn- oder Nachtfahrten braucht man 120 Minuten Zeit. Wie gehen Sie mit besonders ängstlichen Fahrschülerinnen und Fahrschülern um? Da gibt es gar nicht so viele. Nur wenigen machen die Fahrstunden keinen Spaß. Angst haben sie nur, wenn sie die Fahrprüfung machen. Aber ich versuche, sie vorher zu beruhigen. Dann sind Sie bestimmt ein sehr freundlicher Fahrlehrer. Mein Fahrlehrer war damals oft unfreundlich und hat geschimpft, wenn man beim Fahren etwas falsch gemacht hat. Das vergesse ich nie. Ich war froh, als ich meinen Führerschein hatte und keine Fahrstunden mehr brauchte. Wie reagieren Sie denn bei Fehlern? Es ist ja mein Beruf, jemandem zu zeigen, wie man Auto fährt. Fehler sind ganz normal. Gestern habe ich aber selbst einen Schreck bekommen. Eine Fahrschülerin ist plötzlich so schnell auf die Autobahn gefahren, dass wir fast einen Unfall hatten. Das war eine aufregende Fahrstunde. Oh je, hoffentlich passiert das nicht oft. Aber Sie haben ja gesagt, dass Sie Ihren Beruf eigentlich gerne ausüben. Zum Schluss noch ein Tipp für unsere Hörerinnen und Hörer. Was braucht man, um sich für den Fahrunterricht anzumelden? Das ist eine gute Frage. Man benötigt für die Anmeldung einen Personalausweis oder Reisepass, ein Passbild und eine Bescheinigung über einen Sehtest. Ein Erste-Hilfe-Kurs wird bei uns in der Fahrschule angeboten. Man kann diesen aber auch vorher bei einer anderen Institution machen. Vielen Dank, Herr Thomsen, für diese Informationen und das interessante Gespräch. Ich wünsche eine gute Fahrt.\n\nEnde des Tests Hörverstehen Teil 2.",
+        "en": "Listening Comprehension Part 2. You will now hear a conversation. To do this, you have to solve ten tasks. You hear the conversation twice. As you listen, decide whether statements 46 to 55 are true or false. Mark your answers on the answer sheet for questions 46 to 55. Mark plus equals correct and minus equals incorrect on the answer sheet. Now read tasks 46 to 55. You have one minute to do this. Listen to the conversation now. Today I'm talking to Thorsten Thomsen about his work. He is a driving instructor at a driving school in Kiel and shows young people how to drive. Good afternoon, Mr. Thomsen. Good day. You're talking about young people, but I drive with very different people, for example people who haven't driven a car for a long time and need more practice. This means that I travel with people aged 17 and over, but sometimes also with people over 70. 70 years? Is it even a good idea to drive a car at this age? Well, it depends on the person, but if the reactions are still good, then why shouldn't you drive yourself anymore? Why did you actually become a driving instructor, Mr. Thomsen? That's a good question. I never used to be interested in working as a teacher. I was a bus driver first. But when a friend opened a driving school, I trained to become a driving instructor. Now I really enjoy this job. What do you like most about your work? It's great to get to know lots of different people, including from other countries, and you often hear interesting things. I've also always loved driving and now I can teach other people how to drive. What don't you like about your job? The driving tests are exciting. I'm always very nervous myself and hope that everyone passes the exam. Oh yes, I think so. I had to take my driving test three times before I finally passed it. But today you can drive a car. Yes, you're right. Tell us what your typical working day looks like. I travel in the car most of the time. However, as a driving instructor you are not allowed to give driving lessons for more than 8 hours per day. I also take theory classes twice a week in the evenings. It always takes place in the classroom and we talk about traffic rules. Those are long working days. Approximately how many students do you travel with per day? So, I usually see four to six students a day because we drive around the city for 90 minutes with a student driver. When driving on the highway or at night you need 120 minutes. How do you deal with particularly anxious student drivers?\n\nThere aren't that many. Only a few people don't enjoy driving lessons. The only time they are afraid is when they take the driving test. But I'll try to calm her down first. Then you are definitely a very friendly driving instructor. Back then, my driving instructor was often unfriendly and scolded if you did something wrong while driving. I'll never forget that. I was happy when I had my driving license and no longer needed driving lessons. How do you react when mistakes are made? It's my job to show someone how to drive a car. Mistakes are completely normal. But yesterday I got a shock myself. A student driver suddenly drove onto the highway so fast that we almost had an accident. That was an exciting driving lesson. Oh dear, hopefully this doesn't happen often. But they said that they actually enjoy their job. Finally, a tip for our listeners. What do you need to register for driving lessons? That's a good question. To register you need an ID card or passport, a passport photo and a certificate of an eye test. We offer a first aid course at our driving school. You can also do this beforehand at another institution. Thank you, Mr. Thomsen, for this information and the interesting conversation. I wish you a safe journey. Now listen to the conversation for the second time and check your answers. Today I'm talking to Thorsten Thomsen about his work. He is a driving instructor at a driving school in Kiel and shows young people how to drive. Good afternoon, Mr. Thomsen. Good day. You're talking about young people, but I drive with very different people, for example people who haven't driven a car for a long time and need more practice. This means that I travel with people aged 17 and over, but sometimes also with people over 70. 70 years? Is it even a good idea to drive a car at this age? Well, it depends on the person, but if the reactions are still good, then why shouldn't you drive yourself anymore? Why did you actually become a driving instructor, Mr. Thomsen? That's a good question. I never used to be interested in working as a teacher. I was a bus driver at first, but when a friend opened a driving school, I trained to become a driving instructor. Now I really enjoy this job. What do you like most about your work? It's great to get to know lots of different people, including from other countries, and you often hear interesting things. I've also always loved driving and now I can teach other people how to drive.\n\nWhat don't you like about your job? The driving tests are exciting. I'm always very nervous myself and hope that everyone passes the exam. Oh yes, I think so. I had to take my driving test three times before I finally passed it. But today you can drive a car. Yes, you're right. Tell us what your typical working day looks like. I travel in the car most of the time. However, as a driving instructor you are not allowed to give driving lessons for more than 8 hours per day. I also take theory classes twice a week in the evenings. It always takes place in the classroom and we talk about traffic rules. Those are long working days. Approximately how many students do you travel with per day? So, I usually see four to six students a day because we drive around the city for 90 minutes with a student driver. When driving on the highway or at night you need 120 minutes. How do you deal with particularly anxious student drivers? There aren't that many. Only a few people don't enjoy driving lessons. The only time they are afraid is when they take the driving test. But I'll try to calm her down first. Then you are definitely a very friendly driving instructor. Back then, my driving instructor was often unfriendly and scolded if you did something wrong while driving. I'll never forget that. I was happy when I had my driving license and no longer needed driving lessons. How do you react when mistakes are made? It's my job to show someone how to drive a car. Mistakes are completely normal. But yesterday I got a shock myself. A student driver suddenly drove onto the highway so fast that we almost had an accident. That was an exciting driving lesson. Oh dear, hopefully this doesn't happen often. But you said that you actually enjoy your job. Finally, a tip for our listeners. What do you need to register for driving lessons? That's a good question. To register you need an ID card or passport, a passport photo and a certificate of an eye test. We offer a first aid course at our driving school. You can also do this beforehand at another institution. Thank you, Mr. Thomsen, for this information and the interesting conversation. I wish you a safe journey. End of the listening comprehension test part 2."
+      }
+    },
+    {
+      "number": 3,
+      "startSeconds": 1163.8,
+      "endSeconds": 1709,
+      "audio": "resources/listening/listening-19-teil-3.m4a",
+      "questions": [
+        {
+          "number": 56,
+          "statement": "In Westdeutschland wird es am Sonntag schneien.",
+          "answer": "r",
+          "en": "It will snow in West Germany on Sunday.",
+          "evidence": {
+            "de": "Hören Sie jetzt den Text. Sie hören den Wetterbericht für das Wochenende. Hier ist der Wetterbericht für das Wochenende in Westdeutschland. Am Samstag ist es in vielen Gebieten den ganzen Tag kalt, aber sonnig. Nur in Köln kann es am Morgen noch neblig sein. Am Sonntag wird es in der gesamten Region bewölkt und es kommt immer wieder zu Schneefällen. Die Temperaturen liegen nur noch zwischen -2 und -5 Grad."
+          }
+        },
+        {
+          "number": 57,
+          "statement": "Die Sprachschule ist am Freitag den ganzen Tag geöffnet.",
+          "answer": "f",
+          "en": "The language school is open all day on Friday.",
+          "evidence": {
+            "de": "Hören Sie jetzt den Text. Sie rufen bei einer Sprachschule an und hören folgende Ansage auf dem Anrufbeantworter. Guten Tag, hier ist die Sprachschule Schirmer. Leider sind wir gerade nicht erreichbar. Bitte rufen Sie während unserer Öffnungszeiten wieder an. Diese sind Montags bis Donnerstags von 9:00 Uhr bis 12:30 Uhr und von 15:00 Uhr bis 19:00 Uhr und am Freitag von 9:00 Uhr bis 13:00 Uhr. Sie können uns gerne eine Nachricht auf dem Anrufbeantworter hinterlassen."
+          }
+        },
+        {
+          "number": 58,
+          "statement": "Der Zug von Hamburg Hauptbahnhof nach Berlin hat Verspätung.",
+          "answer": "f",
+          "en": "The train from Hamburg Central Station to Berlin is late.",
+          "evidence": {
+            "de": "Hören Sie jetzt den Text. Sie sitzen im Zug und hören folgende Durchsage. Liebe Fahrgäste, wir erreichen unser nächstes Reiseziel, Hamburg Hauptbahnhof. Dort haben Sie Anschluss an folgende Züge. Der ICE 507 nach Berlin fährt pünktlich um 14:28 Uhr von Gleis 7 ab. Der Regionalexpress nach Kiel fährt heute ausnahmsweise von Gleis 3. Leider verspätet sich dieser Zug um mindestens 20 Minuten. Wir bitten Sie um Ihr Verständnis. Vielen Dank."
+          }
+        },
+        {
+          "number": 59,
+          "statement": "Im Radio kann man kostenlose Karten für eine Musikveranstaltung bekommen.",
+          "answer": "r",
+          "en": "You can get free tickets to a music event on the radio.",
+          "evidence": {
+            "de": "Hören Sie jetzt den Text. Im Radio hören Sie folgende Nachricht. Liebe Hörerinnen und Hörer, jetzt haben wir eine tolle Gelegenheit für Sie. Am 12. und 13. Juli findet auch in diesem Jahr wieder das Musikfestival Lollapalooza im Olympiastadion Berlin statt. Das Programm finden Sie im Internet. Sie haben nun eine einmalige Chance. Wir verschenken zwei Tickets für dieses Festival. Rufen Sie schnell an. Vielleicht gehören die Tickets gleich Ihnen."
+          }
+        },
+        {
+          "number": 60,
+          "statement": "Auf dem Bauernmarkt kann man zweimal pro Woche Fisch kaufen.",
+          "answer": "f",
+          "en": "You can buy fish at the farmers market twice a week.",
+          "evidence": {
+            "de": "Hören Sie jetzt den Text. Sie hören folgende Werbung im Radio. Kommen Sie doch auf den Bauernmarkt in Sinsheim. Immer mittwochs und samstags finden Sie dort frische und gesunde Produkte direkt von Bauern aus der Region. Es erwartet Sie ein großes Angebot an Obst, Gemüse und Blumen, sowie Waren, Käse, Wurst und Fleisch. Frischer Fisch wird nur samstags angeboten. Parkplätze gibt es hinter der Sankt Hedwig Kirche."
+          }
+        }
+      ],
+      "transcript": {
+        "de": "Hörverstehen Teil 3. Sie hören nun fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56 bis 60 richtig oder falsch sind. Markieren Sie Ihre Lösungen für die Aufgaben 56 bis 60 auf dem Antwortbogen. Markieren Sie Plus gleich richtig und Minus gleich falsch. Lesen Sie jetzt die Aufgabe 56. Hören Sie jetzt den Text. Sie hören den Wetterbericht für das Wochenende. Hier ist der Wetterbericht für das Wochenende in Westdeutschland. Am Samstag ist es in vielen Gebieten den ganzen Tag kalt, aber sonnig. Nur in Köln kann es am Morgen noch neblig sein. Am Sonntag wird es in der gesamten Region bewölkt und es kommt immer wieder zu Schneefällen. Die Temperaturen liegen nur noch zwischen -2 und -5 Grad. Sie hören jetzt den Text noch einmal. Hier ist der Wetterbericht für das Wochenende in Westdeutschland. Am Samstag ist es in vielen Gebieten den ganzen Tag kalt, aber sonnig. Nur in Köln kann es am Morgen noch neblig sein. Am Sonntag wird es in der gesamten Region bewölkt und es kommt immer wieder zu Schneefällen. Die Temperaturen liegen nur noch zwischen -2 und -5 Grad.\n\nLesen Sie jetzt die Aufgabe 57. Hören Sie jetzt den Text. Sie rufen bei einer Sprachschule an und hören folgende Ansage auf dem Anrufbeantworter.\n\nGuten Tag, hier ist die Sprachschule Schirmer. Leider sind wir gerade nicht erreichbar. Bitte rufen Sie während unserer Öffnungszeiten wieder an. Diese sind Montags bis Donnerstags von 9:00 Uhr bis 12:30 Uhr und von 15:00 Uhr bis 19:00 Uhr und am Freitag von 9:00 Uhr bis 13:00 Uhr. Sie können uns gerne eine Nachricht auf dem Anrufbeantworter hinterlassen. Sie hören jetzt den Text noch einmal. Guten Tag, hier ist die Sprachschule Schirmer. Leider sind wir gerade nicht erreichbar. Bitte rufen Sie während unserer Öffnungszeiten wieder an. Diese sind Montags bis Donnerstags von 9:00 Uhr bis 12:30 Uhr und von 15:00 Uhr bis 19:00 Uhr und am Freitag von 9:00 Uhr bis 13:00 Uhr. Sie können uns gerne eine Nachricht auf dem Anrufbeantworter hinterlassen.\n\n[musik] Lesen Sie jetzt die Aufgabe 58. Hören Sie jetzt den Text. Sie sitzen im Zug und hören folgende Durchsage. Liebe Fahrgäste, wir erreichen unser nächstes Reiseziel, Hamburg Hauptbahnhof. Dort haben Sie Anschluss an folgende Züge. Der ICE 507 nach Berlin fährt pünktlich um 14:28 Uhr von Gleis 7 ab. Der Regionalexpress nach Kiel fährt heute ausnahmsweise von Gleis 3. Leider verspätet sich dieser Zug um mindestens 20 Minuten. Wir bitten Sie um Ihr Verständnis. Vielen Dank. Sie hören jetzt den Text noch einmal. Liebe Fahrgäste, wir erreichen unser nächstes Reiseziel, Hamburg Hauptbahnhof. Dort haben Sie Anschluss an folgende Züge. Der ICE 507 nach Berlin fährt pünktlich um 14:28 Uhr von Gleis 7 ab. Der Regionalexpress nach Kiel fährt heute ausnahmsweise von Gleis 3. Leider verspätet sich dieser Zug um mindestens 20 Minuten. Wir bitten Sie um Ihr Verständnis. Vielen Dank.\n\nLesen Sie jetzt die Aufgabe 59. Hören Sie jetzt den Text. Im Radio hören Sie folgende Nachricht. Liebe Hörerinnen und Hörer, jetzt haben wir eine tolle Gelegenheit für Sie. Am 12. und 13. Juli findet auch in diesem Jahr wieder das Musikfestival Lollapalooza im Olympiastadion Berlin statt. Das Programm finden Sie im Internet. Sie haben nun eine einmalige Chance. Wir verschenken zwei Tickets für dieses Festival. Rufen Sie schnell an. Vielleicht gehören die Tickets gleich Ihnen. Sie hören jetzt den Text noch einmal. Liebe Hörerinnen und Hörer, jetzt haben wir eine tolle Gelegenheit für Sie. Am 12. und 13. Juli findet auch in diesem Jahr wieder das Musikfestival Lollapalooza im Olympiastadion Berlin statt. Das Programm finden Sie im Internet. Sie haben nun eine einmalige Chance. Wir verschenken zwei Tickets für dieses Festival. Rufen Sie schnell an. Vielleicht gehören die Tickets gleich Ihnen.\n\nLesen Sie jetzt die Aufgabe 60. Hören Sie jetzt den Text. Sie hören folgende Werbung im Radio.\n\nKommen Sie doch auf den Bauernmarkt in Sinsheim. Immer mittwochs und samstags finden Sie dort frische und gesunde Produkte direkt von Bauern aus der Region. Es erwartet Sie ein großes Angebot an Obst, Gemüse und Blumen, sowie Waren, Käse, Wurst und Fleisch. Frischer Fisch wird nur samstags angeboten. Parkplätze gibt es hinter der Sankt Hedwig Kirche. Sie hören jetzt den Text noch einmal. Kommen Sie doch auf den Bauernmarkt in Sinsheim. Immer mittwochs und samstags finden Sie dort frische und gesunde Produkte direkt von Bauern aus der Region. Es erwartet Sie ein großes Angebot an Obst, Gemüse und Blumen, sowie Backwaren, Käse, Wurst und Fleisch. Frischer Fisch wird nur samstags angeboten. Parkplätze gibt es hinter der Sankt Hedwig Kirche.\n\nEnde des Tests Hörverstehen.",
+        "en": "Listening Comprehension Part 3. You will now hear five short texts. To do this, you have to solve five tasks. You hear every text twice. As you listen, decide whether statements 56 to 60 are true or false. Mark your answers for questions 56 to 60 on the answer sheet. Mark plus equals correct and minus equals incorrect. Now read task 56. Now listen to the text. You hear the weather report for the weekend. Here is the weather report for the weekend in West Germany. On Saturday it will be cold but sunny all day in many areas. Only in Cologne can it still be foggy in the morning. On Sunday it will be cloudy across the region and there will be occasional snowfalls. The temperatures are only between -2 and -5 degrees. You will now hear the text again. Here is the weather report for the weekend in West Germany. On Saturday it will be cold but sunny all day in many areas. Only in Cologne can it still be foggy in the morning. On Sunday it will be cloudy across the region and there will be occasional snowfalls. The temperatures are only between -2 and -5 degrees. Now read task 57. Now listen to the text. You call a language school and hear the following message on the answering machine. Hello, this is the Schirmer language school. Unfortunately we are not available at the moment. Please call again during our opening hours. These are Monday to Thursday from 9:00 a.m. to 12:30 p.m. and from 3:00 p.m. to 7:00 p.m. and on Friday from 9:00 a.m. to 1:00 p.m. You are welcome to leave us a message on the answering machine. You will now hear the text again. Hello, this is the Schirmer language school. Unfortunately we are not available at the moment. Please call again during our opening hours. These are Monday to Thursday from 9:00 a.m. to 12:30 p.m. and from 3:00 p.m. to 7:00 p.m. and on Friday from 9:00 a.m. to 1:00 p.m. You are welcome to leave us a message on the answering machine. [music] Now read task 58. Now listen to the text. You are sitting on the train and hear the following announcement. Dear passengers, we reach our next destination, Hamburg Central Station. There you have access to the following trains. The ICE 507 to Berlin departs from platform 7 promptly at 2:28 p.m. The regional express to Kiel is departing from platform 3 today as an exception. Unfortunately, this train is delayed by at least 20 minutes. We ask for your understanding. Thank you. You will now hear the text again. Dear passengers, we reach our next destination, Hamburg Central Station. There you have access to the following trains. The ICE 507 to Berlin departs from platform 7 promptly at 2:28 p.m.\n\nThe regional express to Kiel is departing from platform 3 today as an exception. Unfortunately, this train is delayed by at least 20 minutes. We ask for your understanding. Thank you. Now read task 59. Now listen to the text. You hear the following message on the radio. Dear listeners, now we have a great opportunity for you. The Lollapalooza music festival will take place again this year in the Olympic Stadium in Berlin on July 12th and 13th. You can find the program on the Internet. You now have a unique opportunity. We are giving away two tickets for this festival. Call quickly. Maybe the tickets will be yours right away. You will now hear the text again. Dear listeners, now we have a great opportunity for you. The Lollapalooza music festival will take place again this year in the Olympic Stadium in Berlin on July 12th and 13th. You can find the program on the Internet. You now have a unique opportunity. We are giving away two tickets for this festival. Call quickly. Maybe the tickets will be yours right away. Now read task 60. Now listen to the text. You hear the following advertisement on the radio. Come to the farmers' market in Sinsheim. Every Wednesday and Saturday you will find fresh and healthy products directly from local farmers. A wide range of fruit, vegetables and flowers awaits you, as well as goods, cheese, sausage and meat. Fresh fish is only offered on Saturdays. There are parking spaces behind the Saint Hedwig Church. You will now hear the text again. Come to the farmers' market in Sinsheim. Every Wednesday and Saturday you will find fresh and healthy products directly from local farmers. A wide range of fruit, vegetables and flowers awaits you, as well as baked goods, cheese, sausage and meat. Fresh fish is only offered on Saturdays. There are parking spaces behind the Saint Hedwig Church. End of the listening comprehension test."
+      }
+    }
+  ],
+  "transcriptSource": {
+    "file": "resources/listening/listening-19.de.vtt",
+    "sha256": "440d8253db9b6f5e3e41e450950896ddd9bd9eeb34913d621c46dbcc9d003653",
+    "cueCount": 476,
+    "type": "user-supplied-auto-generated-captions",
+    "translationMethod": "Google Translate, full supplied captions"
+  },
+  "verification": {
+    "questionFrames": [
+      "12-1.png",
+      "12-at-480.png",
+      "12-at-1240.png"
+    ],
+    "keyFrame": "12-at-1720.png"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "id": "listening-01",
+  "questionsVerified": true,
+  "keyVerified": true,
+  "parts": [
+    {
+      "number": 1,
+      "startSeconds": 0,
+      "questions": [
+        {
+          "number": 41,
+          "statement": "Die Sprecherin kleidet sich immer modern.",
+          "answer": "f",
+          "en": "The woman always dresses fashionably.",
+          "evidence": {
+            "de": "Mode interessiert mich nicht sicher ich ziehe mich gerne toll an und habe meinen eigenen Geschmack aber nicht immer entsprechend die Klamotten die ich gerade trage der aktuellen Mode"
+          }
+        },
+        {
+          "number": 42,
+          "statement": "Dem Sprecher gefällt es, modische Kleidung zu tragen.",
+          "answer": "r",
+          "en": "The man enjoys wearing fashionable clothes.",
+          "evidence": {
+            "de": "ich kleide mich modern das macht mir Spaß"
+          }
+        },
+        {
+          "number": 43,
+          "statement": "Der Sprecher kleidet sich, wie es ihm gefällt.",
+          "answer": "r",
+          "en": "The man dresses however he likes.",
+          "evidence": {
+            "de": "ich ziehe mich an wie es mir passt und wie ich mich wohlfühle"
+          }
+        },
+        {
+          "number": 44,
+          "statement": "Für die Sprecherin ist Mode unwichtig.",
+          "answer": "f",
+          "en": "Fashion is unimportant to the woman.",
+          "evidence": {
+            "de": "ich gehe mit der Mode wenn eine Hose nicht mehr innen ist werfe ich sie eben weg"
+          }
+        },
+        {
+          "number": 45,
+          "statement": "Der Sprecher gibt nicht mehr viel Geld für Kleidung aus.",
+          "answer": "r",
+          "en": "The man no longer spends much money on clothes.",
+          "evidence": {
+            "de": "modische Kleidung ist einfach zu teuer da spare ich dann lieber und kaufe mir meine Jeans auf dem Markt"
+          }
+        }
+      ],
+      "endSeconds": 289.4,
+      "audio": "resources/listening/listening-01-teil-1.m4a",
+      "transcript": {
+        "de": "modelltest 1 Hörverstehen Teil 1 sie hören fünf kurze Texte sie hören diese Texte nur einmal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim Hören R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt zuerst die Aufgaben\n\nNummer 41 bis 45 sie haben dazu 30 Sekunden Zeit\n\nhören Sie nun die Interviews unser heutiges Thema ist die Mode wir stellten jungen Leuten die Frage ist modische Kleidung für dich wichtig hören Sie nun die Meinungen von einigen Jugendlichen\n\nNummer 41 Mode interessiert mich nicht sicher ich ziehe mich gerne toll an und habe meinen eigenen Geschmack aber nicht immer entsprechend die Klamotten die ich gerade trage der aktuellen Mode wichtig ist es mir gefällt was ich anhabe die Meinung der Modemacher ist mir egal\n\nNummer 42 ich kleide mich modern das macht mir Spaß dabei versuche ich möglichst Sachen zu kaufen die nicht jeder anhat das ist kann ich so einfach wenn ich dann aber von den anderen angeschaut werde genieße ich es deshalb gebe ich für moderne Klamotten relativ viel Geld aus\n\nNummer 43 ich pfeife ganz einfach auf die Mode ich ziehe mich an wie es mir passt und wie ich mich wohlfühle ich schäme mich zum Beispiel nicht mit einer Trainingshose und mit einem Hawaii im drum zu laufen mir gefällt das und wenn jemandem mein Kleidungsstil nicht passt ja also dann kann er ja wechseln\n\nNummer 44 ob modische Kleidung für mich wichtig ist na das ist doch nichts übersehen ich gehe mit der Mode wenn eine Hose nicht mehr innen ist werfe ich sie eben weg vielleicht glauben die anderen dass ich deine Fanatikerin bin aber das ist mir egal ich kleide mich gern gut und vor allem modisch\n\nNummer 45 also bis vor kurzem machte ich jede Mode mit weil meine Mutter mir noch meine Klamotten bezahlte jetzt habe ich aber einen Job gefunden und muss meine persönlichen Wünsche selbst bezahlen naja und da denke ich eben zweimal drüber nach ob ich mir eine Markenjeans kaufe modische Kleidung ist einfach zu teuer da spare ich dann lieber und kaufe mir meine Jeans auf dem Markt",
+        "en": "Model test 1 listening comprehension part 1 you hear five short texts you hear these texts only once you have to solve five tasks for each task you have to determine did I hear that in the text or not if yes mark R as correct when listening if no mark F as incorrect now read the tasks first\n\nNumbers 41 to 45 you have 30 seconds to do this\n\nNow listen to the interviews, our topic today is fashion, we asked young people the question is fashionable clothing important to you, now hear the opinions of some young people\n\nNumber 41 I'm not interested in fashion, sure I like to dress well and have my own taste but the clothes I'm wearing don't always correspond to the current fashion, I like what I'm wearing and I don't care about the opinion of the fashion designers\n\nNumber 42 I dress in a modern way, that's fun for me. I try to buy things that not everyone has, it's that easy, but when people look at me I enjoy it, which is why I spend a lot of money on modern clothes\n\nNumber 43 I simply don't give a damn about fashion. I dress how I feel comfortable and how I feel comfortable. For example, I'm not ashamed to run with training pants and a Hawaiian shirt on them. I like that and if someone doesn't like my style of clothing, then they can change\n\nNumber 44 whether fashionable clothing is important to me well, that's nothing overlooked, I go with fashion, if a pair of trousers is no longer inside I just throw them away, maybe the others will think that I'm your fanatic, but that doesn't matter to me, I like to dress well and, above all, fashionably\n\nNumber 45 So until recently I followed every fashion because my mother paid for my clothes, but now I've found a job and have to pay for my personal wishes myself. Well, I think twice about buying branded jeans. Fashionable clothes are just too expensive, so I'd rather save money and buy my jeans at the market"
+      }
+    },
+    {
+      "number": 2,
+      "startSeconds": 289.4,
+      "questions": [
+        {
+          "number": 46,
+          "statement": "Anklam liegt in der Nähe von Berlin.",
+          "answer": "r",
+          "en": "Anklam is near Berlin.",
+          "evidence": {
+            "de": "nach Anklam Gefahren einer Kleinstadt in Mecklenburg-Vorpommern nicht weit von Berlin"
+          }
+        },
+        {
+          "number": 47,
+          "statement": "In Anklam kennen sich alle Einwohner.",
+          "answer": "f",
+          "en": "All the residents of Anklam know one another.",
+          "evidence": {
+            "de": "er hat 18.000 Einwohner eine Hauptstraße und 642 Jugendliche zwischen 14 und 17 Jahren die fast alle kenne"
+          }
+        },
+        {
+          "number": 48,
+          "statement": "Zweimal pro Woche kann man in einen Jugendklub gehen.",
+          "answer": "r",
+          "en": "You can go to a youth club twice a week.",
+          "evidence": {
+            "de": "der einzige Jugendclub hat nur dienstags und donnerstags ein paar Stunden geöffnet"
+          }
+        },
+        {
+          "number": 49,
+          "statement": "Die Jugendlichen von Anklam treffen sich am Wochenende immer auf der Straße.",
+          "answer": "f",
+          "en": "Young people in Anklam always meet in the street at weekends.",
+          "evidence": {
+            "de": "Treffpunkte zum Beispiel den Marktplatz die Bushaltestelle oder Onkel Ben eine Kneipe für Jugendliche da trifft man jede Menge gleichaltrige"
+          }
+        },
+        {
+          "number": 50,
+          "statement": "Connys Freund wohnt in einem anderen Dorf.",
+          "answer": "f",
+          "en": "Conny's boyfriend lives in another village.",
+          "evidence": {
+            "de": "mein Freund der ist schon 19 der hat ein eigenes Auto damit können wir ein andere Dörfer in der Nähe fahren"
+          }
+        },
+        {
+          "number": 51,
+          "statement": "Conny mag das Landleben nicht.",
+          "answer": "f",
+          "en": "Conny does not like life in the countryside.",
+          "evidence": {
+            "de": "mir persönlich gefallen aber viele Dinge auf dem Land die Natur ist einfach toll man kann so schön spazieren gehen"
+          }
+        },
+        {
+          "number": 52,
+          "statement": "Viele Leute denken, dass die jungen Leute auf dem Land nicht informiert sind.",
+          "answer": "r",
+          "en": "Many people think young people in rural areas are poorly informed.",
+          "evidence": {
+            "de": "man hört ja oft dass Jugendliche auf dem Land nicht so gut informiert sind"
+          }
+        },
+        {
+          "number": 53,
+          "statement": "Conny fährt manchmal mit ihrem Moped zur Schule.",
+          "answer": "f",
+          "en": "Conny sometimes rides her moped to school.",
+          "evidence": {
+            "de": "ich muss 45 Minuten mit dem Schulbus fahren manchmal nervt mich das aber das ist eben normal ich habe auch ein Moped aber das benutze ich nur für kürzere Strecken"
+          }
+        },
+        {
+          "number": 54,
+          "statement": "Conny hat schon feste Berufspläne.",
+          "answer": "f",
+          "en": "Conny already has firm career plans.",
+          "evidence": {
+            "de": "es ist noch nicht sicher was ich dann mache studieren wahrscheinlich nicht eher eine Lehre"
+          }
+        },
+        {
+          "number": 55,
+          "statement": "Connys Eltern sind berufstätig.",
+          "answer": "r",
+          "en": "Conny's parents both work.",
+          "evidence": {
+            "de": "manchmal müssen sie auch am Wochenende arbeiten und wenn nicht dann ruhen Sie sich von ihrer anstrengenden Arbeit aus"
+          }
+        }
+      ],
+      "endSeconds": 830.64,
+      "audio": "resources/listening/listening-01-teil-2.m4a",
+      "transcript": {
+        "de": "modelltest 1 Hörverstehen Teil 2 sie hören nun ein Gespräch dazu sollen sie 10 Aufgaben lösen sie hören diesen Text zweimal bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgaben Nummer 46 bis 55 sie haben dazu eine Minute Zeit\n\nhören Sie jetzt das Gespräch\n\n[Musik] wir von Radio Florian wollten gern wissen wie junge Leute auf dem Land leben dazu sind wir nach Anklam Gefahren einer Kleinstadt in Mecklenburg-Vorpommern nicht weit von Berlin wir sprachen dort mit Conny einer 17-Jährigen Schülerin über ihre Stadt und das Leben der Jugendlichen Conny guten Tag hallo würdest du uns erst mal kurz deinen Heimatort beschreiben ja was gibt es da schon groß zu sagen anklamm liegt 170 km nördlich von Berlin er hat 18.000 Einwohner eine Hauptstraße und 642 Jugendliche zwischen 14 und 17 Jahren die fast alle kenne wo trifft ihr euch denn was könnt ihr in eurer Freizeit unternehmen naja Freizeitangebote gibt es so gut wie keine der einzige Jugendclub hat nur dienstags und donnerstags ein paar Stunden geöffnet dann gibt es noch ein Mini Schwimmbad aber da gehen nur Kinder hin was macht ihr denn so an den Wochenenden Treffpunkte zum Beispiel den Marktplatz die Bushaltestelle oder Onkel Ben eine Kneipe für Jugendliche da trifft man jede Menge gleichaltrige das ist ja recht wenig Abwechslung wird es euch da nicht manchmal langweilig eigentlich schon aber mein Freund der ist schon 19 der hat ein eigenes Auto damit können wir ein andere Dörfer in der Nähe fahren mal in eine Disco gehen im Sommer zum Schwimmen an die Ostsee fahren oder auch mal einen Rockkonzert besuchen na dann geht es ja mir persönlich gefallen aber viele Dinge auf dem Land die Natur ist einfach toll man kann so schön spazieren gehen findest du denn am Landleben gar nichts gut doch man kann reiten und viele Sachen draußen machen man muss nur Ideen haben nur wenn man selbst kreativ ist ist es hier nicht langweilig man hört ja oft dass Jugendliche auf dem Land nicht so gut informiert sind jetzt stimmt nicht wir haben ja den Computer das Internet und natürlich Satellitenfernsehen gibt es denn hier in der Nähe eine Schule in der Nähe nicht ich muss 45 Minuten mit dem Schulbus fahren manchmal nervt mich nicht aber das ist eben normal ich habe auch ein Moped aber das benutze ich nur für kürzere Strecken hast du denn schon Pläne für die Zukunft also bald bin ich ja mit der Schule fertig es ist noch nicht sicher was ich dann mache studieren wahrscheinlich nicht eher eine Lehre aber mein ganzes Leben will ich natürlich nicht hier verbringen ich möchte was sehen von der Welt sicher gehe ich erstmal nach Berlin aber später möchte ich nach Amerika das ist mein Traum sind denn deine Eltern damit einverstanden sie haben eigentlich nichts dagegen zu Zeiten der DDR hatten sie im Beruf weniger Stress und haben sich öfter mal mit mir unterhalten jetzt haben wir weniger Kontakte manchmal müssen sie auch am Wochenende arbeiten und wenn nicht dann ruhen Sie sich von ihrer anstrengenden Arbeit aus aber sie wollen schon dass ich es einmal besser habe als Sie das wünschen wir dir natürlich auch und vielen Dank für das Interview conny hat mir auch echt Spaß gemacht tschüss hören Sie nun das Gespräch noch einmal und überprüfen Sie Ihre Antworten\n\n[Musik] wir von Radio Florian wollten gern wissen wie junge Leute auf dem Land leben dazu sind wir nach Anklam Gefahren einer Kleinstadt in Mecklenburg-Vorpommern nicht weit von Berlin wir sprachen dort mit Conny einer 17-Jährigen Schülerin über ihre Stadt und das Leben der Jugendlichen Conny guten Tag hallo würdest du uns erst mal kurz deinen Heimatort beschreiben ja anklammlicht 170 km nördlich von Berlin er hat 18.000 Einwohner eine Hauptstraße und 642 Jugendliche zwischen 14 und 17 Jahren die fast alle kenne wo trifft ihr euch denn was könnt ihr in eurer Freizeit unternehmen naja Freizeitangebote gibt es so gut wie keine der einzige Jugendclub hat nur dienstags und donnerstags ein paar Stunden geöffnet dann gibt es noch ein Mini Schwimmbad aber da gehen nur Kinder hin was macht ihr denn so an den Wochenenden da gibt es verschiedenen Treffpunkte zum Beispiel den Marktplatz die Bushaltestelle oder Onkel Ben eine Kneipe für Jugendliche da trifft man jede Menge gleichaltrige das ist ja recht wenig Abwechslung wird es euch da nicht manchmal langweilig eigentlich schon aber mein Freund der ist schon 19 der hat ein eigenes Auto damit können wir ein andere Dörfer in der Nähe fahren mal in eine Disco gehen im Sommer zum Schwimmen an die Ostsee fahren oder auch mal einen Rockkonzert besuchen na dann geht es ja mir persönlich gefallen aber viele Dinge auf dem Land die Natur ist einfach toll man kann so schön spazieren gehen findest du denn am Landleben gar nichts gut doch man kann reiten und viele Sachen draußen machen man muss nur Ideen haben nur wenn man selbst kreativ ist ist es hier nicht langweilig man hört ja oft dass Jugendliche auf dem Land nicht so gut informiert sind das stimmt nicht wir haben ja den Computer das Internet und natürlich Satellitenfernsehen gibt es denn hier in der Nähe eine Schule in der Nähe nicht ich muss 45 Minuten mit dem Schulbus fahren manchmal nervt mich das aber das ist eben normal ich habe auch ein Moped aber das benutze ich nur für kürzere Strecken hast du denn schon Pläne für die Zukunft also bald bin ich ja mit der Schule fertig es ist noch nicht sicher was ich dann mache studieren wahrscheinlich nicht eher eine Lehre aber mein ganzes Leben will ich natürlich nicht hier verbringen ich möchte was sehen von der Welt sicher gehe ich erstmal nach Berlin aber später möchte ich nach Amerika das ist mein Traum sind denn deine Eltern damit einverstanden sie haben eigentlich nichts dagegen zu Zeiten der DDR hatten sie im Beruf weniger Stress und haben sich öfter mal mit mir unterhalten jetzt haben wir weniger Kontakte manchmal müssen sie auch am Wochenende arbeiten und wenn nicht dann ruhen Sie sich von ihrer anstrengenden Arbeit aus aber sie wollen schon dass ich es einmal besser habe als Sie das wünschen wir dir natürlich auch und vielen Dank für das Interview Conny",
+        "en": "Model test 1 listening comprehension part 2 you now hear a conversation about it you have to solve 10 tasks you hear this text twice in each task you have to determine did I hear that in the text or not if yes mark R right the first time you listen or after that if no mark F wrong now read the tasks number 46 to 55 you have one minute to do this\n\nlisten to the conversation now\n\n[Music] We at Radio Florian wanted to know how young people live in the country. We went to Anklam, a small town in Mecklenburg-Western Pomerania, not far from Berlin. We spoke to Conny, a 17-year-old student, about her city and the lives of young people. Hello, would you first briefly describe your hometown to us? and 642 young people between the ages of 14 and 17, almost all of whom you know, where do you meet, what can you do in your free time, well there are almost no leisure activities, the only youth club is only open for a few hours on Tuesdays and Thursdays, then there is a mini swimming pool but only children go there, what do you do on the weekends? Meeting points, for example the market square, the bus stop or Uncle Ben, a pub for young people Don't you get bored sometimes, but my friend, he's already 19, has his own car so we can drive to other villages nearby, go to a disco in the summer, go to the Baltic Sea to swim or even go to a rock concert, well then I personally like it but a lot of things in the country, nature is just great, you can go for a nice walk, don't you think there's anything good about country life but you can ride horses and do a lot of things outside you just have to have ideas only if you're creative it's not boring here, as you hear It's often the case that young people in the countryside are not so well informed. Now it's not true. We have computers, the Internet and of course satellite TV. There isn't a school near here. I have to take the school bus for 45 minutes. Sometimes it doesn't annoy me but that's normal. I also have a moped but I only use it for shorter journeys. Do you already have plans for the future so soon I'll be finished with school. It's not sure what I'll do then I want to see something of the world. I'm sure I'll go to Berlin first, but later I want to go to America. That's my dream because your parents agree with it. They don't really mind. During the GDR era, they had less stress at work and talked to me more often. Now we have fewer contacts. Sometimes they have to work on weekends and if not, then they take a rest from their strenuous work, but they want me to have it better than you. Of course, that's what we wish for you too, and thank you very much for the interview, Conny, I really enjoyed it too. Bye, now listen the conversation again and check your answers\n\n[Music] We at Radio Florian wanted to know how young people live in the country. We went to Anklam, a small town in Mecklenburg-Western Pomerania, not far from Berlin. We spoke to Conny, a 17-year-old student, about her city and the lives of young people. Conny, hello, would you first briefly describe your hometown to us? 14 and 17 years old who know almost everyone, where do you meet up, what can you do in your free time? Well, there are hardly any leisure activities, the only youth club is only open for a few hours on Tuesdays and Thursdays, then there is a mini swimming pool but only children go there, what do you do on the weekends? There are various meeting points, for example the market square, the bus stop or Uncle Ben, a pub for young people It's not boring sometimes, actually, but my friend, who's already 19, has his own car so we can drive to other villages nearby, go to a disco in the summer, go to the Baltic Sea to swim or even go to a rock concert. Well then, I personally like it, but a lot of things in the country, nature is just great, you can go for a nice walk, don't you think there's anything good about country life, but you can ride horses and do a lot of things outside you just have to have ideas, it's not boring here if you're creative yourself, you often hear that young people say in the countryside, that's not true. We have the computer, the Internet and of course satellite TV. There isn't a school nearby. I have to take the school bus for 45 minutes. Sometimes that annoys me, but that's normal. I also have a moped, but I only use it for shorter journeys. Do you have any plans for the future, so soon I'll be finished with school. It's not yet sure what I'll do then I'm sure I'll go to Berlin first, but later I want to go to America. That's my dream because your parents agree with it. They don't actually have anything against it. During the GDR era, they had less stress at work and talked to me more often. Now we have fewer contacts. Sometimes they have to work on weekends and if not then they rest from their strenuous work, but they want me to have a better life than you. Of course, we wish that for you too and thank you very much for the interview Conny"
+      }
+    },
+    {
+      "number": 3,
+      "startSeconds": 830.64,
+      "questions": [
+        {
+          "number": 56,
+          "statement": "Der Zug aus Berlin kommt mit 30 Minuten Verspätung.",
+          "answer": "f",
+          "en": "The train from Berlin is arriving 30 minutes late.",
+          "evidence": {
+            "de": "der D-Zug 115 aus Berlin Richtung Bonn Düsseldorf hat voraussichtlich 50 Minuten Verspätung"
+          }
+        },
+        {
+          "number": 57,
+          "statement": "Dr. Herrmann hat nur am Nachmittag Sprechstunde.",
+          "answer": "f",
+          "en": "Dr Herrmann only has afternoon consulting hours.",
+          "evidence": {
+            "de": "Sprechzeiten montags bis freitags von 18 bis 21 Uhr dienstags und donnerstags auch 9 bis 13 Uhr"
+          }
+        },
+        {
+          "number": 58,
+          "statement": "Man kann direkt in amerikanische Städte fliegen.",
+          "answer": "r",
+          "en": "You can fly directly to cities in the United States.",
+          "evidence": {
+            "de": "zum Beispiel nach Philadelphia oder in über 80 weitere US-Städte und das nonstop ohne Zwischenlandung"
+          }
+        },
+        {
+          "number": 59,
+          "statement": "Das Kurhaus liegt an der Nordsee.",
+          "answer": "f",
+          "en": "The spa building is on the North Sea.",
+          "evidence": {
+            "de": "dann sind Sie genau richtig im kurhaushotel Travemünde hier erwartet Sie im Sommer ein besonders interessantes Urlaubsangebot verbringen Sie einen traumhaften Urlaub an der Ostsee"
+          }
+        },
+        {
+          "number": 60,
+          "statement": "Ein Kasten Bier enthält zwanzig Flaschen.",
+          "answer": "r",
+          "en": "A crate of beer contains twenty bottles.",
+          "evidence": {
+            "de": "Kronen Pilsener oder Exportbier Kasten mit 20 Flaschen a 0,5 Liter heute zum Preis von 7,65 €"
+          }
+        }
+      ],
+      "endSeconds": 1441.32,
+      "audio": "resources/listening/listening-01-teil-3.m4a",
+      "transcript": {
+        "de": "modelltest 1 Hörverstehen Teil 3 sie hören jetzt fünf kurze Texte sie hören diese Texte zweimal dazu sollen sie 5 Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgabe 56 hören Sie jetzt den Text\n\nsie sind auf dem Bahnhof und hören folgende Durchsage [Musik] Achtung 115 aus Berlin Richtung Bonn Düsseldorf hat voraussichtlich 50 Minuten Verspätung der Zug fährt der ICE aus Paris hat einfach auf Gleis 5 Ankunft nach Fahrplan und 15 Uhr sie hören jetzt den Text noch einmal\n\nsie sind auf dem Bahnhof und hören folgende Durchsage Achtung der D-Zug 115 aus Berlin Richtung Bonn Düsseldorf hat voraussichtlich 50 Minuten Verspätung der Zug fährt 30 Minuten Aufenthalt der ICE aus Paris hat einfach auf Gleis 5 Ankunft nach Fahrplan und 15:45 Uhr lesen Sie jetzt die Aufgabe 57 hören Sie jetzt den Text\n\nsie rufen in der Praxis von Dr Hermann an und wollen die Sprechzeiten erfahren\n\ndie Praxis von Dr hermann ist zur Zeit geschlossen Sprechzeiten montags bis freitags von 18 bis 21 Uhr dienstags und donnerstags auch 9 bis 13 Uhr bitte rufen Sie in dieser Zeit wieder an oder hinterlassen Sie nach dem Tonzeichen eine Nachricht sie hören jetzt den Text noch einmal\n\nsie rufen in der Praxis von Dr Hermann an und wollen die Sprechzeiten erfahren\n\ndie Praxis von Dr hermann ist zurzeit geschlossen Sprechzeiten montags bis freitags von 18 bis 21 Uhr dienstags und donnerstags auch 9 bis 13 Uhr bitte rufen Sie in dieser Zeit wieder an oder hinterlassen Sie nach dem Tonzeichen eine Nachricht lesen Sie jetzt die Aufgabe 58 hören Sie jetzt den Text\n\nim Radio hören Sie folgende Werbung wir bringen Ihnen die Welt näher sie können es kaum erwarten gute Freunde wiederzusehen wir fliegen sie auf dem schnellsten Weg zu Ihnen zum Beispiel nach Philadelphia oder in über 80 weitere US-Städte und das nonstop ohne Zwischenlandung informationen und Buchungen unter der Telefonnummer 01902902902 oder über unsere Homepage im Internet www.luftmax. sie hören jetzt den Text noch einmal\n\nim Radio hören Sie folgende Werbung wir bringen Ihnen die Welt näher sie können es kaum erwarten gute Freunde wieder zu sehen wir fliegen sie auf dem schnellsten Weg zu Ihnen zum Beispiel nach Philadelphia oder in über 80 weitere US-Städte und das nonstop ohne Zwischenlandung informationen und Buchungen unter der Telefonnummer 01902902902 oder über unsere Homepage im Internet www.luftmax. lesen Sie jetzt die Aufgabe 59 hören Sie jetzt den Text\n\nsie wollen in Urlaub fahren und hören im Radio das Reisemagazin [Musik] haben Sie Lust auf Urlaub Lust auf Sonne Strand und Meer dann sind Sie genau richtig in kurhaushotel Travemünde hier erwartet Sie im Sommer ein besonders interessantes Urlaubsangebot verbringen Sie einen traumhaften Urlaub an der Ostsee weitere Informationen können Sie anfordern bei kurhaushotel Travemünde außenallee 1023570 Lübeck Travemünde Telefon 045 028810 Telefax 045 0274437 sie hören jetzt den Text noch einmal\n\nsie wollen in Urlaub fahren und hören im Radio das Reisemagazin [Musik] haben Sie Lust auf Urlaub Lust auf Sonne Strand und Meer dann sind Sie genau richtig im kurhaushotel Travemünde hier erwartet Sie im Sommer ein besonders interessantes Urlaubsangebot verbringen Sie einen traumhaften Urlaub an der Ostsee weitere Informationen können Sie anfordern bei kurhaushotel Travemünde außenallee 1023570 Lübeck Travemünde Telefon 045 028810 Telefax 045 0274437\n\nhören Sie jetzt den Text\n\nbeim Einkaufen im Supermarkt hören Sie folgende Durchsage nutzen Sie heute unsere ganz besonderen Angebote italienische Erdbeeren sonnengereift 500 Gramm Schale 1,50€ . Fleischwurst mit Knoblauch 250 Gramm nur 1 € Kronen Pilsener oder Exportbier Kasten mit 20 Flaschen a 0,5 Liter heute zum Preis von 7,65 € Heka Gewürzketchup Flasche zwei Euro 49 Dali Vollwaschmittel sie hören jetzt den Text noch einmal\n\nEnde des modelltests\n\nbeim Einkaufen im Supermarkt hören Sie folgende Durchsage nutzen Sie heute unsere ganz besonderen Angebote italienische Erdbeeren sonnengereift 500 Gramm Schale 1,50€ . Fleischwurst mit Knoblauch 250 Gramm nur 1 € Kronen Pilsener oder Exportbier Kasten mit 20 Flaschen a 0,5 Liter heute zum Preis von 7,65 € Heka Gewürzketchup Flasche zwei Euro 49 Dali Vollwaschmittel",
+        "en": "Model test 1 listening comprehension part 3 you now hear five short texts you hear these texts twice you have to solve 5 tasks for each task you have to determine did I hear that in the text or not if yes mark R right the first time you listen or after that if no mark F wrong now read task 56 now listen to the text\n\nThey are at the train station and hear the following announcement [music] Attention 115 from Berlin towards Bonn Düsseldorf is probably 50 minutes late, the train is leaving, the ICE from Paris has simply arrived on platform 5 according to the timetable and 3 p.m. They now hear the text again\n\nYou are at the train station and hear the following announcement. Attention, the D-Train 115 from Berlin towards Bonn Düsseldorf is expected to be 50 minutes late. The train is leaving for 30 minutes. The ICE train from Paris has simply arrived on platform 5 according to the timetable and 3:45 p.m. Now read task 57 and now hear the text\n\nYou call Dr Hermann's practice and want to find out the office hours\n\nDr Hermann's practice is currently closed. Office hours Monday to Friday from 6 p.m. to 9 p.m. Tuesdays and Thursdays also from 9 a.m. to 1 p.m. Please call again during this time or leave a message after the tone. You will now hear the text again\n\nYou call Dr Hermann's practice and want to find out the office hours\n\nDr Hermann's practice is currently closed. Office hours Monday to Friday from 6 p.m. to 9 p.m. Tuesdays and Thursdays also from 9 a.m. to 1 p.m. Please call again during this time or leave a message after the tone. Now read task 58. Now hear the text\n\nYou will hear the following advertisement on the radio. We will bring the world closer to you. You can hardly wait to see good friends again. We will fly you as quickly as possible to you, for example to Philadelphia or over 80 other US cities, non-stop without any stopovers. Information and bookings by calling 01902902902 or via our homepage on the Internet www.luftmax. you now hear the text again\n\nYou will hear the following advertisement on the radio. We will bring the world closer to you. You can hardly wait to see good friends again. We will fly you as quickly as possible to you, for example to Philadelphia or over 80 other US cities, non-stop without any stopovers. Information and bookings by calling 01902902902 or via our homepage on the Internet www.luftmax. Now read task 59 and now listen to the text\n\nYou want to go on vacation and you hear the travel magazine [Music] on the radio. If you feel like going on vacation, you want sun, beach and sea, then you have come to the right place in kurhaushotel Travemünde. There is a particularly interesting vacation offer waiting for you in the summer. You can spend a wonderful vacation on the Baltic Sea. You can request further information from kurhaushotel Travemünde outer avenue 1023570 Lübeck Travemünde Telephone 045 028810 Fax 045 0274437 you now hear the text again\n\nyou want to go on vacation and you hear the travel magazine [Music] on the radio, you feel like going on vacation, you want the sun, the beach and the sea, then you have come to the right place at the kurhaushotel Travemünde. There is a particularly interesting vacation offer waiting for you in the summer. You can spend a wonderful vacation on the Baltic Sea. You can request further information from kurhaushotel Travemünde outer avenue 1023570 Lübeck Travemünde Telephone 045 028810 Fax 045 0274437\n\nlisten to the text now\n\nWhen shopping in the supermarket you hear the following announcement, take advantage of our very special offers today Italian strawberries sun-ripened 500 gram bowl €1.50. Meat sausage with garlic 250 grams only 1 € Kronen Pilsener or export beer box with 20 bottles of 0.5 liters today for the price of 7.65 € Heka spice ketchup bottle two euros 49 Dali heavy-duty detergent you now hear the text again\n\nEnd of model testing\n\nWhen shopping in the supermarket you hear the following announcement, take advantage of our very special offers today Italian strawberries sun-ripened 500 gram bowl €1.50. Meat sausage with garlic 250 grams only 1 € Kronen Pilsener or Export beer box with 20 bottles of 0.5 liters today for the price of 7.65 € Heka spice ketchup bottle two euros 49 Dali heavy-duty detergent"
+      }
+    }
+  ],
+  "transcriptSource": {
+    "file": "resources/listening/captions/listening-01.de.vtt",
+    "sha256": "a54df9d7d0ca37a454a2339a79250513bb970c46c02ab32241d20e252f61c995",
+    "format": "vtt",
+    "language": "de",
+    "autoGenerated": true,
+    "cueCount": 388
+  }
+}

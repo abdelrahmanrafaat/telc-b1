@@ -1,0 +1,231 @@
+{
+  "id": "listening-04",
+  "questionsVerified": true,
+  "keyVerified": true,
+  "parts": [
+    {
+      "number": 1,
+      "startSeconds": 0,
+      "questions": [
+        {
+          "number": 41,
+          "statement": "Der Sprecher hört gern Technomusik.",
+          "answer": "f",
+          "en": "The man enjoys listening to techno music.",
+          "evidence": {
+            "de": "techno ist einfach langweilig der Text besteht auch nur aus zwei drei Sätzen die ständig wiederholt werden um das noch nicht mal mit einer Originalstimme sondern am Computer mit einer Micky Maus Stimme nein das ist nichts für mich"
+          }
+        },
+        {
+          "number": 42,
+          "statement": "Technomusik ist gut für die Nerven.",
+          "answer": "f",
+          "en": "Techno music is good for your nerves.",
+          "evidence": {
+            "de": "mir geht diese angeblich tolle Musik auf den Nerven dauern dieses bum bum das hält doch kein normaler Mensch aus"
+          }
+        },
+        {
+          "number": 43,
+          "statement": "Die Sprecherin findet, dass Technomusik Maschinenmusik ist.",
+          "answer": "f",
+          "en": "The woman thinks techno is machine-made music.",
+          "evidence": {
+            "de": "da steckt mehr Arbeit drin als in einem normalen Lied mit Gitarre zum Beispiel da kann man doch nicht von maschinenmusik sprechen"
+          }
+        },
+        {
+          "number": 44,
+          "statement": "Der Sprecher spielt ein Musikinstrument.",
+          "answer": "r",
+          "en": "The man plays a musical instrument.",
+          "evidence": {
+            "de": "ich spiele selber Flöte und ich habe schon oft Leuten damit Freude bereitet"
+          }
+        },
+        {
+          "number": 45,
+          "statement": "Die Sprecherin meint, dass nur tolerante Menschen Technomusik hören.",
+          "answer": "f",
+          "en": "The woman thinks only tolerant people listen to techno.",
+          "evidence": {
+            "de": "also jedem gefällt dem was anderes ich finde jeder darf seinen eigenen Geschmack haben da muss man schon tolerant sein"
+          }
+        }
+      ],
+      "endSeconds": 307.44,
+      "audio": "resources/listening/listening-04-teil-1.m4a",
+      "transcript": {
+        "de": "modelltest 4 Hörverstehen Teil 1 sie hören fünf kurze Texte sie hören diese Texte nur einmal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim Hören R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt zuerst die Aufgaben\n\nNummer 41 bis 45 sie haben dazu 30 Sekunden Zeit\n\nhören Sie nun die Interviews [Musik] unser heutiges Thema ist die Techno-Musik nicht alle jungen Leute scheinen davon begeistert zu sein hören wir dazu einige Meinungen\n\nNummer 41 heute komponiert man in ein paar Minuten die Musik am Computer techno ist einfach langweilig der Text besteht auch nur aus zwei drei Sätzen die ständig wiederholt werden um das noch nicht mal mit einer Originalstimme sondern am Computer mit einer Micky Maus Stimme nein das ist nichts für mich\n\nNummer 42 also mir geht diese angeblich tolle Musik auf den Nerven dauern dieses bum bum das hält doch kein normaler Mensch aus mein Bruder hat immer solchen Quatsch das ist ja gar keine Musik mehr das Schreien nur irgendwelche Leute alle 10 Sekunden yeah dafür wird man doch auf Dauer blöd\n\nNummer 43 technisch viel mehr als Computer Musik um ein solches Musikstück zu machen braucht man manchmal Jahre da steckt mehr Arbeit drin als in einem normalen Lied mit Gitarre zum Beispiel da kann man doch nicht von maschinenmusik sprechen mir gefällt auch dass man die Stimmen am Computer verändern kann außerdem bringt Techno viele tausend Menschen zusammen zum Beispiel auf der Loveparade in Berlin unser Motto we are one family\n\nNummer 44 ich finde Techno doof das ist maschinenmusik Volksmusik gefällt mir viel besser und wenn man selber singt und musiziert klingt alles viel schöner ich spiele selber Flöte und ich habe schon oft Leuten damit Freude bereitet von Techno wird man doch nur aggressiv und blöde\n\nNummer 45 also jedem gefällt dem was anderes ich finde jeder darf seinen eigenen Geschmack haben da muss man schon tolerant sein und in einer Disco kann man schließlich keine Volksmusik oder vielleicht klassische Musik hören oder wenn man tanzen will dann ist dieser schnelle aggressive Rhythmus genau das Richtige",
+        "en": "Model test 4 listening comprehension part 1 you hear five short texts you hear these texts only once you have to solve five tasks for each task you have to determine did I hear that in the text or not if yes mark R as correct when listening if no mark F as incorrect now read the tasks first\n\nNumbers 41 to 45 you have 30 seconds to do this\n\nNow listen to the interviews [music] our topic today is techno music, not all young people seem to be enthusiastic about it, let's hear some opinions about it\n\nNumber 41 today you compose the music on the computer in a few minutes, techno is simply boring, the text only consists of two three sentences that are constantly repeated and not even with an original voice but on the computer with a Mickey Mouse voice. No, that's not for me\n\nNumber 42, I'm getting on my nerves with this supposedly great music, this boom boom no normal person can stand it, my brother is always full of nonsense like that, it's not music anymore, it's just random people screaming every 10 seconds yeah, that's what makes you stupid in the long run\n\nNumber 43 is technically much more than computer music. To make a piece of music like this you sometimes need years, there is more work involved than in a normal song with a guitar, for example, you can't talk about machine music. I also like that you can change the voices on the computer. Furthermore, techno brings many thousands of people together, for example at the Love Parade in Berlin, our motto we are one family\n\nNumber 44 I think techno is stupid, it's machine music. I like folk music much better and when you sing and make music yourself everything sounds much nicer. I play the flute myself and I've often made people happy with it. Techno just makes you aggressive and stupid\n\nNumber 45 So everyone likes something different I think everyone is allowed to have their own taste, you have to be tolerant and in a disco you can't listen to folk music or maybe classical music or if you want to dance then this fast aggressive rhythm is exactly the right thing"
+      }
+    },
+    {
+      "number": 2,
+      "startSeconds": 307.44,
+      "questions": [
+        {
+          "number": 46,
+          "statement": "Thomas hat bei einem Wettbewerb in seiner Schule gewonnen.",
+          "answer": "f",
+          "en": "Thomas won a competition at his school.",
+          "evidence": {
+            "de": "er hat in diesem Jahr beim Landeswettbewerb Jugend forscht den ersten Preis bekommen"
+          }
+        },
+        {
+          "number": 47,
+          "statement": "Thomas zeichnet gern mit der Hand.",
+          "answer": "f",
+          "en": "Thomas enjoys drawing by hand.",
+          "evidence": {
+            "de": "wenn ich daran denke dass ich ohne Computer alles mit der Hand hätte zeichnen müssen ich wäre wahrscheinlich heute noch nicht fertig"
+          }
+        },
+        {
+          "number": 48,
+          "statement": "Der Vater von Thomas arbeitet nur in der Universität mit dem Computer.",
+          "answer": "f",
+          "en": "Thomas's father only works with a computer at the university.",
+          "evidence": {
+            "de": "wir haben natürlich auch einen zu Hause da sitzt mein Vater auf davor und muss noch was für seine Arbeit machen"
+          }
+        },
+        {
+          "number": 49,
+          "statement": "Thomas hatte schon in der Grundschule Informatik-Unterricht.",
+          "answer": "f",
+          "en": "Thomas already had computer science lessons in primary school.",
+          "evidence": {
+            "de": "auf dem Gymnasium habe ich dann im Informatikunterricht gelernt wie man mit dem Computer richtig umgeht"
+          }
+        },
+        {
+          "number": 50,
+          "statement": "Am Wochenende sitzt Thomas nicht die ganze Zeit am Computer.",
+          "answer": "r",
+          "en": "Thomas does not spend the whole weekend at the computer.",
+          "evidence": {
+            "de": "am Wochenende sitze ich kaum davor da treffe ich nämlich immer meine Freunde und dann gehen wir zusammen irgendwohin"
+          }
+        },
+        {
+          "number": 51,
+          "statement": "Thomas sucht Informationen im Internet statt in einem Lexikon.",
+          "answer": "r",
+          "en": "Thomas looks up information on the internet instead of in an encyclopedia.",
+          "evidence": {
+            "de": "das benutze ich vor allem um Informationen zu finden die ich für die Schule brauche früher musste man stundenlang in einem Lexikon suchen das geht eben heute schneller"
+          }
+        },
+        {
+          "number": 52,
+          "statement": "Thomas schickt E-Mails nach Amerika.",
+          "answer": "r",
+          "en": "Thomas sends emails to America.",
+          "evidence": {
+            "de": "nach der Schule gehe ich auf jeden Fall zuerst an den Computer aber nur um meine E-Mails zu lesen ich habe nämlich zur Zeit eine Freundin in den USA die lebt dort als Austauschschülerin und wir schreiben uns regelmäßig"
+          }
+        },
+        {
+          "number": 53,
+          "statement": "Thomas interessiert sich für die Meinung von Pädagogen über Computerspiele.",
+          "answer": "r",
+          "en": "Thomas is interested in educators' opinions about computer games.",
+          "evidence": {
+            "de": "ich kaufe mir auch ab und zu mal eine Computerzeitschrift in der berichten Pädagogen über Computerspiele die lese ich einmal im Monat damit ich weiß was es Neues gibt"
+          }
+        },
+        {
+          "number": 54,
+          "statement": "Der Computer kann Thomas später in seinem Beruf helfen.",
+          "answer": "r",
+          "en": "The computer can help Thomas in his future career.",
+          "evidence": {
+            "de": "ich will Chemie studieren klar dass in diesem Bereich der Computer viele Aufgaben erledigen kann"
+          }
+        },
+        {
+          "number": 55,
+          "statement": "Wer Angst vor dem Computer hat, sollte sich öfter damit beschäftigen.",
+          "answer": "r",
+          "en": "Anyone afraid of computers should spend more time using them.",
+          "evidence": {
+            "de": "sie sollten sich öfter mal an den Computer setzen um die Angst vor dem Gerät zu verlieren"
+          }
+        }
+      ],
+      "endSeconds": 858.32,
+      "audio": "resources/listening/listening-04-teil-2.m4a",
+      "transcript": {
+        "de": "modelltest 4 Hörverstehen Teil 2 sie hören nun ein Gespräch dazu sollen sie 10 Aufgaben lösen sie hören diesen Text zweimal bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgaben Nummer 46 bis 55 sie haben dazu eine Minute Zeit\n\nhören Sie jetzt das Gespräch\n\nwir wollten gern wissen was Jugendliche heute über den Computer denken dazu haben wir Thomas Baumann in unserer Jugendmagazin hier im Studio eingeladen er hat in diesem Jahr beim Landeswettbewerb Jugend forscht den ersten Preis bekommen guten Tag Thomas guten Tag wir gratulieren dir zu deinem Erfolg hat dir der Computer dabei eigentlich geholfen tja also ich habe ja ein chemisches Experiment bei dem Wettbewerb vorgestellt ne der Computer war mir dabei schon eine Hilfe bei den Messungen bei den Kurven und Diagrammen wenn ich daran denke dass ich ohne Computer alles mit der Hand hätte zeichnen müssen ich wäre wahrscheinlich heute noch nicht fertig seit wann beschäftigst du dich denn schon mit dem Computer auch schon sehr lange mein Vater ist eine Universität da arbeiten sie ja schon seit vielen Jahren mit dem Computer wir haben natürlich auch einen zu Hause da sitzt mein Vater auf davor und muss noch was für seine Arbeit machen ich bin praktisch damit aufgewachsen ja und auf dem Gymnasium habe ich dann im Informatikunterricht gelernt wie man mit dem Computer richtig umgeht manche Leute meinen die Jugendlichen sitzen heute nur noch am Computer und haben keine anderen Interessen wie ist das bei dir ich weiß schon wann ich das Gerät ausschalten muss am Wochenende sitze ich kaum davor da treffe ich nämlich immer meine Freunde und dann gehen wir zusammen irgendwohin und für meine Hobbys nehme ich mir auch Zeit ich spiele nämlich gern Klarinette und Schach du surfst also nicht stundenlang im Internet ne das benutze ich vor allem um Informationen zu finden die ich für die Schule brauche früher musste man stundenlang in einem Lexikon suchen das geht eben heute schneller gibt es auch Tage wo du den Computer überhaupt nicht anstellst das eigentlich nicht nach der Schule gehe ich auf jeden Fall zuerst an den Computer aber nur um meine E-Mails zu lesen ich habe nämlich zur Zeit eine Freundin in den USA die lebt dort als Austauschschülerin und wir schreiben uns regelmäßig aber das dauert ja nur ein paar Minuten gibst du viel Geld für Computerspiele aus also manche Spiele sind schon wirklich toll andere wiederum sind nicht so gut ich überlege immer vorher ob es sich ein Spiel lohnt oder nicht aber ich kaufe mir auch ab und zu mal eine Computerzeitschrift in der berichten Pädagogen über Computerspiele die lese ich einmal im Monat damit ich weiß was es Neues gibt kannst du dir vorstellen später beruflich etwas mit dem Computer zu machen also ich habe nicht vor Tag und Nacht vor diesem Gerät zu sitzen ich will Chemie studieren klar dass in diesem Bereich der Computer viele Aufgaben erledigen kann aber ich glaube sowieso dass es bald keinen Beruf mehr geben wird indem man den Computer nicht braucht deshalb müssen auch die Mädchen ran an den Computer auch wenn viele immer sagen sie verstehen nichts von Technologie welchen Tipp würdest du denn den Leuten geben die sich nicht an den Computer trauen sie müssen einfach verstehen dass eine Zukunft ohne Computer unmöglich ist sie sollten sich öfter mal an den Computer setzen um die Angst vor dem Gerät zu verlieren dann würden sie langsam sehen dass das ganz einfach ist Thomas vielen Dank für das Interview wir hoffen dass du noch viele Preise gewinnst vielen Dank und tschüss hören Sie nun das Gespräch noch einmal und überprüfen Sie Ihre Antworten\n\nwir wollten gern wissen was Jugendliche heute über den Computer denken dazu haben wir Thomas Baumann in unserer Jugendmagazin hier im Studio eingeladen er hat in diesem Jahr beim Landeswettbewerb Jugend forscht den ersten Preis bekommen guten Tag Thomas guten Tag wir gratulieren dir zu deinem Erfolg hat dir der Computer dabei eigentlich geholfen tja also ich habe ja ein chemisches Experiment bei dem Wettbewerb vorgestellt ne der Computer war mir dabei schon eine Hilfe bei den Messungen bei den Kurven und Diagrammen wenn ich daran denke dass ich ohne Computer alles mit der Hand hätte zeichnen müssen ich wäre wahrscheinlich heute noch nicht fertig seit wann beschäftigst du dich denn schon mit dem Computer ach schon sehr lange mein Vater ist eine Universität da arbeiten sie ja schon seit vielen Jahren mit dem Computer wir haben natürlich auch einen zu Hause da sitzt mein Vater auf davor und muss noch was für seine Arbeit machen ich bin praktisch damit aufgewachsen ja und auf dem Gymnasium habe ich dann im Informatikunterricht gelernt wie man mit dem Computer richtig umgeht manche Leute meinen die Jugendlichen sitzen heute nur noch am Computer und haben keine anderen Interessen wie ist das bei dir ich weiß schon wann ich das Gerät ausschalten muss am Wochenende sitze ich kaum davor da treffe ich nämlich immer meine Freunde und dann gehen wir zusammen irgendwohin und für meine Hobbys nehme ich mir auch Zeit ich spiele nämlich gern Klarinette und Schach du surfst also nicht stundenlang im Internet ne das benutze ich vor allem um Informationen zu finden die ich für die Schule brauche früher musste man stundenlang in einem Lexikon suchen das geht eben heute schneller gibt es auch Tage wo du den Computer überhaupt nicht anstellst das eigentlich nicht nach der Schule gehe ich auf jeden Fall zuerst an den Computer aber nur um meine E-Mails zu lesen ich habe nämlich zur Zeit eine Freundin in den USA die lebt dort als Austauschschülerin und wir schreiben uns regelmäßig aber das dauert ja nur ein paar Minuten gibst du viel Geld für Computerspiele aus also manche Spiele sind schon wirklich toll andere wiederum sind nicht so gut ich überlege immer vorher ob es sich ein Spiel lohnt oder nicht aber ich kaufe mir auch ab und zu mal eine Computerzeitschrift in der berichten Pädagogen über Computerspiele die lese ich einmal im Monat damit ich weiß was es Neues gibt kannst du dir vorstellen später beruflich etwas mit dem Computer zu machen also ich habe nicht vor Tag und Nacht vor diesem Gerät zu sitzen ich will Chemie studieren klar dass in diesem Bereich der Computer viele Aufgaben erledigen kann aber ich glaube sowieso dass es bald keinen Beruf mehr geben wird indem man den Computer nicht braucht deshalb müssen auch die Mädchen ran an den Computer auch wenn viele immer sagen sie verstehen nichts von Technologie welchen Tipp würdest du denn den Leuten geben die sich nicht an den Computer trauen sie müssen einfach verstehen dass eine Zukunft ohne Computer unmöglich ist sie sollten sich öfter mal an den Computer setzen um die Angst vor dem Gerät zu verlieren dann würden sie langsam sehen dass das ganz einfach ist Thomas vielen Dank für das Interview wir hoffen dass du noch viele Preise gewinnst vielen Dank und tschüss",
+        "en": "Model test 4 listening comprehension part 2 you now hear a conversation about it you have to solve 10 tasks you hear this text twice in each task you have to determine did I hear that in the text or not if yes mark R right the first time you listen or after that if no mark F wrong now read the tasks number 46 to 55 you have one minute to do this\n\nlisten to the conversation now\n\nWe wanted to know what young people think about the computer today. We invited Thomas Baumann to our youth magazine here in the studio. He won first prize in the Jugend forscht state competition this year. Good day, Thomas. Good day, we congratulate you on your success. Did the computer actually help you? Well, I presented a chemical experiment at the competition. The computer helped me with the measurements for the curves and diagrams when I think about the fact that without a computer I would have had to draw everything by hand. I probably wouldn't have finished it today When have you been working with the computer for a long time? My father is at a university and they have been working with the computer for many years. Of course we also have one at home. My father sits in front of it and has to do something for his work. I practically grew up with it. Yes, and in high school I learned how to use the computer properly. Some people think that young people today only sit at the computer and have no other interests. How about you? I already know when I have to turn off the device and I hardly sit in front of it on the weekends I always meet my friends and then we go somewhere together and I also make time for my hobbies. I like to play the clarinet and chess so you don't spend hours surfing the Internet. No, I mainly use it to find information that I need for school. I used to have to spend hours searching in an encyclopedia. It's quicker these days. There are days when you don't turn on the computer at all. That's actually not after school. I definitely go to the computer first, but only to read my emails. I have a girlfriend at the moment in the USA she lives there as an exchange student and we write to each other regularly but it only takes a few minutes you spend a lot of money on computer games so some games are really great others are not so good I always think beforehand whether a game is worth it or not but every now and then I also buy a computer magazine in which educators report on computer games I read it once a month so that I know what's new you can imagine doing something with the computer for work later on so I don't plan on being in front of this device day and night I want to study chemistry. It's clear that in this area the computer can do a lot of tasks, but I think anyway that there won't be a job anymore because you don't need the computer. That's why the girls also have to get on the computer, even if many people always say they don't understand anything about technology. What advice would you give to people who don't dare to use the computer? They just have to understand that there is a future\n\nIt's impossible without a computer. You should sit down at the computer more often to lose your fear of the device. Then you would slowly see that it's very easy, Thomas, thank you very much for the interview. We hope that you win many more prizes. Thank you very much and bye. Now listen to the conversation again and check your answers\n\nWe wanted to know what young people think about the computer today. We invited Thomas Baumann to our youth magazine here in the studio. He won first prize in the Jugend forscht state competition this year. Good day, Thomas. Good day, we congratulate you on your success. Did the computer actually help you? Well, I presented a chemical experiment at the competition. The computer helped me with the measurements for the curves and diagrams when I think about the fact that without a computer I would have had to draw everything by hand. I probably wouldn't have finished it today When have you been working with the computer? Oh, it's been a long time since my father is at a university. They've been working with the computer for many years. Of course, we have one at home. My father sits in front of it and has to do something for his work. I practically grew up with it. Yes, and in high school I learned how to use the computer properly. Some people think that young people today only sit at the computer and have no other interests. How about you? I already know when I have to turn off the device. I hardly sit in front of it on the weekends That's where I always meet my friends and then we go somewhere together and I also make time for my hobbies. I like to play the clarinet and chess so you don't spend hours surfing the internet. No, I mainly use it to find information that I need for school. I used to have to spend hours searching in an encyclopedia. It's quicker now. There are also days when you don't turn on the computer at all. I don't actually go to the computer first after school, but only to read my emails. I have a girlfriend at the moment in the USA she lives there as an exchange student and we write to each other regularly but it only takes a few minutes you spend a lot of money on computer games some games are really great others are not so good I always think beforehand whether a game is worth it or not but every now and then I also buy a computer magazine in which educators report on computer games I read it once a month so that I know what's new you can imagine doing something with the computer for work later on so I don't plan to spend day and night in front of this device I want to study chemistry, it's clear that in this area the computer can do a lot of tasks, but anyway I think that soon there won't be a job anymore because you don't need the computer, that's why the girls also have to get on the computer, even though many people always say they don't understand anything about technology, what advice would you give to people who don't dare use the computer? They just have to understand that a future without computers is impossible. They should use it more often\n\nPut a computer to lose the fear of the device then you would slowly see that it is very easy Thomas, thank you very much for the interview, we hope that you win many more prizes, thank you very much and goodbye"
+      }
+    },
+    {
+      "number": 3,
+      "startSeconds": 858.32,
+      "questions": [
+        {
+          "number": 56,
+          "statement": "In einem Monat nimmt man 15 Kilo ab.",
+          "answer": "r",
+          "en": "You lose 15 kilos in one month.",
+          "evidence": {
+            "de": "die schlank-sensation durch zitronentabletten 15 Kilo weniger in vier Wochen"
+          }
+        },
+        {
+          "number": 57,
+          "statement": "Die Lebensmittel bei „Shopping Box“ kosten genauso viel wie im Supermarkt.",
+          "answer": "r",
+          "en": "Food from Shopping Box costs the same as in the supermarket.",
+          "evidence": {
+            "de": "die Produkte sind garantiert nicht teurer als im Laden sie zahlen pro Monat nur 3 € für den Service"
+          }
+        },
+        {
+          "number": 58,
+          "statement": "Das Mittagessen im Zug wird ab 12.30 Uhr serviert.",
+          "answer": "r",
+          "en": "Lunch on the train is served from 12:30.",
+          "evidence": {
+            "de": "ab 12 Uhr können Sie dort zu Mittagessen wir bitten Sie in diesem Fall beim Schaffner einen Tisch zu reservieren"
+          }
+        },
+        {
+          "number": 59,
+          "statement": "Auf dem Kinderflohmarkt gibt es auch gebrauchte Spielsachen.",
+          "answer": "r",
+          "en": "The children's flea market also sells second-hand toys.",
+          "evidence": {
+            "de": "Kinderkleidung Spielzeug Bücher elektronische Spiele und vieles mehr neu oder gebraucht werden zu Schleuderpreisen angeboten"
+          }
+        },
+        {
+          "number": 60,
+          "statement": "Gestern Nacht gab es einen Autounfall. Ein Mann starb dabei.",
+          "answer": "f",
+          "en": "There was a car accident last night in which a man died.",
+          "evidence": {
+            "de": "gestern Nacht wurde auf der Landstraße von München nach Bad Tölz ein 59-jähriger Mann angefahren und schwer verletzt der Fahrer fuhr weiter ohne dem Opfer zu helfen"
+          }
+        }
+      ],
+      "endSeconds": 1431.16,
+      "audio": "resources/listening/listening-04-teil-3.m4a",
+      "transcript": {
+        "de": "modelltest 4 Hörverstehen Teil 3 sie hören jetzt fünf kurze Texte sie hören diese Texte zweimal dazu sollen sie 5 Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgabe 56 hören Sie jetzt den Text im Radio hören Sie eine Werbung für zitronentabletten welche Wirkung haben die Tabletten [Musik] die schlank-sensation durch zitronentabletten 15 Kilo weniger in vier Wochen ein natürlicher fettfresser für Eilige sie nehmen in kürzester Zeit Kilo um Kilo ab und haben schnell die Traumfigur die Sie sich schon immer wünschten sie brauchen keine Diät zu machen und müssen auf nichts verzichten zu jeder Mahlzeit nehmen Sie einfach nur eine Tablette zu bestellen über unseren Info und Bestellservice täglich von 8 bis 20 Uhr Sonnen- und feiertags von 9 bis 19 Uhr notieren Sie sich unsere Hotline 0 0 4 3 20 0 1 0 3 sie hören jetzt den Text noch einmal im Radio hören Sie eine Werbung für zitronentabletten welche Wirkung haben die Tabletten [Musik] die schlank-sensation durch zitronentabletten 15 Kilo weniger in vier Wochen ein natürlicher fettfresser für Eilige sie nehmen in kürzester Zeit Kilo um Kilo ab und haben schnell die Traumfigur die Sie sich schon immer wünschten sie brauchen keine Diät zu machen und müssen auf nichts verzichten zu jeder Mahlzeit nehmen Sie einfach nur eine Tablette zu bestellen über unseren Info und Bestellservice täglich von 8 bis 20 Uhr sonnen und feiertags von 9 bis 19 Uhr notieren Sie sich unsere Hotline 0 0 4 3 20 0 1 0 3 lesen Sie jetzt die Aufgabe 57 hören Sie jetzt den Text sie hören das Verbrauchermagazin im Radio wie viel kosten die Lebensmittel bei shoppingbox und hier ein neues Service für alle Berufstätigen die shoppingbox sind Sie es leid nach der Arbeit noch zum Einkaufen zu hetzen und dann vollkommen erschöpft zu Hause anzukommen jetzt können Sie per Telefon Fax oder Internet ihre Lebensmittel bestellen die in kürzester Zeit ins Haus geliefert werden die Produkte sind garantiert nicht teurer als im Laden sie zahlen pro Monat nur 3 € für den Service Informationen unter 0 0 7 30 40 bei der shoppingbox GmbH Frankfurt sie hören jetzt den Text noch einmal sie hören das Verbrauchermagazin im Radio wie viel kosten die Lebensmittel bei shoppingbox und hier ein neuer Service für alle Berufstätigen die shoppingbox sind Sie es leid nach der Arbeit noch zum Einkaufen zu hetzen und dann vollkommen erschöpft zu Hause anzukommen jetzt können Sie per Telefon Fax oder Internet ihre Lebensmittel bestellen die in kürzester Zeit ins Haus geliefert werden die Produkte sind garantiert nicht teurer als im Laden sie zahlen pro Monat nur 3 € für den Service Informationen unter 0 0 7 30 40 bei der shoppingbox GmbH Frankfurt lesen Sie jetzt die Aufgabe 58 hören Sie jetzt den Text sie fahren im Zug nach Hamburg wann kann man im Zug zu Mittagessen guten Tag meine Damen und Herren wir möchten Sie darauf aufmerksam machen dass sich der Speisewagen am Ende des Zuges befindet ab 12 Uhr können Sie dort zu Mittagessen wir bitten Sie in diesem Fall beim Schaffner einen Tisch zu reservieren vielen Dank für Ihre Aufmerksamkeit und weiterhin eine angenehme Reise sie hören jetzt den Text noch einmal sie fahren im Zug nach Hamburg wann kann man im Zug zu Mittagessen guten Tag meine Damen und Herren wir möchten Sie darauf aufmerksam machen dass sich der Speisewagen am Ende des Zuges befindet ab 12 Uhr können Sie dort zu Mittagessen wir bitten Sie in diesem Fall beim Schaffner einen Tisch zu reservieren vielen Dank für Ihre Aufmerksamkeit und weiterhin eine angenehme Reise lesen Sie jetzt die Aufgabe 59 hören Sie jetzt den Text im Radio erfahren Sie vom Kinderflohmarkt was kann man dort unter anderem kaufen das Bayerische Rote Kreuz veranstaltet auch dieses Jahr wieder einen Kinderflohmarkt Kinderkleidung Spielzeug Bücher elektronische Spiele und vieles mehr neu oder gebraucht werden zu Schleuderpreisen angeboten eine kindercocktailbar erwartet Sie mit Erfrischungsgetränken und Eis am Samstag den 15 Mai von 8 Uhr bis 16 Uhr erwarten wir Sie in Halle B auf dem Gelände des arnulfarktes an der Hackerbrücke sie hören jetzt den Text noch einmal im Radio erfahren Sie vom Kinderflohmarkt was kann man dort unter anderem kaufen das Bayerische Rote Kreuz veranstaltet auch dieses Jahr wieder einen Kinderflohmarkt Kinderkleidung Spielzeug Bücher elektronische Spiele und vieles mehr neu oder gebraucht werden zu Schleuderpreisen angeboten eine kindercocktailbar erwartet Sie mit Erfrischungsgetränken und Eis am Samstag den 15 Mai von 8 Uhr bis 16 Uhr erwarten wir Sie in Halle B auf dem Gelände des arnulfarktes an der Hackerbrücke lesen Sie jetzt die Aufgabe 60 hören Sie jetzt den Text im Radio hören Sie einen Aufruf der Polizei was ist gestern Nacht passiert gestern Nacht wurde auf der Landstraße von München nach Bad Tölz ein 59-jähriger Mann angefahren und schwer verletzt der Fahrer fuhr weiter ohne dem Opfer zu helfen das Auto ist nach Aussagen des Opfers ein blauer Audi und muss vorne rechts beschädigt sein wer den Unfall gesehen hat oder etwas über den Unfallwagen weiß wird gebeten sich möglichst schnell bei der Polizei zu melden ich wiederhole sie hören jetzt den Text noch einmal im Radio hören Sie einen Aufruf der Polizei was ist gestern Nacht passiert gestern Nacht wurde auf der Landstraße von München nach Bad Tölz ein 59-jähriger Mann angefahren und schwer verletzt der Fahrer vor weiter ohne dem Opfer zu helfen das Auto ist nach Aussagen des Opfers ein blauer Audi und muss vorne rechts beschädigt sein wer den Unfall gesehen hat oder etwas über den Unfallwagen weiß wird gebeten sich möglichst schnell bei der Polizei zu melden ich wiederhole Ende des modelltests 4",
+        "en": "Model test 4 listening comprehension part 3 you now hear five short texts you hear these texts twice you have to solve 5 tasks in each task you have to determine did I hear that in the text or not if yes mark R right the first time you hear it or after that if no mark F wrong now read task 56 now listen to the text on the radio you hear an advertisement for lemon tablets what effect do the tablets have [music] the slimming sensation through lemon tablets 15 kilos less in four weeks a natural fat eater for those in a hurry you will lose kilo by kilo in a very short time and quickly have the dream figure you have always wanted you don't need to go on a diet and you don't have to go without anything with every meal you just take one tablet to order via our information and ordering service daily from 8 a.m. to 8 p.m. on Sundays and public holidays from 9 a.m. to 7 p.m. write down our hotline 0 0 4 3 20 0 1 0 3 you will now hear the text once again on the radio you hear an advertisement for lemon tablets what effect do the tablets have [music] the slimming sensation through lemon tablets 15 kilos less in four weeks a natural fat eater for those in a hurry you lose kilo by kilo in a very short time and quickly have the dream figure you always wanted you don't need to go on a diet and you don't have to go without anything at every meal just take one tablet to order via our information and ordering service every day from 8 a.m. to 8 p.m Suns and public holidays from 9 a.m. to 7 p.m. Make a note of our hotline 0 0 4 3 20 0 1 0 3 Read task 57 now Listen to the text You are listening to the consumer magazine on the radio How much do the groceries cost at shopping box and here is a new service for all working people The shopping box Are you tired of rushing to go shopping after work and then arriving home completely exhausted Now you can order your groceries by telephone, fax or internet are delivered to your home in the shortest possible time the products are guaranteed not to be more expensive than in the store you only pay €3 per month for the service information on 0 0 7 30 40 at shoppingbox GmbH Frankfurt you now hear the text again you listen to the consumer magazine on the radio how much do the groceries cost at shoppingbox and here is a new service for all working people the shoppingbox are you tired of rushing to go shopping after work and then arriving home completely exhausted now you can order your groceries by telephone, fax or internet are delivered to your home in the shortest possible time the products are guaranteed not to be more expensive than in the store you only pay €3 per month for the service information on 0 0 7 30 40 at shoppingbox GmbH Frankfurt now read task 58 now listen to the text you are traveling on the train to Hamburg when can you have lunch on the train good afternoon ladies and gentlemen, we would like to draw your attention to the fact that the dining car is at the end of the train from 12 o'clock you can have lunch there we ask the conductor in this case to reserve a table thank you for your attention and continue to have a pleasant journey you will now hear the text again you are traveling on the train to Hamburg when can you have lunch on the train good afternoon\n\nLadies and gentlemen, we would like to draw your attention to the fact that the dining car is at the end of the train. You can have lunch there from 12 o'clock. In this case, we ask you to reserve a table with the conductor. Thank you for your attention and have a pleasant journey offered at bargain prices a children's cocktail bar awaits you with soft drinks and ice cream on Saturday May 15th from 8 a.m. to 4 p.m. we are waiting for you in Hall B on the grounds of the Arnulfarkt on the Hackerbrücke you will now hear the text again on the radio you will find out about the children's flea market what you can buy there, among other things, the Bavarian Red Cross is organizing a children's flea market again this year children's clothing toys books electronic games and much more new or used at bargain prices A children's cocktail bar awaits you with soft drinks and ice cream on Saturday May 15th from 8 a.m. to 4 p.m. We are waiting for you in Hall B on the grounds of the arnulfarktes at the Hackerbrücke. Read the task 60. Listen to the text on the radio of the victim is a blue Audi and must be damaged at the front right. Anyone who saw the accident or knows something about the accident car is asked to report to the police as quickly as possible. I repeat, you are now listening to the text again on the radio. You are hearing a call from the police. What happened last night? Last night a 59-year-old man was hit and seriously injured on the country road from Munich to Bad Tölz. The driver continues without helping the victim. According to the victim, the car is a blue Audi and must be damaged at the front right. Whoever saw the accident or something If you know about the accident car, please contact the police as quickly as possible. I repeat, end of model test 4"
+      }
+    }
+  ],
+  "transcriptSource": {
+    "file": "resources/listening/captions/listening-04.de.vtt",
+    "sha256": "67743eb2b1963273b00dae5a7e28d53824123a3499b4a26aeb249da844d2c00c",
+    "format": "vtt",
+    "language": "de",
+    "autoGenerated": true,
+    "cueCount": 452
+  }
+}

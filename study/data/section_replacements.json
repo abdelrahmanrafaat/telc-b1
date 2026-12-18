@@ -1,0 +1,63 @@
+[
+  {
+    "testId": "tamara",
+    "sectionId": "reading1",
+    "section": {
+      "id": "reading1",
+      "title": "Reading 1 · Match headings",
+      "mode": "headlines",
+      "questions": [
+        {
+          "number": 1,
+          "answer": "e",
+          "weight": 5
+        },
+        {
+          "number": 2,
+          "answer": "c",
+          "weight": 5
+        },
+        {
+          "number": 3,
+          "answer": "g",
+          "weight": 5
+        },
+        {
+          "number": 4,
+          "answer": "h",
+          "weight": 5
+        },
+        {
+          "number": 5,
+          "answer": "d",
+          "weight": 5
+        }
+      ],
+      "first": 1,
+      "last": 5,
+      "weight": 5,
+      "pace": 15,
+      "headlines": [
+        "Deutsche müssen beim Brot sparen",
+        "Die schönsten Blumen für den Frühling kaufen",
+        "Gemeinsame Gartenarbeit in der Stadt",
+        "Gesund und umweltfreundlich kaufen",
+        "Hier bezahlt man nicht mit Geld",
+        "Neue Brotsorten für Allergiker",
+        "Märkte nicht mehr so beliebt",
+        "So brauchen Blumen nicht so oft Wasser",
+        "Tipps für den Gemüsegarten",
+        "Verkaufen leicht gemacht"
+      ],
+      "texts": [
+        "Am Wochenende findet auf dem Rathausplatz ein Tauschmarkt statt. Hier wird nicht verkauft, sondern getauscht. Kleidung, Bücher, Spielzeug – alles kann mitgebracht werden. Ziel ist es, Müll zu vermeiden und nicht so viel zu kaufen. Wer etwas nicht mehr braucht, wirft es nicht weg, sondern gibt es ab und nimmt dafür etwas anderes mit. Das ist ganz einfach und gut für die Umwelt.",
+        "In Stadtgärten bauen Nachbarn gemeinsam Obst und Gemüse an, wie Tomaten oder Möhren. Jeder hilft mit und bekommt dafür einen Teil der Ernte. Es wird ohne Chemie gearbeitet, das ist gut für die Umwelt. Die Wege sind kurz, die freien Flächen in der Stadt werden sinnvoll genutzt. So spart man Geld und lebt gesund, auch wenn man keinen eigenen Garten hat.",
+        "Immer weniger Menschen kaufen Brot, Obst und Gemüse auf dem Wochenmarkt. Sie gehen lieber in den Supermarkt, denn dort ist alles günstiger und man kann Geld sparen. Die Wochenmärkte verlieren deshalb immer mehr Kundinnen und Kunden. Allerdings ist die Lebensmittelqualität im Supermarkt oft schlechter. Auch die persönliche Beratung fehlt. Trotzdem entscheiden sich viele für den günstigeren Einkauf – vor allem in der Stadt.",
+        "Im Frühling pflanzen viele wieder Blumen im Garten. Damit das Beet schön wird und bleibt, ist eine gute Vorbereitung des Bodens wichtig: Lockern Sie zuerst die Erde und entfernen Sie das Unkraut. Legen Sie dann Pappe ins Beet. Sie hält die Erde feucht und Sie müssen nicht so oft gießen. Das schont die Umwelt und alles wächst besser.",
+        "In Vortagsbäckereien wird Brot vom Vortag verkauft. Das ist günstiger und nachhaltiger. Dort gibt es auch Brötchen und Kuchen. Viele Produkte enthalten weniger Kohlenhydrate und sind auch gut für Leute mit Allergien. So wird weniger Essen weggeworfen. Das schont die Umwelt und spart außerdem Geld. Immer mehr Menschen entscheiden sich deshalb bewusst für diese preiswerte und gesunde Alternative zum frischen Brot."
+      ],
+      "source": "https://www.telc.net/fileadmin/user_upload/Downloads_Verlag/Pruefungstraining_telc_Deutsch_B1/Probekapitel/V01-4014-TPR-2501A_Pruefungstraining_Zertifikat_Deutsch_telc_Deutsch_B1_Probekapitel_WEB.pdf",
+      "sourceDetail": "Replacement practice task from telc Prüfungstraining, page 13; official key: Lektion 1, Aufgabe 6."
+    }
+  }
+]

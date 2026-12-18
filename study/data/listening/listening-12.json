@@ -1,0 +1,231 @@
+{
+  "id": "listening-12",
+  "questionsVerified": true,
+  "keyVerified": true,
+  "parts": [
+    {
+      "number": 1,
+      "startSeconds": 0,
+      "questions": [
+        {
+          "number": 41,
+          "statement": "Die Kinder des Sprechers bekommen zu Weihnachten Kleidung und Spielzeug.",
+          "answer": "r",
+          "en": "The man's children receive clothes and toys for Christmas.",
+          "evidence": {
+            "de": "meistens kaufen Sie ihnen einen Anorak Schuhe oder eine neue Jeans zusätzlich dürfen sich die Kinder noch na so für etwa 40 € etwas im Spielwarengeschäft aussuchen"
+          }
+        },
+        {
+          "number": 42,
+          "statement": "Die Sprecherin schenkt ihren Kindern nur Kleidung.",
+          "answer": "f",
+          "en": "The woman gives her children only clothes.",
+          "evidence": {
+            "de": "zusätzlich zum spielzeuggeschenk gibt es noch ein Kleidungsstück das sich die Kinder ebenfalls selbst aussuchen dürfen"
+          }
+        },
+        {
+          "number": 43,
+          "statement": "Die Kinder des Sprechers bekommen keine Geschenke zu Weihnachten.",
+          "answer": "f",
+          "en": "The man's children receive no Christmas presents.",
+          "evidence": {
+            "de": "wir haben beschlossen dass sich die Erwachsenen untereinander keine Geschenke mehr machen was die Kinder betrifft sprechen wir ab wer wem was schenkt"
+          }
+        },
+        {
+          "number": 44,
+          "statement": "Die Kinder der Sprecherin haben ganz spezielle Weihnachtswünsche.",
+          "answer": "r",
+          "en": "The woman's children have very specific Christmas wishes.",
+          "evidence": {
+            "de": "es muss ein ganz bestimmtes Modell sein sonst nichts"
+          }
+        },
+        {
+          "number": 45,
+          "statement": "Die Sprecherin kauft ihren Kindern immer Spielzeug zu Weihnachten.",
+          "answer": "f",
+          "en": "The woman always buys her children toys for Christmas.",
+          "evidence": {
+            "de": "ich muss meinen Töchtern etwas Praktisches kaufen z.B Kleidung Bücher und so na ja und dann hoffe ich dass meine Eltern oder meine Tante Sie vielleicht mit einem spilzeug überraschen"
+          }
+        }
+      ],
+      "endSeconds": 337.0,
+      "audio": "resources/listening/listening-12-teil-1.m4a",
+      "transcript": {
+        "de": "modelltest 12 Hörverstehen Teil 1 sie hören fünf kurze Texte sie hören diese Texte nur einmal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim Hören R richtig wenn nein markieren Sie F g=ich falsch lesen Sie jetzt zuerst die Aufgaben Nummer 41 bis 45 sie haben dazu 30 Sekunden Zeit\n\nhören Sie nun die Interviews unser heutiges Thema sind die Weihnachtsgeschenke wir befragten viele Eltern womit sie ihren Kindern zu Weihnachten eine Freude machen hören Sie dazu einige Stellungnahmen Nummer 41 also was die Verwandten betrifft die schenken unseren beiden Kindern auf meinen Rat immer etwas Praktisches z.B etwas zum Anziehen meistens kaufen Sie ihnen einen Anorak Schuhe oder eine neue Jeans zusätzlich dürfen sich die Kinder noch na so für etwa 40 € etwas im Spielwarengeschäft aussuchen ich erkläre ihnen dann dass ich dem Christkind Geld gebe damit es Ihnen das Spielzeug kaufen\n\nkann Nummer 42 bei uns ist das so wir setzen unseren beiden Kindern ein klares Preislimit dann gehen wir ein paar Mal zusammen in Spielwarengeschäfte damit Sie die Möglichkeit haben länger zu überlegen bevor sie sich etwas wünschen zusätzlich zum spielzeuggeschenk gibt es noch ein Kleidungsstück das sich die Kinder ebenfalls selbst aussuchen dürfen so sind Sie immer zufrieden mit ihren Geschenken\n\nNummer 33 na ja was wir machen werden viele unromantisch finden aber das ist uns egal wir haben beschlossen dass sich die Erwachsenen untereinander keine Geschenke mehr machen was die Kinder betrifft sprechen wir ab wer wem was schenkt um päckchenberge zu vermeiden die Kinder bekommen ja heute sowieso viel zu viel\n\nNummer 44 also ich muss sagen die Wunschzettel unserer Kinder und meiner partenkinder lesen sich nicht mehr wie Wunschzettel sondern wie Bestellscheine es muss ein ganz bestimmtes Modell sein sonst nichts eigentlich könnte man da genauso gut das Geld auf den Tisch legen das wäre auch nicht unpersönlicher oder mir gefällt das gar nicht manchmal würde ich die ganze Schenkerei am liebsten abschaffen und zwar so lange bis meine Kinder sich wieder richtig freuen können jetzt schauen Sie das neue Geschenk nur kurz an dann werfen Sie es in die Ecke\n\nNummer 45 wissen sie seit ich meine beiden Kinder allein erziehe habe ich fast kein Geld für Weihnachtsgeschenke ich muss meinen Töchtern etwas Praktisches kaufen z.B Kleidung Bücher und so na ja und dann hoffe ich dass meine Eltern oder meine Tante Sie vielleicht mit einem spilzeug überraschen und Annika scheinen unter unserem chronischen Geldmangel nicht besonders zu leiden sie sind beide auch guter Laune wenn sie nicht so viele Geschenke bekommen dafür versuche ich Ihnen das Fest besonders schön zu machen ich dekoriere die Wohnung wir machen einen Nachtspaziergang wir besuchen Adventskonzert und ich nehme viel Zeit für die beiden ist doch wichtiger als Geschenke oder",
+        "en": "Model test 12 listening comprehension part 1 you hear five short texts you hear these texts only once you have to solve five tasks for each task you have to determine did I hear that in the text or not if yes mark R correct when listening if no mark F g=I wrong now first read tasks number 41 to 45 you have 30 seconds to do this\n\nNow listen to the interviews, our topic today is Christmas presents, we interviewed many parents with what they make their children happy at Christmas. Listen to some statements number 41. As far as the relatives are concerned, on my advice, they always give our two children something practical, e.g. something to wear. Most of the time you buy them an anorak, shoes or a new pair of jeans. In addition, the children can choose something in the toy store for around €40. I then explain to them that I give the Christ Child money so that he can buy the toy for them\n\nFor us, number 42 is that way. We set a clear price limit for our two children and then we go to toy stores together a few times so that you have the opportunity to think longer before you want something. In addition to the toy gift, there is also a piece of clothing that the children can also choose for themselves, so they are always happy with their gifts\n\nNumber 33 Well, many people will find what we do unromantic, but we don't care. We have decided that the adults will no longer give each other gifts. As far as the children are concerned, we will discuss who will give what to whom in order to avoid mountains of packages. The children get far too much today anyway\n\nNumber 44 I have to say the wish lists of our children and my partner's children no longer read like wish lists but like order forms, it has to be a very specific model, nothing else, you could just as easily put the money on the table, it wouldn't be more impersonal or I don't like it at all. Sometimes I would like to get rid of the whole gift-giving thing until my children can really be happy again. Now just take a quick look at the new gift and then throw it in the corner\n\nNumber 45 you know since I've been raising my two children alone I have almost no money for Christmas presents I have to buy my daughters something practical e.g. clothes books etc. Well and then I hope that my parents or my aunt might surprise you with a toy and Annika don't seem to particularly suffer from our chronic lack of money I take a lot of time for the two of them, but it's more important than gifts"
+      }
+    },
+    {
+      "number": 2,
+      "startSeconds": 337.0,
+      "questions": [
+        {
+          "number": 46,
+          "statement": "Der Bund hat heute 200.000 Mitglieder.",
+          "answer": "f",
+          "en": "BUND currently has 200,000 members.",
+          "evidence": {
+            "de": "mehr als 220 000 Mitgliedern"
+          }
+        },
+        {
+          "number": 47,
+          "statement": "Bayern hat den ältesten Landesverband.",
+          "answer": "r",
+          "en": "Bavaria has the oldest regional branch.",
+          "evidence": {
+            "de": "den ersten Landesverband gab es nämlich schon 1913 in Bayern"
+          }
+        },
+        {
+          "number": 48,
+          "statement": "Nur die Politiker können etwas gegen die Umweltprobleme tun.",
+          "answer": "f",
+          "en": "Only politicians can do something about environmental problems.",
+          "evidence": {
+            "de": "wir wollen die Lösungen der Umweltprobleme nicht den Politikern überlassen die reden ja nur und Tun wenig wir wollen selbst aktiv für mehr Lebensqualität kämpfen"
+          }
+        },
+        {
+          "number": 49,
+          "statement": "Die Mitglieder der Bundjugend dürfen nicht älter als 25 Jahre sein.",
+          "answer": "r",
+          "en": "BUND's youth members must be no older than twenty-five.",
+          "evidence": {
+            "de": "da können alle die noch nicht 25 Jahre alt sind Mitmachen"
+          }
+        },
+        {
+          "number": 50,
+          "statement": "Das Recycling von Dosen ist schädlich für die Umwelt.",
+          "answer": "r",
+          "en": "Recycling cans is harmful to the environment.",
+          "evidence": {
+            "de": "wir haben z.B festgestellt dass nicht nur bei der Produktion S auch beim Recycling von Getränkedosen die Umwelt belastet wird"
+          }
+        },
+        {
+          "number": 51,
+          "statement": "Es werden immer mehr Getränke in Dosen verkauft.",
+          "answer": "f",
+          "en": "More and more drinks are being sold in cans.",
+          "evidence": {
+            "de": "mit unseren Aktionen haben wir erreicht dass der Verkauf von Dosen im letzten Jahr um 20% gesunken ist"
+          }
+        },
+        {
+          "number": 52,
+          "statement": "Im Fernsehen und Radio gibt der Bund Tipps für den Umweltschutz.",
+          "answer": "f",
+          "en": "BUND gives environmental protection tips on television and radio.",
+          "evidence": {
+            "de": "wir geben regelmäßig Bücher und Broschüren mit Informationen heraus außerdem schreiben unsere mitgli wieder in Zeitungen und Illustrierten und geben auch in Radiosendungen Ratschläge für den Umweltschutz in Haus und Garten"
+          }
+        },
+        {
+          "number": 53,
+          "statement": "Das Verhalten der Deutschen ist heute umweltfreundlicher als früher.",
+          "answer": "r",
+          "en": "Germans behave in a more environmentally friendly way today than in the past.",
+          "evidence": {
+            "de": "die deutschen achten ja in den letzten Jahren schon viel mehr darauf die Umwelt zu schützen"
+          }
+        },
+        {
+          "number": 54,
+          "statement": "Wer beim Bund mitmachen möchte, darf sein Auto nicht benutzen.",
+          "answer": "f",
+          "en": "Anyone who wants to join BUND must not use their car.",
+          "evidence": {
+            "de": "wir wollen unter anderem die Bundesbürger davon überzeugen dass es besser ist das Auto öfter mal stehen zu lassen stattdessen sollen sie mit dem Rat oder mit dem Zug fahren"
+          }
+        },
+        {
+          "number": 55,
+          "statement": "Wenn man Mitglied werden möchte, muss man an den Bund schreiben.",
+          "answer": "r",
+          "en": "To become a member, you must write to BUND.",
+          "evidence": {
+            "de": "man schreibt an den Bund für Umwelt und Naturschutz Bonn im rheingingarten 7 da erhält man alle nötigen Informationen"
+          }
+        }
+      ],
+      "endSeconds": 892.96,
+      "audio": "resources/listening/listening-12-teil-2.m4a",
+      "transcript": {
+        "de": "modelltest 12 Hörverstehen Teil 2 sie hören nun ein Gespräch dazu sollen sie zehn Aufgaben lösen sie hören diesen Text zweimal bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F = falsch lesen Sie jetzt die Aufgaben\n\nNummer 46 bis 55 sie haben dazu eine Minute Zeit\n\nhören Sie jetzt das Gespräch [Musik] wir freuen uns heute Herrn weinzig leitendes Mitglied im Bund für Umwelt und Naturschutz in Deutschland im Studio begrüßen zu dürfen guten Tag Herr weinzig guten Tag wollen Sie uns zunächst einmal ein bisschen genauer erklären was der Bund für Umwelt und Naturschutz eigentlich ist ja sicher wir sind eine Organisation von 16 unabhängigen Landesverbänden mit über 2000 bundgruppen und mehr als 220 000 Mitgliedern unser Bund wurde im Jahr 1975 von bekannten Naturschützern gegründet die Geschichte geht aber weiter zurück den ersten Landesverband gab es nämlich schon 1913 in Bayern was für Leute sind das denn die bei Ihnen aktiv mitmachen wir sind eine demokratische Bürgerbewegung das heißt jeder kann mitarbeiten jeder der im Alltag so umweltfreundlich wie möglich leben möchte und der nicht sagt das ist nun mal so da kann man nichts machen wir wollen die Lösungen der Umweltprobleme nicht den Politikern überlassen die reden ja nur und Tun wenig wir wollen selbst aktiv für mehr Lebensqualität kämpfen übrigens gilt das auch für Kinder und Jugendliche das ist ja besonders interessant wie können denn junge Leute bei Ihnen aktiv werden unsere BUNDjugend besteht aus 700 Jugendgruppen und 200 Kindergruppen da können alle die noch nicht 25 Jahre alt sind Mitmachen auf regelmäßigen Treffen mit Fach leen planen Sie dann verschiedene Aktionen für eine bessere Zukunft in der Praxis sieht das so aus dass Boden und Wasseruntersuchungen gemacht werden abgebrannte Wälder bepflanzt werden und so da wird der Kontakt zur Natur hergestellt was ganz wichtig ist man hört ja leider immer wieder wie schwierig es ist etwas gegen die Umweltverschmutzung zu tun haben Sie denn schon etwas mit ihrer Arbeit erreicht aber natürlich wir haben z.B festgestellt dass nicht nur bei der Produktion S auch beim Recycling von Getränkedosen die Umwelt belastet wird mit unseren Aktionen haben wir erreicht dass der Verkauf von Dosen im letzten Jahr um 20% gesunken ist oder seitdem die Kampagne Garten ohne Gift läuft sind z.B mehr Obstbaumsorten gepflanzt und die versaden von Häusern und Balkonen begrünt worden erfahren denn Leute die nicht bei ihnen mitmachen von ihren Erfolgen selbstverständlich denn wir geben regelmäßig Bücher und Broschüren mit Informationen heraus außerdem schreiben unsere mitgli wieder in Zeitungen und Illustrierten und geben auch in Radiosendungen Ratschläge für den Umweltschutz in Haus und Garten das sind ja tolle Erfolge planen Sie noch weitere Aktionen sicher die deutschen achten ja in den letzten Jahren schon viel mehr darauf die Umwelt zu schützen das sieht man z.B ganz stark beim Recycling aber wir wollen natürlich auch noch mehr erreichen wir wollen unter anderem die Bundesbürger davon überzeugen dass es besser ist das Auto öfter mal stehen zu lassen stattdessen sollen sie mit dem Rat oder mit dem Zug fahren da läuft z.B gerade die Kampagne mobil ohne Auto jetzt haben sicher viele Hörer Lust bekommen bei ihnen mitzumachen und mehr über den Bund zu erfahren wie kann man denn Mitglied werden das ist ganz einfach man schreibt an den Bund für Umwelt und Naturschutz Bonn im rheingingarten 7 da erhält man alle nötigen Informationen her weint sich wir bedanken uns bei Ihnen für das Interview [Musik] hören Sie nun das Gespräch noch einmal und überprüfen Sie Ihre [Musik] Antworten wir freuen uns heute Herrn weinzig leitendes Mitglied im Bund für Umwelt und Naturschutz in Deutschland im Studio begrüßen zu dürfen guten Tag Herr weinzig guten Tag wollen Sie uns zunächst einmal ein bisschen genauer erklären was der Bund für Umwelt und Naturschutz eigentlich ist ja sicher wir sind eine Organisation von 16 unabhängigen Landesverbänden mit über 2000 bundgruppen und mehr als 220 000 Mitgliedern unser Bund wurde im Jahr 1955 von bekannten Naturschützern gegründet die Geschichte geht aber weiter zurück den ersten Landesverband gab es nämlich schon 1913 in Bayern was für Leute sind das denn die bei Ihnen aktiv mitmachen wir sind eine demokratische Bürgerbewegung das heißt jeder kann mitarbeiten jeder der im Alltag so umweltfreundlich wie möglich leben möchte und der nicht sagt das ist nun mal so da kann man nichts machen wir wollen die Lösungen der Umweltprobleme nicht den Politikern überlassen die reden ja nur und Tun wenig wir wollen selbst aktiv für mehr Lebensqualität kämpfen übrigens gilt das auch für Kinder und Jugendliche das ist ja besonders interessant wie können denn junge Leute bei Ihnen aktiv werden unsere BUNDjugend besteht aus 700 Jugendgruppen und 200 Kindergruppen da können alle die noch nicht 25 Jahre alt sind Mitmachen auf regelmäßigen Treffen mit Fachleuten planen Sie dann verschiedene Aktionen für eine bessere Zukunft in der Praxis sieht das so aus dass Boden und Wasseruntersuchungen gemacht werden abgebrannte Wälder den und da wird der Kontakt zur Natur hergestellt was ganz wichtig ist man hört ja leider immer wier wiewierig es ist etwas gegen die Umweltverschmutzung zu tun haben Sie denn schon et mit ihrer Arbeit erreicht aber natürlich wir haben z. festgestellt dass nicht nur bei der Produktion sondern auch beimycling von Getränkedosen die Umwelt belastet wird mit unseren Aktionen haben wir erreicht dass der Verkauf von Dosen im letzten Jahr um 20% gesunken ist oder seitdem die Kampagne Garten ohne Gift läuft sind z.B mehr Obstbaumsorten gepflanzt und die Fasaden von Häusern und Balkonen begrünt worden erfahren denn Leute die nicht bei ihnen mitmachen von ihren Erfolgen selbstverständlich denn wir geben regelmäßig Bücher und Broschüren mit Informationen heraus außerdem schreiben unsere Mitglieder in Zeitungen und Illustrierten und geben auch in Radiosendungen Ratschläge für den Umweltschutz in Haus und Garten das sind ja tolle Erfolge planen Sie noch weitere en sicher die deutschen achten ja in den letzten Jahren schon viel mehr darauf die Umwelt zu schützen das sieht man z.B ganz stark beim Recycling aber wir wollen natürlich auch noch mehr erreichen wir wollen unter anderem die Bundesbürger davon überzeugen dass es besser ist das Auto öfter mal stehen zu lassen stattdessen sollen sie mit dem Rad oder mit dem Zug fahren da läuft z.B gerade die Kampagne mobil ohne Auto jetzt haben sicher viele Hörer Lust bekommen bei ihnen mitzumachen und mehr über den zu erfahren wie kann man denn Mitglied werden das ist ganz einfach man schreibt an den Bund für Umwelt und Naturschutz bon im rheingingarten 7 da erhält man alle nötigen Informationen her weint sich wir bedanken uns bei Ihnen für das [Musik] Interview",
+        "en": "model test 12 listening comprehension part 2 you now hear a conversation about it you have to solve ten tasks you hear this text twice in each task you have to determine did I hear that in the text or not if yes mark R right the first time you listen or afterwards if no mark F = wrong now read the tasks\n\nNumbers 46 to 55 you have one minute to do this\n\nnow listen to the conversation [music] we are pleased to welcome Mr. weinzig, senior member of the Association for the Environment and Nature Conservation in Germany, to the studio today, good afternoon Mr. weinzig, good afternoon, would you like to first explain to us in a little more detail what the Association for the Environment and Nature Conservation actually is? Yes, we are an organization of 16 independent regional associations with over 2,000 association groups and more than 220,000 members. Our association was founded in 1975 by well-known nature conservationists, but the history goes back further The first regional association existed in Bavaria in 1913. What kind of people are they who are actively involved with you? We are a democratic citizens' movement, which means everyone can get involved, anyone who wants to live as environmentally friendly as possible in everyday life and who doesn't say that's just the way it is, there's nothing you can do. We don't want to leave the solutions to environmental problems to the politicians. They just talk and do little. We ourselves want to actively fight for a better quality of life. By the way, that also applies to children and young people. That's particularly interesting BUNDjugend consists of 700 youth groups and 200 children's groups everyone who is not yet 25 years old can take part in regular meetings with experts then plan various actions for a better future in practice it looks like soil and water tests are carried out burnt down forests are planted and so contact with nature is established which is very important unfortunately you hear again and again how difficult it is to do something about environmental pollution have you already achieved something with your work but of course we have e.g We have found that not only the production of beverage cans but also the recycling of beverage cans puts a strain on the environment. With our campaigns we have achieved that the sale of cans has fallen by 20% in the last year or since the Garden without Poison campaign has been running, for example, more types of fruit trees have been planted and the sides of houses and balconies have been greened. People who do not take part in them are of course aware of their successes because we regularly publish books and brochures with information. In addition, our members are writing in newspapers and magazines again and also give in Radio broadcasts Advice for environmental protection in the home and garden These are great successes. Are you planning further campaigns? The Germans have been paying much more attention to protecting the environment in recent years. This can be seen very strongly in recycling, for example. But of course we also want to achieve more. We want, among other things, to convince German citizens that it is better to leave their cars at home more often. Instead, they should go with the council or by train. For example, the mobile without a car campaign is currently running. Now many listeners will probably want to join in and find out more about them\n\nTo find out about the federal government, how can you become a member? It's very easy. You write to the Federal Association for the Environment and Nature Conservation in Bonn at rheingarten 7. You get all the information you need. We would like to thank you for the interview [music], now listen to the conversation again and check your [music] answers. We are pleased to be able to welcome Mr. weinzig, senior member of the Association for the Environment and Nature Conservation in Germany, in the studio today Environment and nature conservation is actually certain. We are an organization of 16 independent state associations with over 2,000 federal groups and more than 220,000 members. Our association was founded in 1955 by well-known conservationists, but the history goes back further. The first state association existed in Bavaria in 1913. What kind of people are they who actively participate with you? We are a democratic citizens' movement, which means everyone can get involved, anyone who wants to live as environmentally friendly a life as possible in everyday life and who doesn't say That's just the way it is, there's nothing we can do. We don't want to leave the solutions to environmental problems to the politicians. They just talk and do little. We want to actively fight for a better quality of life. By the way, that also applies to children and young people. That's particularly interesting. How can young people become active? Our BUNDjugend consists of 700 youth groups and 200 children's groups. Everyone who is not yet 25 years old can take part in regular meetings with experts. Then plan various actions for a better future. In practice, it looks like this that soil and water tests are carried out in burned down forests and that is where contact with nature is established, which is very important. Unfortunately, you always hear how difficult it is to do something about environmental pollution. Have you already achieved something with your work, but of course we have, for example. We have found that not only the production but also the recycling of beverage cans puts a strain on the environment. With our campaigns, we have achieved that the sale of cans has fallen by 20% in the last year or since the Garden without Poison campaign has been running, for example, more types of fruit trees have been planted and the facades of houses and balconies have been greened. People who do not take part in them are of course aware of their successes because we regularly publish books and brochures with information. Our members also write in newspapers and magazines and also provide information Radio broadcasts Advice for environmental protection in the home and garden These are great successes, you are planning more and certainly the Germans have been paying much more attention to protecting the environment in recent years. This can be seen very strongly in recycling, for example, but of course we also want to achieve even more. Among other things, we want to convince German citizens that it is better to leave their car at home more often, instead they should go by bike or by train. For example, the mobile without a car campaign is currently running. Now many listeners will probably want to join in and find out more about it How can you become a member? It's very easy, you write to the Association for the Environment and\n\nNature conservation bon im rheingingarten 7 you can get all the information you need here we would like to thank you for the [music] interview"
+      }
+    },
+    {
+      "number": 3,
+      "startSeconds": 892.96,
+      "questions": [
+        {
+          "number": 56,
+          "statement": "Die Hockey-Herren-Nationalmannschaft hat drei Testspiele gewonnen.",
+          "answer": "f",
+          "en": "The men's national hockey team has won three friendly matches.",
+          "evidence": {
+            "de": "Hockey die deutsche herrennationalmannschaft gewann das erste von drei Testspielen gegen Südkorea in Leipzig mit 2:1"
+          }
+        },
+        {
+          "number": 57,
+          "statement": "Ein Kilo Eis kostet weniger als 3 Euro.",
+          "answer": "r",
+          "en": "A kilo of ice cream costs less than €3.",
+          "evidence": {
+            "de": "Schöller Mövenpick Eiscreme verschiedene Sorten die 1 Kil Packung nur 2,48"
+          }
+        },
+        {
+          "number": 58,
+          "statement": "An der Bader Straße kann man von der U-Bahn nur in einen Bus umsteigen.",
+          "answer": "f",
+          "en": "At Bader Straße, you can transfer from the underground to only one bus service.",
+          "evidence": {
+            "de": "nächste Station Baderstraße Umsteigen in die Linie U5 zum mühlendorfer Damm und in die Buslinien B19 zum Hauptbahnhof und B23 zur nümpfenburger Allee"
+          }
+        },
+        {
+          "number": 59,
+          "statement": "Das Hotel „Alpenrose“ bietet kostenlos Wanderungen an.",
+          "answer": "f",
+          "en": "Hotel Alpenrose offers guided walks free of charge.",
+          "evidence": {
+            "de": "Hallenbad Tiefgarage und Fahrräder stehen unseren Gästen gratis zur Verfügung wir organisieren außerdem zum günstigen mitmachpreis gemeinsame Wanderungen mit allem Frühstück"
+          }
+        },
+        {
+          "number": 60,
+          "statement": "Am Wochenende sind die Verkaufsausstellungen nicht geöffnet.",
+          "answer": "f",
+          "en": "The sales exhibitions are closed at weekends.",
+          "evidence": {
+            "de": "geöffnet montags bis freitags von 10 bis 20 Uhr an Wochenenden nur Beratung kein Verkauf"
+          }
+        }
+      ],
+      "endSeconds": 1557.72,
+      "audio": "resources/listening/listening-12-teil-3.m4a",
+      "transcript": {
+        "de": "modelltest 12 Hörverstehen Teil 3 sie hören jetzt fünf kurze Texte sie hören diese Texte zweimal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F G falsch lesen Sie jetzt die Aufgabe 56 hören Sie jetzt den Text sie hören im Süddeutschen Rundfunk das Sportmagazin und nun meine Damen und Herren das Neueste aus der Welt des Sports Basketball der frühere Nationalspieler Hans Gnat hat als erster deutscher Basketballspieler einen Jahresvertrag beim spanischen Spitzenclub Real Madrid unterzeichnet Hockey die deutsche herrennationalmannschaft gewann das erste von drei Testspielen gegen Südkorea in Leipzig mit 2:1 Fußball bei seiner Vorbereitung trifft der spanische Meister FC Barcelona am 4 august im Mannheimer carlbz Stadion auf Zweitliga Aufsteiger Waldhof Mannheim sie hören jetzt den Text noch einmal sie hören im Süddeutschen Rundfunk das Sportmagazin und nun meine Damen und Herren das Neueste aus der Welt des Sports Basketball der frühere Nationalspieler Hans gat hat als erster deutscher Basketballspieler einen Einjahresvertrag beim spanischen Spitzenclub Real Madrid unterzeichnet Hockey die deutsche herrennationalmannschaft gewann das erste von drei Testspielen gegen Südkorea in Leipzig mit 2:1 Fußball bei seiner Vorbereitung trifft der spanische Meister FC Barcelona am 4 august im Mannheimer karlbz Stadion auf Zweitliga Aufsteiger Waldhof Mannheim lesen Sie jetzt die Aufgabe 57 hören Sie jetzt den Text im Supermarkt hören Sie folgende Durchsage heute verehrte Kunden unsere ganz besonderen Angebote im realsupermarkt Schöller mövenpickisceme verschiedene Sorten die 1 Kil Packung nur 2,48 holländischer schnitkäse am Stück 100 g für nur 39 Cent und für Ihre nächste Party teachers old Scotch whiskey 0,7 l Flasche heute nur 8,45 € dazu für alle knabber Freunde Balsen chipsletten die 250 g Packung nur 1 9 greifen Sie zu solange der Vorrat reicht sie hören jetzt den Text noch einmal im Supermarkt hören Sie folgende Durchsage heute verehrte Kunden unsere ganz besonderen Angebote im realsupermarkt Schöller Mövenpick Eiscreme verschiedene Sorten die 1 Kil Packung nur 2,48 holländischer schnitkäse am Stück 100 g für nur 39 Cent und für Ihre nächste Party teachers old Scotch whiskey 0,7 l Flasche heute nur 8,45 dazu für alle knabberfunde Balsen chipsletten die 250 g Packung nur 1,9 greifen Sie zu solange der Vorrat reicht lesen Sie jetzt die Aufgabe 58 hören Sie jetzt den Text sie fahren in der U-Bahn und hören folgende Durchsage nächste Station Baderstraße Umsteigen in die Linie U5 zum mühlendorfer Damm und in die Buslinien B19 zum Hauptbahnhof und B23 zur nümpfenburger Allee wir möchten darauf hinweisen dass unsere Fahrgäste im Stadtzentrum kostenlos die städtischen Kleinbusse benutzen können sie hören jetzt den Text noch einmal sie fahren in der U-Bahn und hören folgende Durchsage nächste Station Baderstraße Umsteigen in die Linie U5 zum mühlendorfer Damm und in die Buslinien B19 zum Hauptbahnhof und B23 zur nümpfenburger Allee wir möchten darauf hinweisen dass unsere Fahrgäste im Stadtzentrum kostenlos die städtischen Kleinbusse benutzen können lesen Sie jetzt die Aufgabe 59 hören Sie jetzt den Text sie suchen nach einem geeigneten Ort um Ihre Ferien zu verbringen und hören folgenden Reisetipp im Rundfunk ein Sommer voller Erlebnisse erwartet Sie im schönen Tiroler Lechtal wir verwöhnen Sie mit einem bunten Freizeit Gesundheits und Unterhaltungsangebot in Mitten herrlicher Landschaft besuchen Sie uns im Vital und Erlebnishotel Alpenrose dem Ferienhotel zum Wohlfühlen Hallenbad Tiefgarage und Fahrräder stehen unseren Gästen gratis zur Verfügung wir organisieren außerdem zum günstigen mitmachpreis gemeinsame Wanderungen mit allem Frühstück schreiben Sie uns oder rufen Sie uns an Hotel Alpenrose a6652 elbingenalp Telefon 05634 6633 79 Fax 66 5287 sie hören jetzt den Text noch einmal suchen nach einem geeigneten Ort um Ihre Ferien zu verbringen und hören folgenden Reisetipp im Rundfunk ein Sommer voller Erlebnisse erwartet Sie im schönen Tiroler Lechtal wir verwöhnen Sie mit einem bunten Freizeit Gesundheits und Unterhaltungsangebot inmitten herrlicher Landschaft besuchen Sie uns im Vital und Erlebnishotel Alpenrose dem Ferienhotel zum Wohlfühlen allenbad Tiefgarage und Fahrräder stehen unseren Gästen gratis zur Verfügung wir organisieren außerdem zum günstigen mitmachpreis gemeinsame Wanderungen mit allem Frühstück schreiben Sie uns oder rufen Sie uns an Hotel Alpenrose a6652 elbingenalp Telefon 05634 66 53 79 Fax 66 52 57 lesen Sie jetzt die Aufgabe 60 hören Sie jetzt den Text sie wollen Informationen über eine bestimmte Firma und rufen deshalb an sie hören den automatischen Anrufbeantworter\n\nguten Tag sie sind mit dem Call Center der marmorfließen Firma kermis und Co verbunden wenn Sie unsere Produkte besichtigen wollen wenden Sie sich bitte an unsere Verkaufsausstellungen geöffnet montags bis freitags von 10 bis 20 Uhr an Wochenenden nur Beratung kein Verkauf unsere Geschäftsstellen finden Sie in München Hamburg und Hannover wenn Sie einen Rückruf unserer Berater wünschen sprechen Sie nach dem Tonzeichen Ihren Namen und Ihre Telefonnummer auf das Band wir nehmen umgehend Kontakt mit Ihnen [Musik] auf sie hören jetzt den Text noch einmal sie wollen Informationen über eine bestimmte Firma und rufen deshalb an sie hören den automatischen\n\nAnrufbeantworter guten Tag sie sind mit dem Call Center der Marmor flieenfirma kmis und Co verbunden wenn Sie unsere Produkte besichtigen wollen wenden Sie sich bitte an unsere Verkaufsausstellungen geöffnet montags bis freitags von 10 bis 20 Uhr an Wochenenden nur Beratung kein Verkauf unsere Geschäftsstellen finden Sie in München Hamburg und Hannover wenn Sie einen Rückruf unserer Berater wünschen sprechen Sie nach dem Tonzeichen Ihren Namen und Ihre Telefonnummer auf das Band wir nehmen umgehend Kontakt mit Ihnen auf [Musik] Ende des modelltests 12",
+        "en": "model test 12 listening comprehension part 3 you now hear five short texts you hear these texts twice you have to solve five tasks in each task you have to determine did I hear that in the text or not if yes mark R right the first time you listen or after that if no mark F G wrong now read task 56 now listen to the text you are listening to the sports magazine on Süddeutscher Rundfunk and now ladies and gentlemen the latest from the world of sports Basketball the former national player Hans Gnat is the first German basketball player Signed an annual contract with the top Spanish club Real Madrid Hockey The German men's national team won the first of three test matches against South Korea in Leipzig 2-1 Football During their preparation, the Spanish champions FC Barcelona will meet second division newcomers Waldhof Mannheim in Mannheim's Carlbz Stadium on August 4th Signed with the Spanish top club Real Madrid Hockey the German men's national team won the first of three test matches against South Korea in Leipzig 2-1 Football During his preparation, the Spanish champions FC Barcelona will meet second division newcomers Waldhof Mannheim in Mannheim's Karlbz Stadium on August 4th now read task 57 now listen to the text in the supermarket hear the following announcement today, dear customers, our very special offers in the realsupermarkt Schöller mövenpickisceme different varieties the 1 kilo pack only 2.48 Dutch sliced cheese in one piece 100 g for only 39 cents and for your next party teachers old Scotch whiskey 0.7 l bottle today only 8.45 € plus for all nibbling friends Balsen chipslettes the 250 g pack only 1 9 grab it while stocks last you now hear the text again in the supermarket you hear the following announcement today dear customers our very special offers in the real supermarket Schöller Mövenpick ice cream different varieties the 1 kilo pack only 2.48 Dutch sliced cheese in one piece 100 g for only 39 cents and for your next party teachers old Scotch whiskey 0.7 l bottle today only 8.45 plus for all nibble finds Balsen chipslettes the 250 g pack only 1.9 grab it while stocks last read task 58 now listen to the text you are driving in the subway and hear the following announcement at the next station Baderstraße Change to the U5 line to mühlendorfer Damm and to the bus lines B19 to the main station and B23 to nümmernburger Allee We would like to point out that our passengers in the city center can use the city minibuses free of charge. They now hear the text again. They are driving in the subway and hear the following announcement at the next station Baderstraße Change to the U5 line to mühlendorfer Damm and to the bus lines B19 to the main station and B23 to nümmernburger We would like to point out that our passengers in the city center can use the city minibuses free of charge. Now read task 59. Now listen to the text you are looking for a suitable place to spend your vacation and listen to the following\n\nTravel tip on the radio A summer full of experiences awaits you in the beautiful Tyrolean Lech Valley We will pamper you with a colorful range of leisure, health and entertainment options in the middle of a wonderful landscape Visit us at the Vital und Erlebnishotel Alpenrose the holiday hotel for well-being Indoor swimming pool Underground parking and bicycles are available to our guests free of charge We also organize joint hikes with all breakfast at a reasonable price Write to us or call us Hotel Alpenrose a6652 Elbingenalp Telephone 05634 6633 79 Fax 66 5287 you now hear the text again search for a suitable place to spend your holidays and hear the following travel tip on the radio a summer full of experiences awaits you in the beautiful Tyrolean Lech Valley we will pamper you with a colorful range of leisure, health and entertainment offers in the middle of a wonderful landscape visit us at the Vital und Erlebnishotel Alpenrose the holiday hotel to feel good Allenbad underground car park and bicycles are available to our guests free of charge we also organize joint hikes at a reasonable participation price with all breakfast write to us or call us Hotel Alpenrose a6652 elbingenalp Telephone 05634 66 53 79 Fax 66 52 57 now read task 60 now hear the text you want information about a specific company and are therefore calling you will hear the automatic answering machine\n\nHello, you are connected to the call center of the marble-floating company Kermis and Co. If you would like to view our products, please contact our sales exhibitions open Monday to Friday from 10 a.m. to 8 p.m. on weekends only advice, no sales, our offices can be found in Munich, Hamburg and Hanover That's why you call and you hear the automatic answer\n\nAnswering machine Hello, you are connected to the call center of the marble tile company kmis and Co. If you would like to view our products, please contact our sales exhibitions open Monday to Friday from 10 a.m. to 8 p.m. on weekends only advice, no sales, our offices can be found in Munich, Hamburg and Hanover if you would like our consultants to call you back, say your name and telephone number on the tape after the beep we will contact you immediately [music] End of the model test 12"
+      }
+    }
+  ],
+  "transcriptSource": {
+    "file": "resources/listening/captions/listening-12.de.vtt",
+    "sha256": "2fd38f22f24d000617fd6563dbaecd27dd0711dd003753707e22dc4a71101b27",
+    "format": "vtt",
+    "language": "de",
+    "autoGenerated": true,
+    "cueCount": 482
+  }
+}

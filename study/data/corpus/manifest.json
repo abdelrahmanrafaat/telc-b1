@@ -1,0 +1,302 @@
+[
+  {
+    "number": 1,
+    "name": "1- Petra",
+    "source": "000-final /1- Petra/1- Petra.pdf",
+    "text": "study/data/corpus/01-1-petra.txt",
+    "pages": 13,
+    "characters": 17421,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 2,
+    "name": "2- Eva",
+    "source": "000-final /2- Eva/2- Eva.pdf",
+    "text": "study/data/corpus/02-2-eva.txt",
+    "pages": 14,
+    "characters": 18655,
+    "ocr_pages": 14,
+    "text_pages": 0
+  },
+  {
+    "number": 3,
+    "name": "3- Sofi",
+    "source": "000-final /3- Sofi/3- Sofi.pdf",
+    "text": "study/data/corpus/03-3-sofi.txt",
+    "pages": 14,
+    "characters": 16561,
+    "ocr_pages": 14,
+    "text_pages": 0
+  },
+  {
+    "number": 4,
+    "name": "4- Nadia",
+    "source": "000-final /4- Nadia/4- Nadia.pdf",
+    "text": "study/data/corpus/04-4-nadia.txt",
+    "pages": 13,
+    "characters": 15984,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 5,
+    "name": "5- Nicol",
+    "source": "000-final /5- Nicol/5- Nicol.pdf",
+    "text": "study/data/corpus/05-5-nicol.txt",
+    "pages": 13,
+    "characters": 17000,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 6,
+    "name": "6- Andria",
+    "source": "000-final /6- Andria/6- Andria.pdf",
+    "text": "study/data/corpus/06-6-andria.txt",
+    "pages": 14,
+    "characters": 17212,
+    "ocr_pages": 14,
+    "text_pages": 0
+  },
+  {
+    "number": 7,
+    "name": "7- anika",
+    "source": "000-final /7-Annika/7- anika.pdf",
+    "text": "study/data/corpus/07-7-anika.txt",
+    "pages": 13,
+    "characters": 16377,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 8,
+    "name": "8- Iris",
+    "source": "000-final /8- Iris/8- Iris.pdf",
+    "text": "study/data/corpus/08-8-iris.txt",
+    "pages": 13,
+    "characters": 18713,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 9,
+    "name": "9- Sonja",
+    "source": "000-final /9- Sonja/9- Sonja.pdf",
+    "text": "study/data/corpus/09-9-sonja.txt",
+    "pages": 13,
+    "characters": 13532,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 10,
+    "name": "10-Caroline",
+    "source": "000-final /10-Caroline/10-Caroline.pdf",
+    "text": "study/data/corpus/10-10-caroline.txt",
+    "pages": 13,
+    "characters": 17366,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 11,
+    "name": "11- Vera",
+    "source": "000-final /11- Vera/11- Vera.pdf",
+    "text": "study/data/corpus/11-11-vera.txt",
+    "pages": 13,
+    "characters": 17254,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 12,
+    "name": "12- Jennifer",
+    "source": "000-final /12- Jennifer/12- Jennifer.pdf",
+    "text": "study/data/corpus/12-12-jennifer.txt",
+    "pages": 13,
+    "characters": 18922,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 13,
+    "name": "13- Andreas",
+    "source": "000-final /13- Andreas/13- Andreas.pdf",
+    "text": "study/data/corpus/13-13-andreas.txt",
+    "pages": 9,
+    "characters": 9914,
+    "ocr_pages": 9,
+    "text_pages": 0
+  },
+  {
+    "number": 14,
+    "name": "14- Thomas",
+    "source": "000-final /14- Thomas/14- Thomas.pdf",
+    "text": "study/data/corpus/14-14-thomas.txt",
+    "pages": 13,
+    "characters": 17262,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 15,
+    "name": "15- Tamara",
+    "source": "000-final /15- Tamara/15- Tamara.pdf",
+    "text": "study/data/corpus/15-15-tamara.txt",
+    "pages": 13,
+    "characters": 16278,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 16,
+    "name": "16- jan",
+    "source": "000-final /16- jan/16- jan.pdf",
+    "text": "study/data/corpus/16-16-jan.txt",
+    "pages": 13,
+    "characters": 16966,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 17,
+    "name": "17- Viktor",
+    "source": "000-final /17- Viktor/17- Viktor.pdf",
+    "text": "study/data/corpus/17-17-viktor.txt",
+    "pages": 13,
+    "characters": 19724,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 18,
+    "name": "18- rita",
+    "source": "000-final /18- rita/18- rita.pdf",
+    "text": "study/data/corpus/18-18-rita.txt",
+    "pages": 10,
+    "characters": 10248,
+    "ocr_pages": 10,
+    "text_pages": 0
+  },
+  {
+    "number": 19,
+    "name": "Alex und Cora",
+    "source": "000-final /19- Alex und cora  /Alex und Cora.pdf",
+    "text": "study/data/corpus/19-alex-und-cora.txt",
+    "pages": 15,
+    "characters": 18756,
+    "ocr_pages": 15,
+    "text_pages": 0
+  },
+  {
+    "number": 20,
+    "name": "Marianne",
+    "source": "000-final /20-Marianne/Marianne.pdf",
+    "text": "study/data/corpus/20-marianne.txt",
+    "pages": 13,
+    "characters": 20901,
+    "ocr_pages": 0,
+    "text_pages": 13
+  },
+  {
+    "number": 21,
+    "name": "Karla",
+    "source": "000-final /21- Karal/Karla.pdf",
+    "text": "study/data/corpus/21-karla.txt",
+    "pages": 11,
+    "characters": 6989,
+    "ocr_pages": 11,
+    "text_pages": 0
+  },
+  {
+    "number": 22,
+    "name": "Laura yeni",
+    "source": "000-final /22- Laura/Laura yeni.pdf",
+    "text": "study/data/corpus/22-laura-yeni.txt",
+    "pages": 17,
+    "characters": 17976,
+    "ocr_pages": 17,
+    "text_pages": 0
+  },
+  {
+    "number": 23,
+    "name": "Maria",
+    "source": "23-Maria/Maria.pdf",
+    "text": "study/data/corpus/23-maria.txt",
+    "pages": 13,
+    "characters": 22533,
+    "ocr_pages": 0,
+    "text_pages": 13
+  },
+  {
+    "number": 24,
+    "name": "miravos",
+    "source": "000-final /24-miravos/miravos.pdf",
+    "text": "study/data/corpus/24-miravos.txt",
+    "pages": 8,
+    "characters": 3119,
+    "ocr_pages": 8,
+    "text_pages": 0
+  },
+  {
+    "number": 25,
+    "name": "Barbara",
+    "source": "25- Barbara/Barbara.pdf",
+    "text": "study/data/corpus/25-barbara.txt",
+    "pages": 13,
+    "characters": 19665,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 26,
+    "name": "Irmagad",
+    "source": "26- Irmagad/Irmagad.pdf",
+    "text": "study/data/corpus/26-irmagad.txt",
+    "pages": 13,
+    "characters": 20845,
+    "ocr_pages": 13,
+    "text_pages": 0
+  },
+  {
+    "number": 27,
+    "name": "Laura",
+    "source": "000-final /27- Laura/Laura.pdf",
+    "text": "study/data/corpus/27-laura.txt",
+    "pages": 13,
+    "characters": 22646,
+    "ocr_pages": 0,
+    "text_pages": 13
+  },
+  {
+    "number": 28,
+    "name": "Mara",
+    "source": "000-final /28- Mara/Mara.pdf",
+    "text": "study/data/corpus/28-mara.txt",
+    "pages": 14,
+    "characters": 25383,
+    "ocr_pages": 0,
+    "text_pages": 14
+  },
+  {
+    "number": 29,
+    "name": "Marc",
+    "source": "29-Marc/Marc.pdf",
+    "text": "study/data/corpus/29-marc.txt",
+    "pages": 13,
+    "characters": 20349,
+    "ocr_pages": 0,
+    "text_pages": 13
+  },
+  {
+    "number": 30,
+    "name": "Michaela",
+    "source": "000-final /30- Michaela/Michaela.pdf",
+    "text": "study/data/corpus/30-michaela.txt",
+    "pages": 13,
+    "characters": 22604,
+    "ocr_pages": 13,
+    "text_pages": 0
+  }
+]

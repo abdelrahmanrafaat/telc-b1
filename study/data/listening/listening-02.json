@@ -1,0 +1,231 @@
+{
+  "id": "listening-02",
+  "questionsVerified": true,
+  "keyVerified": true,
+  "parts": [
+    {
+      "number": 1,
+      "startSeconds": 0,
+      "questions": [
+        {
+          "number": 41,
+          "statement": "Der Sprecher verbringt seine Ferien mit Freunden.",
+          "answer": "r",
+          "en": "The man spends his holidays with friends.",
+          "evidence": {
+            "de": "ich fahre mit Freunden drei Wochen lang zum Camp nach Österreich wir nehmen zwei Zelte mit"
+          }
+        },
+        {
+          "number": 42,
+          "statement": "Die Sprecherin ist in den Ferien dauernd mit ihren Eltern zusammen.",
+          "answer": "f",
+          "en": "The woman is with her parents all the time during the holidays.",
+          "evidence": {
+            "de": "ich treffe immer nette Leute im Hotel mit denen verbringe ich die meiste Zeit ich sehe meine Eltern nur zum Frühstück"
+          }
+        },
+        {
+          "number": 43,
+          "statement": "Der Sprecher kann in seinen Ferien machen, was er will.",
+          "answer": "f",
+          "en": "The man can do whatever he wants on holiday.",
+          "evidence": {
+            "de": "totale Freizeit habe ich dort aber nicht ich muss immer etwas helfen entweder machen wir etwas im Haus oder ich muss bei Nachbarn helfen"
+          }
+        },
+        {
+          "number": 44,
+          "statement": "Der Sprecher verbringt seit vier Jahren seine Ferien in Amerika.",
+          "answer": "f",
+          "en": "The man has spent his holidays in America for the past four years.",
+          "evidence": {
+            "de": "ich fliege nach Amerika um dort zu arbeiten na und natürlich lerne ich so auch gleich Land und Leute kennen denn ich war noch nie dort"
+          }
+        },
+        {
+          "number": 45,
+          "statement": "Die Sprecherin macht Ferien mit ihrer Clique.",
+          "answer": "f",
+          "en": "The woman goes on holiday with her group of friends.",
+          "evidence": {
+            "de": "in den letzten zwei Wochen der Ferien kann ich dann meistens mit meiner Schwester wegfahren dieses Jahr vielleicht nach Südfrankreich"
+          }
+        }
+      ],
+      "endSeconds": 319.44,
+      "audio": "resources/listening/listening-02-teil-1.m4a",
+      "transcript": {
+        "de": "modelltest 2 Hörverstehen Teil 1 sie hören fünf kurze Texte sie hören diese Texte nur einmal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim Hören R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt zuerst die Aufgaben\n\nNummer 41 bis 45 sie haben dazu 30 Sekunden Zeit\n\nhören Sie nun die Interviews diesmal wollten wir wissen was Teenager in den Ferien tun wir sprachen mit jungen Leuten aus ganz Deutschland darüber hören Sie hier einige Äußerungen\n\nNummer 41 ich fahre mit Freunden drei Wochen lang zum Camp nach Österreich wir nehmen zwei Zelte mit der passen vier Personen rein dann kämpfen wir direkt am See mein Freund Andreas und ich wir wollen Wanderungen machen und die Natur ansehen die anderen zwei möchten ja schwimmen gehen manchmal unternehmen wir auch nicht und hängen einfach nur rum wir machen jedenfalls nur das was uns Spaß macht\n\nNummer 42 in den Ferien da fahre ich mit meinen Eltern auf die Kanarischen Inseln das machen wir schon seit Jahren mir macht das viel Spaß denn ich treffe immer nette Leute im Hotel mit denen verbringe ich die meiste Zeit ich sehe meine Eltern nur zum Frühstück das Hotel bietet für die jungen Leute ein volles Programm es wird nie langweilig\n\nNummer 43 wir fahren in den Sommerferien immer nach Spanien dort haben wir ein Haus und die meisten unserer Verwandten leben in der Nähe totale Freizeit habe ich dort aber nicht ich muss immer etwas helfen entweder machen wir etwas im Haus oder ich muss bei Nachbarn helfen ich fahre eigentlich ganz gern nach Spanien denn die Leute sind da viel herzlicher als in Deutschland das Wetter und das Essen sind auch viel besser\n\nNummer 44 ja also ich fliege nach Amerika um dort zu arbeiten na und natürlich lerne ich so auch gleich Land und Leute kennen denn ich war noch nie dort ich habe einen Job als Fußballtrainer in einem Sommercamp da zeige ich amerikanischen Kindern vier Wochen lang wie man Fußball spielt hier in Deutschland habe ich nämlich schon meine Trainerlizenz gemacht\n\nNummer 45 erstmal bleibe ich das Haus ich muss nämlich für die Schule lernen puh meine Noten sind wirklich nett berühmt aber langweilig ist es eigentlich nicht ich treffe nämlich die Leute aus meiner Clique die nicht weggefahren sind wir gehen in die Stadt zum Bummeln oder auch ins Schwimmbad in den letzten zwei Wochen der Ferien kann ich dann meistens mit meiner Schwester wegfahren dieses Jahr vielleicht nach Südfrankreich mal sehen",
+        "en": "Model test 2 listening comprehension part 1 you hear five short texts you hear these texts only once you have to solve five tasks for each task you have to determine did I hear that in the text or not if yes mark R as correct when listening if no mark F as incorrect now read the tasks first\n\nNumbers 41 to 45 you have 30 seconds to do this\n\nNow listen to the interviews. This time we wanted to know what teenagers do on vacation. We talked to young people from all over Germany about it. You can hear some statements here\n\nNumber 41 I'm going to camp in Austria for three weeks with friends, we're taking two tents that can fit four people, then we're fighting right at the lake. My friend Andreas and I want to go on hikes and see nature. The other two want to go swimming. Sometimes we don't do anything and just hang out. In any case, we just do what we enjoy\n\nNumber 42 during the holidays I'm going to the Canary Islands with my parents, we've been doing it for years. I have a lot of fun because I always meet nice people in the hotel. I spend most of my time with them. I only see my parents for breakfast. The hotel offers a full program for the young people. It never gets boring\n\nNumber 43 We always go to Spain during the summer holidays. We have a house there and most of our relatives live nearby. I have a lot of free time there but I don't always have to help out. Either we do something around the house or I have to help with neighbors. I actually really enjoy going to Spain because the people there are much warmer than in Germany, the weather and the food are also much better\n\nNumber 44, yes, I'm flying to America to work there, and of course I'll get to know the country and the people straight away because I've never been there before. I have a job as a football coach in a summer camp where I show American children how to play football for four weeks. Here in Germany I've already got my coaching license\n\nNumber 45 for now I'm staying at the house because I have to study for school phew my grades are really nice famous but it's actually not boring I meet the people from my clique who haven't left we go into town to stroll or even go to the swimming pool in the last two weeks of the holidays I can usually go away with my sister this year maybe to see the south of France"
+      }
+    },
+    {
+      "number": 2,
+      "startSeconds": 319.44,
+      "questions": [
+        {
+          "number": 46,
+          "statement": "Donatella lebt in München.",
+          "answer": "f",
+          "en": "Donatella lives in Munich.",
+          "evidence": {
+            "de": "die bekannte Modedesignerin Donatella Versace zur Zeit hier in München für eine Modenschau"
+          }
+        },
+        {
+          "number": 47,
+          "statement": "Donatella braucht nicht viel Schlaf.",
+          "answer": "r",
+          "en": "Donatella does not need much sleep.",
+          "evidence": {
+            "de": "zum Glück brauche ich nur vier bis fünf Stunden Schlaf und fit zu sein"
+          }
+        },
+        {
+          "number": 48,
+          "statement": "Donatella macht alle Kleider selbst.",
+          "answer": "f",
+          "en": "Donatella makes all the clothes herself.",
+          "evidence": {
+            "de": "dann geht's ans nähen das mache ich natürlich nicht selbst"
+          }
+        },
+        {
+          "number": 49,
+          "statement": "Alle Ideen für Donatellas Kleider stammen aus der Musikszene.",
+          "answer": "f",
+          "en": "All the ideas for Donatella's clothes come from the music scene.",
+          "evidence": {
+            "de": "vieles stammt aus der Musik 10 nimmt oder aus Filmen aber die Reise auch viel in die Welt Städte London und New York zum Beispiel und suche dort nach neuen Trend auf der Straße"
+          }
+        },
+        {
+          "number": 50,
+          "statement": "Donatella ist reich.",
+          "answer": "r",
+          "en": "Donatella is rich.",
+          "evidence": {
+            "de": "sie haben eigentlich alles Erfolg Reichtum Freunde Familie bleiben da noch Wünsche offen erstmal muss ich sagen ich bin wirklich sehr dankbar für alles was ich habe"
+          }
+        },
+        {
+          "number": 51,
+          "statement": "Donatella meint, dass ihr Erfolg ein Geschenk ist.",
+          "answer": "f",
+          "en": "Donatella thinks her success is a gift.",
+          "evidence": {
+            "de": "ich arbeite auch hart dafür keiner hat mir etwas geschenkt"
+          }
+        },
+        {
+          "number": 52,
+          "statement": "Eine Modenschau ist für Donatella wie eine Prüfung in der Schule.",
+          "answer": "r",
+          "en": "For Donatella, a fashion show is like a school test.",
+          "evidence": {
+            "de": "das ist immer ein Gefühl wie früher in der Schule als man vom Lehrer abgefragt wurde oder ein Test schreiben musste"
+          }
+        },
+        {
+          "number": 53,
+          "statement": "Donatellas Mutter wollte, dass ihre Tochter selbstständig wird.",
+          "answer": "r",
+          "en": "Donatella's mother wanted her daughter to become independent.",
+          "evidence": {
+            "de": "sie war selbst beruftätig und sagte mir immer wieder dass ich lernen muss mich nur auf mich selbst zu verlassen"
+          }
+        },
+        {
+          "number": 54,
+          "statement": "Donatellas Kinder sollen etwas Besonderes sein.",
+          "answer": "f",
+          "en": "Donatella's children are expected to be something special.",
+          "evidence": {
+            "de": "außerdem sollen sie gute maniere lernen und nicht denken dass sie etwas Besonderes sind wirklich ich versuche Ihnen ein ganz normales Leben zu bieten"
+          }
+        },
+        {
+          "number": 55,
+          "statement": "Donatellas Mann geht nicht gern auf Partys.",
+          "answer": "f",
+          "en": "Donatella's husband does not like going to parties.",
+          "evidence": {
+            "de": "nein gar nicht oft kommt der mit wenn ich allein ausgehe macht ihm das nichts aus wir sind glücklich verheiratet und haben volles Vertrauen zueinander"
+          }
+        }
+      ],
+      "endSeconds": 912.8,
+      "audio": "resources/listening/listening-02-teil-2.m4a",
+      "transcript": {
+        "de": "modelltest 2 Hörverstehen Teil 2 sie hören nun ein Gespräch dazu sollen sie 10 Aufgaben lösen sie hören diesen Text zweimal bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgaben Nummer 46 bis 55 sie haben dazu eine Minute Zeit\n\nhören Sie jetzt das Gespräch\n\nheute haben wir in unserem Magazin einen ganz besonderen Gast zu Besuch die bekannte Modedesignerin Donatella Versace zur Zeit hier in München für eine Modenschau wir begrüßen Sie ganz herzlich Donatella guten Tag Donatella sie sind nicht nur eine der bekanntesten modemacherinnen sondern auch Ehefrau und Mutter außerdem sieht man sie auf vielen Partys und Veranstaltungen wie schaffen sie das bloß oh ich bin einfach sehr diszipliniert wenn ich richtig überlege bin ich sehr deutsch zum Glück brauche ich nur vier bis fünf Stunden Schlaf und fit zu sein so stehe ich um 7 Uhr auf geh ins Fitnessstudio und frühstücke dann mit meinen Kindern danach fahre ich ins Büro und wie sieht ein normaler Arbeitstag dort aus also erstmal werden Skizzen von den neuen Modellen gezeichnet dann müssen Stoffe und Farben ausgewählt werden das sind hauptsächlich meine Aufgaben und dann geht's ans nähen das mache ich natürlich nicht selbst na und das Ergebnis sehen sie ja dann in den Geschäften woher nehmen sie den eigentlich immer wieder neue Ideen vieles stammt aus der Musik 10 nimmt oder aus Filmen aber die Reise auch viel in die Welt Städte London und New York zum Beispiel und suche dort nach neuen Trend auf der Straße Donatella sie haben eigentlich alles Erfolg Reichtum Freunde Familie bleiben da noch Wünsche offen erstmal muss ich sagen ich bin wirklich sehr dankbar für alles was ich habe aber ich arbeite auch hart dafür keiner hat mir etwas geschenkt viele Menschen sehen nur die Modeschauen die Partys und den Spaß aber nicht den Stress was für Stress nun alle sechs Monate finden im Monat schauen statt das ist immer ein Gefühl wie früher in der Schule als man vom Lehrer abgefragt wurde oder ein Test schreiben musste immer wieder prüfen die Zuschauer unsere Arbeit und man muss jedes mal etwas Neues zeigen und sich auf Fragen ist das wirklich gut genug wo haben Sie denn gelernt sich selbst gegenüber so kritisch zu sein also eigentlich ist meine Mutter dafür verantwortlich sie war eine sehr strenge Frau sie war selbst beruftätig und sagte mir immer wieder dass ich lernen muss mich nur auf mich selbst zu verlassen sie sagte auch dass ich erst die Schule beenden und einen Job finden soll sollte bevor ich heirate sie haben ja zwei Kinder erziehen sie die auch so ich versuche ihnen beizubringen dass die Familie sehr sehr wichtig ist außerdem sollen sie gute maniere lernen und nicht denken dass sie etwas Besonderes sind wirklich ich versuche Ihnen ein ganz normales Leben zu bieten und ich glaube das schaffe ich auch ganz gut stört es ihren Ehemann nicht wenn sie dauernd unterwegs sind ständig Partys ständig attraktive Männer nein gar nicht oft kommt der mit wenn ich allein ausgehe macht ihm das nichts aus wir sind glücklich verheiratet und haben volles Vertrauen zueinander und es ist doch ganz klar dass er nicht immer Lust hat mich auf allen Reise oder Modenschau zu begleiten na dann wünschen wir Ihnen noch weiterhin viel Erfolg donnerteller und bedanken uns für das Interview ja danke tschüss hören Sie nun das Gespräch noch einmal und überprüfen Sie Ihre Antworten\n\nheute haben wir in unserem Magazin einen ganz besonderen Gast zu Besuch die bekannte Modedesignerin Donatella Versace zur Zeit hier in München für eine Modenschau wir begrüßen Sie ganz herzlich Donatella guten Tag Donatella sie sind nicht nur eine der bekanntesten modemacherinnen sondern auch Ehefrau und Mutter außerdem sieht man sie auf vielen Partys und Veranstaltungen wie schaffen sie das bloß oh ich bin einfach sehr diszipliniert wenn ich richtig überlege bin ich sehr deutsch zum Glück brauche ich nur vier bis fünf Stunden Schlaf und fit zu sein so stehe ich um 7 Uhr auf geh ins Fitnessstudio und frühstücke dann mit meinen Kindern danach fahre ich ins Büro und wie sieht ein normaler Arbeitstag dort aus also erstmal werden Skizzen von den neuen Modellen gezeichnet dann müssen Stoffe und Farben ausgewählt werden das sind hauptsächlich meine Aufgaben und dann geht's ans nähen das mache ich natürlich nicht selbst na und das Ergebnis sehen sie ja dann in den Geschäften woher nehmen sie den eigentlich immer wieder neue Ideen vieles stammt aus der Musik 10 und oder aus Filmen aber ihre Reise auch viel in die Welt Städte London und New York zum Beispiel und suche dort nach neuen Trend auf der Straße Donatella sie haben eigentlich alles Erfolg Reichtum Freunde Familie bleiben da noch Wünsche offen erstmal muss ich sagen ich bin wirklich sehr dankbar für alles was ich habe aber ich arbeite auch hart dafür keiner hat mir etwas geschenkt viele Menschen sehen nur die Modeschauen die Partys und den Spaß aber nicht den Stress was für Stress nun alle sechs Monate finden Monat schauen statt das ist immer ein Gefühl wie früher in der Schule als man vom Lehrer abgefragt wurde oder ein Test schreiben musste immer wieder prüfen die Zuschauer unsere Arbeit und man muss jedes mal etwas Neues zeigen und sich auf Fragen ist das wirklich gut genug wo haben Sie denn gelernt sich selbst gegenüber so kritisch zu sein also eigentlich ist meine Mutter dafür verantwortlich sie war eine sehr strenge Frau sie war selbst beruftätig und sagte mir immer wieder dass ich lernen muss mich nur auf mich selbst zu verlassen sie sagte auch dass ich erst die Schule beenden und einen Job finden sollte bevor ich heirate sie haben ja zwei Kinder erziehen sie die auch so ich versuche ihnen beizubringen dass die Familie sehr sehr wichtig ist außerdem sollen sie gute maniere lernen und nicht denken dass sie etwas Besonderes sind wirklich ich versuche Ihnen ein ganz normales Leben zu bieten und dich glaube das schaffe ich auch ganz gut stört es ihren Ehemann nicht wenn sie dauernd unterwegs sind ständig Partys ständig attraktive Männer nein gar nicht oft kommt der mit wenn ich allein ausgehe macht ihm das nicht so aus wir sind glücklich verheiratet und haben volles Vertrauen zueinander und es ist doch ganz klar dass er nicht immer Lust hat mich auf allen Reise oder Monat zu begleiten na dann wünschen wir Ihnen noch weiterhin viel Erfolg Donatella und bedanken uns für das Interview ja danke tschüss",
+        "en": "Model test 2 listening comprehension part 2 you now hear a conversation about it you have to solve 10 tasks you hear this text twice in each task you have to determine did I hear that in the text or not if yes mark R right the first time you hear it or after that if no mark F wrong now read the tasks number 46 to 55 you have one minute to do this\n\nlisten to the conversation now\n\nToday we have a very special guest visiting our magazine, the well-known fashion designer Donatella Versace, who is currently here in Munich for a fashion show. We warmly welcome you, Donatella, good afternoon, Donatella, you are not only one of the most famous fashion designers but also a wife and mother. You also see her at many parties and events. How do you manage that? Oh, I'm just very disciplined. If I think about it correctly, I'm very German. Luckily, I only need four to five hours of sleep and to be fit, so I get up at 7 a.m to the gym and then have breakfast with my children, then I go to the office and what does a normal working day look like there? First of all, sketches of the new models are drawn, then fabrics and colors have to be selected, these are mainly my tasks and then it's time to sew, of course I don't do that myself and you see the result in the shops and I'm looking for a new trend on the street Donatella they actually have everything success wealth friends family there are still wishes unfulfilled first of all I have to say I'm really very grateful for everything I have but I also work hard for it no one gave me anything as a gift many people only see the fashion shows the parties and the fun but not the stress what kind of stress now every six months we see every month instead of it's always a feeling like it used to be in school when you were questioned by the teacher or had to write a test the viewers keep checking our work and you have to do something new every time Show up and answer questions, is that really good enough? Where did you learn to be so critical of yourself? So actually my mother is responsible for that. She was a very strict woman. She was a working woman herself and kept telling me that I have to learn to rely only on myself. She also said that I should finish school and get a job before I get married. They have two children I'm trying to offer you a completely normal life and I think I can do that quite well. It doesn't bother your husband if you're constantly on the go, always parties, always attractive men\n\nThank you for the interview, yes thanks, goodbye, now listen to the conversation again and check your answers\n\nToday we have a very special guest visiting our magazine, the well-known fashion designer Donatella Versace, who is currently here in Munich for a fashion show. We warmly welcome you, Donatella, good afternoon, Donatella, you are not only one of the most famous fashion designers but also a wife and mother. You also see her at many parties and events. How do you manage that? Oh, I'm just very disciplined. If I think about it correctly, I'm very German. Luckily, I only need four to five hours of sleep and to be fit, so I get up at 7 a.m to the gym and then have breakfast with my children then I go to the office and what does a normal working day look like there? First of all, sketches are drawn of the new models then fabrics and colors have to be selected, these are mainly my tasks and then it's time to sew, of course I don't do that myself and then you see the result in the shops where do they get new ideas from? A lot of it comes from music 10 and or from films but their travel also a lot to the world cities of London and New York for example and I'm looking for a new trend on the street Donatella they actually have everything success wealth friends family there are still wishes unfulfilled first of all I have to say I'm really very grateful for everything I have but I also work hard for it no one gave me anything as a gift many people only see the fashion shows the parties and the fun but not the stress what kind of stress now every six months we watch every month instead it's always a feeling like in the old days at school when you were questioned by the teacher or had to write a test the spectators keep checking our work and you have to show something new every time and answering questions is that really good enough where did you learn to be so critical of yourself so actually my mother is responsible for that she was a very strict woman she was a working woman herself and kept telling me that I have to learn to rely only on myself she also said that I should first finish school and find a job before I get married they have two children they raise them that way too I try to teach them that family is very very important also they should learn good manners and not think that they are something special I'm really trying to help you to offer a completely normal life and I think I can manage that quite well. Her husband doesn't mind if they're constantly on the go, always parties, always attractive men. No, he doesn't come with me very often when I go out alone. He doesn't mind that much. We're happily married and have complete trust in each other and it's quite clear that he doesn't always feel like accompanying me on every trip or month. Well then, we wish you continued success Donatella and thank you for the interview. Yes, thank you, bye"
+      }
+    },
+    {
+      "number": 3,
+      "startSeconds": 912.8,
+      "questions": [
+        {
+          "number": 56,
+          "statement": "Jemand hat eine schwarze Sporttasche verloren.",
+          "answer": "f",
+          "en": "Someone has lost a black sports bag.",
+          "evidence": {
+            "de": "in der Sportabteilung wurde eine schwarze Damentasche gefunden die Tasche ist an der Kasse im Erdgeschoss bei Frau Schmitz abzuholen"
+          }
+        },
+        {
+          "number": 57,
+          "statement": "Der Zug nach Bern fährt pünktlich ab.",
+          "answer": "r",
+          "en": "The train to Bern is departing on time.",
+          "evidence": {
+            "de": "der Nahverkehr Schnellzug von Zürich nach Bern steht auf Gleis 4 planmäßige Abfahrt 19 Uhr die Reisenden werden gebeten einzusteigen"
+          }
+        },
+        {
+          "number": 58,
+          "statement": "Zum Sonderpreis gibt es Wanderrucksäcke, Wanderschuhe für Männer und Schlafsäcke.",
+          "answer": "r",
+          "en": "Hiking backpacks, men's hiking boots and sleeping bags are on special offer.",
+          "evidence": {
+            "de": "in unserer Sportabteilung gibt es heute Sonderangebote für wunderbare Wandertage Wanderrucksäcke Walk Lite 35 Volumen ca 35 Liter von 59 Euro jetzt herabgesetzt auf 35 Euro Herren Wanderschuhe Mittenwald Größe 8 bis 12 von 139 Euro herabgesetzt auf 89 Euro Schlafsäcke campster Länge 2,30 m breite 85 cm Gewicht 1700 Gramm nur noch 23 € statt 38"
+          }
+        },
+        {
+          "number": 59,
+          "statement": "Die Radwanderstrecke ist 10 km lang.",
+          "answer": "f",
+          "en": "The cycle route is 10 kilometres long.",
+          "evidence": {
+            "de": "außerdem gibt es eine 26 km lange Radwanderstrecke"
+          }
+        },
+        {
+          "number": 60,
+          "statement": "Es gibt vormittags keine Vorstellungen.",
+          "answer": "f",
+          "en": "There are no morning performances.",
+          "evidence": {
+            "de": "auf die stürmische Art täglich 15 Uhr 17 Uhr 20 Uhr 23 Uhr sonntags auch 11:30 Uhr"
+          }
+        }
+      ],
+      "endSeconds": 1494.44,
+      "audio": "resources/listening/listening-02-teil-3.m4a",
+      "transcript": {
+        "de": "modelltest 2 Hörverstehen Teil 3 sie hören jetzt 5 kurze Texte sie hören diese Texte zweimal dazu sollen sie fünf Aufgaben lösen bei jeder Aufgabe sollen sie feststellen habe ich das im Text gehört oder nicht wenn ja markieren Sie beim ersten Hören oder danach R gleich richtig wenn nein markieren Sie F gleich falsch lesen Sie jetzt die Aufgabe 56 hören Sie jetzt den Text sie hören im Kaufhaus folgende Durchsage [Musik] liebe Kundinnen und Kunden wir möchten sie um ihre Aufmerksamkeit bitten in der Sportabteilung wurde eine schwarze Damentasche gefunden die Tasche ist an der Kasse im Erdgeschoss bei Frau Schmitz abzuholen ich wiederhole sie hören jetzt den Text noch einmal\n\nsie hören im Kaufhaus folgende Durchsage [Musik] liebe Kundinnen und Kunden wir möchten sie um ihre Aufmerksamkeit bitten in der Sportabteilung wurde eine schwarze Damentasche gefunden die Tasche ist an der Kasse im Erdgeschoss bei Frau Schmitz abzuholen ich wiederhole lesen Sie jetzt die Aufgabe 57 hören Sie jetzt den Text\n\nauf einem Schweizer Bahnhof hören Sie folgende Durchsage achtung Achtung der Nahverkehr Schnellzug von Zürich nach Bern steht auf Gleis 4 planmäßige Abfahrt 19 Uhr die Reisenden werden gebeten einzusteigen Vorsicht bei der Abfahrt des Zuges sie hören jetzt den Text noch einmal\n\nauf einem Schweizer Bahnhof hören Sie folgende Durchsage achtung Achtung der Nahverkehr Schnellzug von Zürich nach Bern steht auf Gleis 4 planmäßige Abfahrt 19 Uhr die Reisenden werden gebeten einzusteigen Vorsicht bei der Abfahrt des Zuges lesen Sie jetzt die Aufgabe 58 hören Sie jetzt den Text\n\nbeim Einkaufen im Kaufhaus Nordstadt hören Sie folgende Durchsage [Musik] in unserer Sportabteilung gibt es heute Sonderangebote für wunderbare Wandertage Wanderrucksäcke Walk Lite 35 Volumen ca 35 Liter von 59 Euro jetzt herabgesetzt auf 35 Euro Herren Wanderschuhe Mittenwald Größe 8 bis 12 von 139 Euro herabgesetzt auf 89 Euro Schlafsäcke campster Länge 2,30 m breite 85 cm Gewicht 1700 Gramm nur noch 23 € statt 38 kommen Sie in die Sportabteilung im dritten Stock sie hören jetzt den Text noch einmal\n\nbeim Einkaufen im Kaufhaus Nordstadt hören Sie folgende Durchsage [Musik] in unserer Sportabteilung gibt es heute Sonderangebote für wunderbare Wandertage Wanderrucksäcke Walk Lite 35 Volumen ca 35 Liter von 59 € jetzt herabgesetzt auf 35 Euro Herren Wanderschuhe Mittenwald Größe 8 bis 12 von 139 Euro herabgesetzt auf 89 Euro Schlafsäcke Camps da Länge 2,30 m breite 85 cm Gewicht 1700 Gramm nur noch 23 € statt 38 kommen Sie in die Sportabteilung im dritten Stock lesen Sie jetzt die Aufgabe 59 hören Sie jetzt den Text\n\nsie hören im Radio den Veranstaltungskalender für das Wochenende hoffen wir auf gutes Wetter denn am Wochenende locken zahlreiche Wanderveranstaltungen in Weichering wird am 15.5 Start 12 Uhr und am 16.05 statt 16 Uhr 10 bis 20 km gewandert außerdem gibt es eine 26 km lange Radwanderstrecke gestartet wird jeweils in der Nähe des Sportgeländes SV Weichering anmeldungen sind bis kurz vor dem Start möglich sie hören jetzt den Text noch einmal\n\nsie hören im Radio den Veranstaltungskalender für das Wochenende hoffen wir auf gutes Wetter denn am Wochenende locken zahlreiche Wanderveranstaltungen in weichring wird am 15.5 Start 12 Uhr und am 16.5 Start 16 Uhr 10 bis 20 km gewandert außerdem gibt es eine 26 km lange Radwanderstrecke gestartet wird jeweils in der Nähe des Sportgeländes SV Weichering anmeldungen sind bis kurz vor dem Start möglich lesen Sie jetzt die Aufgabe 60 hören Sie jetzt den Text\n\nsie möchten gern ins Kino gehen und rufen bei der Programm Durchsage im Roxy Kino an\n\nunser Programm in der Woche vom 5 bis zum 11 Oktober Lola rennt Vorstellungen täglich 17.- [Musik] auf die stürmische Art täglich 15 Uhr 17 Uhr 20 Uhr 23 Uhr sonntags auch 11:30 Uhr ein wahres Verbrechen 20 Uhr 22:45 Uhr täglich außer donnerstags Saal 1 Marrakesch 15 Uhr 17:30 Uhr 20 Uhr freitags und samstags auch 22 Uhr sie hören jetzt den Text noch einmal sie möchten gern ins Kino gehen und rufen bei der Programm Durchsage im Roxy Kino an\n\nunser Programm in der Woche vom 5 bis zum 11 Oktober Lola rennt Vorstellungen täglich 17:15 Uhr [Musik] 22 Uhr Zahl 3 auf die stürmische Art täglich 15 Uhr 20 Uhr 23 Uhr sonntags auch 11:30 Uhr Saal 7 ein wahres Verbrechen 20 Uhr 22 Uhr täglich außer donnerstags Saal 1 Marrakesch 15 Uhr 17:30 Uhr 20 Uhr freitags und samstags auch 22 Uhr\n\nEnde des modelltests 2",
+        "en": "model test 2 listening comprehension part 3 you now hear 5 short texts you hear these texts twice you have to solve five tasks in each task you have to determine did I hear that in the text or not if yes mark R right the first time you hear it or after that if no mark F wrong now read task 56 now listen to the text you hear the following announcement in the department store [music] dear customers we would like to ask for your attention in the sports department a black women's bag was found the bag is at the checkout to pick up from Ms. Schmitz on the ground floor, I repeat, you will now hear the text again\n\nYou hear the following announcement in the department store [music] Dear customers, we would like to ask for your attention. A black women's bag was found in the sports department. The bag can be picked up from Mrs. Schmitz at the checkout on the ground floor. I repeat, now read task 57. Now listen to the text\n\nAt a Swiss train station you hear the following announcement: Attention, the local transport express train from Zurich to Bern is on platform 4, scheduled departure at 7 p.m. Passengers are asked to get on, be careful when the train departs. You will now hear the text again\n\nAt a Swiss train station you hear the following announcement: Attention: Local transport, express train from Zurich to Bern is on platform 4, scheduled departure at 7 p.m. Passengers are asked to get on, be careful when the train departs, now read task 58, now listen to the text\n\nWhen shopping in the Nordstadt department store you will hear the following announcement [music] in our sports department today there are special offers for wonderful hiking days Hiking backpacks Walk Lite 35 volume approx. 35 liters from 59 euros now reduced to 35 euros Men's hiking boots Mittenwald sizes 8 to 12 from 139 euros reduced to 89 euros Sleeping bags campster length 2.30 m width 85 cm Weight 1700 grams only 23 € instead of 38 you come to the sports department on the third floor you will now hear the text again\n\nWhen shopping in the Nordstadt department store you will hear the following announcement [music] in our sports department today there are special offers for wonderful hiking days Hiking backpacks Walk Lite 35 volume approx. 35 liters from 59 € now reduced to 35 euros Men's hiking boots Mittenwald size 8 to 12 from 139 euros reduced to 89 euros Sleeping bags Camps because length 2.30 m wide 85 cm Weight 1700 grams only 23 € instead of 38 you come to the sports department on the third floor now read the task 59 now listen to the text\n\nYou hear the calendar of events for the weekend on the radio, we hope for good weather because on the weekend there are numerous hiking events in Weichering. Starting at 12 p.m. on May 15th and on May 16th instead of 4 p.m. the hike is 10 to 20 km. There is also a 26 km long cycling route that starts near the SV Weichering sports area. Registrations are possible until shortly before the start. You can now hear the text again\n\nYou hear the calendar of events for the weekend on the radio, we hope for good weather because on the weekend there are numerous hiking events in Weichring. On May 15th, starting at 12 p.m. and on May 16th, starting at 4 p.m., 10 to 20 km are hiked. There is also a 26 km long cycling route, which starts near the SV Weichering sports area. Registrations are possible until shortly before the start. Read task 60 now. Listen to the text now\n\nThey would like to go to the cinema and call the program announcement at the Roxy cinema\n\nour program in the week from 5 to 11 October Lola runs performances daily 17.- [Music] in the stormy way daily 3 p.m. 5 p.m. 8 p.m. 11 p.m. on Sundays also 11:30 a.m. a true crime 8 p.m. 10:45 p.m. daily except Thursdays Hall 1 Marrakech 3 p.m. 5:30 p.m. 8 p.m. on Fridays and Saturdays too 10 p.m. You now hear the text again. You would like to go to the cinema and call the program announcement at the Roxy cinema\n\nour program in the week from October 5th to 11th Lola runs performances daily 5:15 p.m. [music] 10 p.m. Number 3 in the stormy way daily 3 p.m. 8 p.m. 11 p.m. Sundays also 11:30 a.m. Hall 7 a true crime 8 p.m. 10 p.m. daily except Thursdays Hall 1 Marrakech 3 p.m. 5:30 p.m. 8 p.m. Fridays and also 10 p.m. on Saturdays\n\nEnd of model testing 2"
+      }
+    }
+  ],
+  "transcriptSource": {
+    "file": "resources/listening/captions/listening-02.de.vtt",
+    "sha256": "f7de25918a00989c2421d45dd9a97bed641a7900b2f4a18ecc23c03aebd8deba",
+    "format": "vtt",
+    "language": "de",
+    "autoGenerated": true,
+    "cueCount": 412
+  }
+}
