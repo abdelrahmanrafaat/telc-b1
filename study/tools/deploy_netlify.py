@@ -3,16 +3,44 @@
 
 import argparse
 import hashlib
+from html.parser import HTMLParser
 import json
 import os
 from pathlib import Path
 import subprocess
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit, urlunsplit
 
 from build_phone_site import OUTPUT, REPORT, TOOLS
 
 SITE_ID = "bd5a879a-6a36-4e0f-813c-524a3a6cf1fe"
 SITE_URL = "https://cool-yeot-cac844.netlify.app"
+
+
+class ServedHTML(HTMLParser):
+    """Compare page content while allowing Netlify's comments and pretty URLs."""
+
+    def __init__(self, content: bytes):
+        super().__init__(convert_charrefs=True)
+        self.nodes = []
+        self.feed(content.decode("utf-8"))
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        normalized = []
+        for name, value in attrs:
+            if name == "href" and value:
+                url = urlsplit(value)
+                if not url.scheme and not url.netloc and url.path in {"index.html", "/index.html"}:
+                    value = urlunsplit(("", "", "/", url.query, url.fragment))
+            normalized.append((name, value))
+        self.nodes.append(("start", tag, sorted(normalized)))
+
+    def handle_endtag(self, tag):
+        self.nodes.append(("end", tag))
+
+    def handle_data(self, value):
+        if value.strip():
+            self.nodes.append(("text", value))
 
 
 def fetch(url: str, token: str = "") -> bytes:
@@ -54,7 +82,9 @@ def verify(result: dict, production: bool) -> str:
             raise ValueError("The verified deployment is not published")
         for name in ["index.html", report["styles"], report["preparation"], report["simulation"]]:
             served = fetch(f"{SITE_URL}/{name}?verify={deploy_id}")
-            if served != (OUTPUT / name).read_bytes():
+            expected = (OUTPUT / name).read_bytes()
+            matches = ServedHTML(served).nodes == ServedHTML(expected).nodes if name.endswith(".html") else served == expected
+            if not matches:
                 raise ValueError(f"Live URL serves different content: {name}")
     url = SITE_URL if production else deploy.get("deploy_ssl_url") or result["deploy_url"]
     message = f"Verified {len(expected)} deployed files.\n\n{'Production' if production else 'Preview'}: {url}\n"
