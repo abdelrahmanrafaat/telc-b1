@@ -92,8 +92,7 @@ def main() -> None:
     if site["ssl_url"].rstrip("/") != SITE_URL:
         raise ValueError("Netlify site address does not match the configured app")
     command = [str(TOOLS / "node_modules/.bin/netlify"), "deploy", "--no-build", "--dir", str(OUTPUT),
-               "--site", SITE_ID, "--json", "--timeout", "600", "--context",
-               "production" if args.production else "deploy-preview",
+               "--site", SITE_ID, "--json", "--timeout", "600",
                "--message", f"GitHub {os.environ.get('GITHUB_SHA', 'local build')}"]
     command += ["--prod"] if args.production else ["--alias", args.alias]
     result = subprocess.run(command, capture_output=True, text=True)
