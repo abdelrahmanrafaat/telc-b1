@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the actual hosting folder and ZIP against the current source app."""
+"""Check the hosting folder against its file hashes and the current source app."""
 
 import hashlib
 from html.parser import HTMLParser
@@ -7,9 +7,8 @@ import json
 from pathlib import Path
 import subprocess
 from urllib.parse import unquote, urlsplit
-import zipfile
 
-from build_phone_site import ARCHIVE, OUTPUT, REPORT, SOURCE, data_script, referenced_assets
+from build_phone_site import OUTPUT, REPORT, SOURCE, data_script, referenced_assets
 
 
 class Links(HTMLParser):
@@ -29,12 +28,19 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def check_output_hashes(output: Path, expected: dict[str, str]) -> list[str]:
+    files = sorted(path.relative_to(output).as_posix() for path in output.rglob("*") if path.is_file())
+    assert set(files) == set(expected), "Build output file list changed"
+    for name in files:
+        assert digest(output / name) == expected[name], f"Build output changed: {name}"
+    return files
+
+
 def main():
     report = json.loads(REPORT.read_text(encoding="utf-8"))
-    files = sorted(path.relative_to(OUTPUT).as_posix() for path in OUTPUT.rglob("*") if path.is_file())
+    files = check_output_hashes(OUTPUT, report["outputHashes"])
     assert len(files) == report["files"]
     assert sum((OUTPUT / name).stat().st_size for name in files) == report["outputBytes"]
-    assert ARCHIVE.stat().st_size == report["zipBytes"]
     for name, expected in report["sourceHashes"].items():
         assert digest(SOURCE / name) == expected, f"Build is stale: {name}"
 
@@ -63,12 +69,7 @@ def main():
     assert not (OUTPUT / "design-directions.html").exists()
     for name in (report["preparation"], report["simulation"]):
         subprocess.run(["node", "--check", str(OUTPUT / name)], check=True)
-    with zipfile.ZipFile(ARCHIVE) as archive:
-        assert archive.testzip() is None
-        assert sorted(archive.namelist()) == files
-        for name in files:
-            assert hashlib.sha256(archive.read(name)).hexdigest() == digest(OUTPUT / name), f"ZIP mismatch: {name}"
-    print(f"OK: {len(files)} hosting files; ZIP matches the folder and current app source.")
+    print(f"OK: {len(files)} hosting files; folder matches its file hashes and current app source.")
     print(f"OK: {report['audioClips']} unchanged audio clips, {report['images']} optimized images, 2 minified JS bundles, 1 CSS bundle and valid asset fingerprints.")
 
 
