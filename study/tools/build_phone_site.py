@@ -10,12 +10,10 @@ import re
 import shutil
 import subprocess
 import tempfile
-import zipfile
 
 
 SOURCE = Path(__file__).resolve().parents[1]
 OUTPUT = SOURCE.parent / "telc-b1-upload"
-ARCHIVE = OUTPUT.with_suffix(".zip")
 REPORT = SOURCE.parent / "telc-b1-upload.build.json"
 MARKER = ".generated-telc-upload"
 TOOLS = Path(__file__).resolve().parent
@@ -148,19 +146,14 @@ def main():
         )
         (staging / MARKER).write_text("Built by study/tools/build_phone_site.py\n", encoding="utf-8")
         files = sorted(path for path in staging.rglob("*") if path.is_file())
-        archive_path = Path(temporary) / ARCHIVE.name
-        with zipfile.ZipFile(archive_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
-            for path in files:
-                archive.write(path, path.relative_to(staging).as_posix())
-        with zipfile.ZipFile(archive_path) as archive:
-            if archive.testzip() or "index.html" not in archive.namelist():
-                raise ValueError("Deployment ZIP failed its integrity check")
         if any(hashlib.sha256((SOURCE / name).read_bytes()).hexdigest() != digest for name, digest in source_hashes.items()):
             raise ValueError("App source changed during the build; rebuild before publishing")
 
         report = {
             "files": len(files), "inputBytes": sum((SOURCE / name).stat().st_size for name in inputs),
-            "outputBytes": sum(path.stat().st_size for path in files), "zipBytes": archive_path.stat().st_size,
+            "outputBytes": sum(path.stat().st_size for path in files),
+            "outputHashes": {path.relative_to(staging).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+                             for path in files},
             "audioClips": len([name for name in media if name.endswith(".m4a")]),
             "images": len([name for name in media if name.endswith(".webp")]),
             "styles": styles, "preparation": main_script, "simulation": simulation,
@@ -170,10 +163,8 @@ def main():
         if OUTPUT.exists():
             shutil.rmtree(OUTPUT)
         staging.rename(OUTPUT)
-        archive_path.replace(ARCHIVE)
         REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Ready: {OUTPUT} ({report['files']} files, {report['outputBytes'] / 1024**2:.1f} MiB)")
-    print(f"ZIP: {ARCHIVE} ({report['zipBytes'] / 1024**2:.1f} MiB)")
     print("Minified HTML/CSS/JS, 2 JS bundles, fingerprinted assets and hosting cache headers.")
     for name, sizes in report["minification"].items():
         saved = 100 * (1 - sizes["outputBytes"] / sizes["inputBytes"])

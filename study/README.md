@@ -1,6 +1,6 @@
 # telc B1 study app
 
-`study/` contains the readable local source. `telc-b1-upload/` and `telc-b1-upload.zip` are generated hosting artifacts.
+`study/` contains the readable local source. `telc-b1-upload/` is the generated hosting folder, with file hashes recorded in `telc-b1-upload.build.json`.
 
 ## Build for hosting
 
@@ -14,9 +14,9 @@ python3 study/tools/check_phone_site.py
 
 The build requires Node.js, Python 3 and `cwebp`. It validates the app, includes referenced media only, optimizes images, and minifies HTML, CSS and JavaScript, including inline scripts. Audio is copied without re-encoding. Preparation and practice use separate JavaScript bundles; practice loads on demand.
 
-Upload the contents of `telc-b1-upload/` or its ZIP. Do not edit generated files. Rebuild after source or content changes.
+GitHub Actions passes the checked folder directly to the deployment job. Do not edit generated files. Rebuild after source or content changes.
 
-`telc-b1-upload.build.json` records source hashes, deployed asset names and minification sizes. The checker rejects stale builds, missing media, ZIP mismatches and missing minification savings.
+`telc-b1-upload.build.json` records source and output hashes, deployed asset names and minification sizes. The checker rejects stale builds, missing or changed files and missing minification savings.
 
 ## Check local content and resources
 
