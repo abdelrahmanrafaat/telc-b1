@@ -7,6 +7,8 @@ Fork the repository, create a branch, and open a pull request against `main`.
 Follow the setup in the root README, then run:
 
 ```sh
+python3 study/tools/check_study.py --runtime-only
+python3 -m unittest discover --start-directory study/tools --pattern 'test_*.py' --verbose
 python3 study/tools/build_phone_site.py
 python3 study/tools/check_phone_site.py
 ```
@@ -20,6 +22,8 @@ For an answer-key correction, identify the test, section, question, expected ans
 ## Pull requests
 
 Describe what changed and how you checked it. Keep each pull request focused on one change.
+
+The independent **Tests** and **Build** jobs run in parallel. Both are required to merge into `main`. Deployment waits for both and uses the checked build artifact.
 
 Actions checks and builds fork pull requests without access to Netlify credentials. Automatic previews are limited to branches in the main repository. A maintainer can review a fork's changes, bring them into a branch, and run a preview. Do not use `pull_request_target` to run contributor code with deployment secrets.
 

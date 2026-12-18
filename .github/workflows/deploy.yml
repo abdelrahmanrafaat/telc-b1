@@ -20,8 +20,35 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  tests:
+    name: Tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Content and exercise checks
+        run: python3 study/tools/check_study.py --runtime-only
+      - name: Deployment regression tests
+        run: python3 -m unittest discover --start-directory study/tools --pattern 'test_*.py' --verbose
+      - name: JavaScript syntax
+        run: |
+          for script in study/*.js study/data/*.js; do
+            node --check "$script"
+          done
+
   build:
-    name: Check and build
+    name: Build
+    outputs:
+      artifact-id: ${{ steps.artifact.outputs.artifact-id }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -41,11 +68,52 @@ jobs:
       - name: Install locked dependencies
         run: npm ci --prefix study/tools --no-audit --no-fund
       - name: Build minified site
-        run: python3 study/tools/build_phone_site.py
+        run: python3 study/tools/build_phone_site.py --skip-content-check
       - name: Verify build and media
         run: python3 study/tools/check_phone_site.py
-      - name: Deploy and verify
+      - name: Upload checked build
+        id: artifact
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: checked-site
+          path: |
+            telc-b1-upload.zip
+            telc-b1-upload.build.json
+          compression-level: 0
+          retention-days: 1
+          if-no-files-found: error
+
+  deploy:
+    name: Deploy
+    needs: [tests, build]
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: study/tools/package-lock.json
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Install locked deployment tools
+        run: npm ci --prefix study/tools --no-audit --no-fund
+      - name: Download checked build
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: checked-site
+      - name: Extract checked build
+        run: python3 -m zipfile -e telc-b1-upload.zip telc-b1-upload
+      - name: Deploy and verify
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
           NETLIFY_SITE_ID: bd5a879a-6a36-4e0f-813c-524a3a6cf1fe
@@ -63,8 +131,19 @@ jobs:
           else
             python3 study/tools/deploy_netlify.py --alias "$PREVIEW_ALIAS"
           fi
-      - name: Explain fork contribution checks
-        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository
-        run: |
-          echo 'Checks and build passed. Fork pull requests do not receive deployment credentials.' >> "$GITHUB_STEP_SUMMARY"
-          echo 'A maintainer can publish a preview from a reviewed branch in this repository.' >> "$GITHUB_STEP_SUMMARY"
+
+  cleanup:
+    name: Remove temporary build artifact
+    needs: [build, deploy]
+    if: always() && needs.build.outputs.artifact-id != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Delete deployment artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact-id }}
+        run: gh api --method DELETE "repos/$GH_REPO/actions/artifacts/$ARTIFACT_ID"

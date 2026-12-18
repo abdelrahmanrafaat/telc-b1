@@ -2,6 +2,7 @@
 """Build the current app into a minified, self-contained static hosting upload."""
 
 from concurrent.futures import ThreadPoolExecutor
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -85,9 +86,14 @@ def build_media(destination, name):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--skip-content-check", action="store_true",
+                        help="Run only the build; CI validates content in its parallel Tests job")
+    args = parser.parse_args()
     if OUTPUT.exists() and not (OUTPUT / MARKER).is_file():
         raise SystemExit(f"Refusing to replace an existing unmanaged folder: {OUTPUT}")
-    subprocess.run(["python3", str(TOOLS / "check_study.py"), "--runtime-only"], check=True)
+    if not args.skip_content_check:
+        subprocess.run(["python3", str(TOOLS / "check_study.py"), "--runtime-only"], check=True)
     datasets = {path: data_script(path) for path in ["data/vocab.js", *SIMULATION_FILES[:-1]]}
     media = sorted(set(referenced_assets(datasets["data/typed_papers.js"][1]))
                    | set(referenced_assets(datasets["data/listening.js"][1])))

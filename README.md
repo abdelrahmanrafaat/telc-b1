@@ -18,6 +18,8 @@ Open http://localhost:8766/. Edit the files in `study/`.
 ## Build and check
 
 ```sh
+python3 study/tools/check_study.py --runtime-only
+python3 -m unittest discover --start-directory study/tools --pattern 'test_*.py' --verbose
 python3 study/tools/build_phone_site.py
 python3 study/tools/check_phone_site.py
 ```
@@ -26,7 +28,9 @@ The build validates the content, minifies HTML/CSS/JavaScript, optimizes images,
 
 ## Deployment
 
-GitHub Actions builds and checks every pull request. Pull requests from branches in this repository also receive a Netlify preview. Fork pull requests run without deployment credentials; a maintainer can create a preview from a reviewed branch in this repository.
+GitHub Actions runs **Tests** and **Build** as independent, parallel jobs on every pull request. Tests checks exercise data, transcripts, source links, deployment verification, and JavaScript syntax. Build creates and checks the minified hosting output. Both checks must pass before a pull request can merge into `main`.
+
+Deploy waits for both jobs and publishes the exact checked build. Pull requests from branches in this repository receive a Netlify preview. Fork pull requests run without deployment credentials or upload artifacts; a maintainer can create a preview from a reviewed branch in this repository. Temporary build artifacts are deleted after the deployment job finishes or is skipped, with a one-day retention limit as a fallback.
 
 Merges into `main` deploy to the existing Netlify site. In **Actions → Build and deploy → Run workflow**, leave **production** unchecked for a preview, or select `main` and check it for a production release.
 
