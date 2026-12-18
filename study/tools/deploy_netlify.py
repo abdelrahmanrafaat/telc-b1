@@ -82,8 +82,8 @@ def verify(result: dict, production: bool) -> str:
             raise ValueError("The verified deployment is not published")
         for name in ["index.html", report["styles"], report["preparation"], report["simulation"]]:
             served = fetch(f"{SITE_URL}/{name}?verify={deploy_id}")
-            expected = (OUTPUT / name).read_bytes()
-            matches = ServedHTML(served).nodes == ServedHTML(expected).nodes if name.endswith(".html") else served == expected
+            expected_content = (OUTPUT / name).read_bytes()
+            matches = ServedHTML(served).nodes == ServedHTML(expected_content).nodes if name.endswith(".html") else served == expected_content
             if not matches:
                 raise ValueError(f"Live URL serves different content: {name}")
     url = SITE_URL if production else deploy.get("deploy_ssl_url") or result["deploy_url"]

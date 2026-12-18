@@ -28,7 +28,7 @@ The build validates the content, minifies HTML/CSS/JavaScript, optimizes images,
 
 ## Deployment
 
-GitHub Actions runs **Tests** and **Build** as independent, parallel jobs on every pull request. Tests checks exercise data, transcripts, source links, deployment verification, and JavaScript syntax. Build creates and checks the minified hosting output. Both checks must pass before a pull request can merge into `main`.
+GitHub Actions runs **Tests** and **Build** as independent, parallel jobs on every pull request. The Tests job checks exercise data, transcripts, source links, deployment verification, and JavaScript syntax. Build creates and checks the minified hosting output. Both checks must pass before a pull request can merge into `main`.
 
 Deploy waits for both jobs and publishes the exact checked build. Pull requests from branches in this repository receive a Netlify preview. Fork pull requests run without deployment credentials or upload artifacts; a maintainer can create a preview from a reviewed branch in this repository. Temporary build artifacts are deleted after the deployment job finishes or is skipped, with a one-day retention limit as a fallback.
 
